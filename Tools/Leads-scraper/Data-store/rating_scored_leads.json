@@ -1,0 +1,787 @@
+[
+  {
+    "address": "Behind Amtex Waterfall Abdullahpur, near Doctors Specialist Centre, Railway Colony, Faisalabad, 38000, Pakistan",
+    "cid": "2238979437468855053",
+    "country": "PK",
+    "fid": "0x39226816bf157989:0x1f1273ef8dbc2b0d",
+    "google_maps_url": "https://maps.google.com/?cid=2238979437468855053",
+    "international_phone_number": "+92 300 1265009",
+    "latitude": 31.4195003,
+    "longitude": 73.1045554,
+    "opening_hours": {
+      "Friday": "11:30 AM–8 PM",
+      "Monday": "11 AM–8 PM",
+      "Saturday": "11:30 AM–8 PM",
+      "Sunday": "11:30 AM–8 PM",
+      "Thursday": "11 AM–8 PM",
+      "Tuesday": "11:30 AM–8 PM",
+      "Wednesday": "11:30 AM–8 PM"
+    },
+    "phone_number": "+92 300 1265009",
+    "place_id": "ChIJiXkVvxZoIjkRDSu8je9zEh8",
+    "position": 1,
+    "rating": 5,
+    "rating_count": 160,
+    "timezone": "Asia/Karachi",
+    "title": "Dental Care Center",
+    "type": "Dentist",
+    "types": [
+      "Dentist"
+    ],
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:00",
+          "open": "11:30"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "11:30"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "20:00",
+          "open": "11:30"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:00",
+          "open": "11:30"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:00",
+          "open": "11:30"
+        }
+      ]
+    },
+    "review_score_50": 30,
+    "rating_score_40": 40
+  },
+  {
+    "address": "350-B Iqra Rd, D Ground Block B People's Colony No 1, Faisalabad, 38000, Pakistan",
+    "cid": "9522827165380568720",
+    "country": "PK",
+    "fid": "0x392269f8bfdcff17:0x8427e0da51f2e690",
+    "google_maps_url": "https://maps.google.com/?cid=9522827165380568720",
+    "international_phone_number": "+92 323 6098989",
+    "latitude": 31.4050615,
+    "longitude": 73.1038782,
+    "opening_hours": {
+      "Friday": "11 AM–9:30 PM",
+      "Monday": "11 AM–9:30 PM",
+      "Saturday": "11 AM–9:30 PM",
+      "Sunday": "11 AM–9:30 PM",
+      "Thursday": "11 AM–9:30 PM",
+      "Tuesday": "11 AM–9:30 PM",
+      "Wednesday": "11 AM–9:30 PM"
+    },
+    "phone_number": "+92 323 6098989",
+    "place_id": "ChIJF__cv_hpIjkRkObyUdrgJ4Q",
+    "position": 2,
+    "rating": 5,
+    "rating_count": 420,
+    "timezone": "Asia/Karachi",
+    "title": "Dental Avenue Fsd",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dental implants periodontist",
+      "Dental radiology",
+      "Endodontist",
+      "Orthodontist",
+      "Pediatric dentist",
+      "Periodontist"
+    ],
+    "website": "http://www.dentalavenuefsd.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "21:30",
+          "open": "11:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "21:30",
+          "open": "11:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "21:30",
+          "open": "11:00"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "21:30",
+          "open": "11:00"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "21:30",
+          "open": "11:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "21:30",
+          "open": "11:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "21:30",
+          "open": "11:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40
+  },
+  {
+    "address": "P.20 st no 7 regal road, Jhang Bazar, Clock Tower, Faisalabad, 38000, Pakistan",
+    "cid": "7593690415022257665",
+    "country": "PK",
+    "fid": "0x392242a341931d31:0x6962353309b0b601",
+    "google_maps_url": "https://maps.google.com/?cid=7593690415022257665",
+    "international_phone_number": "+92 320 2634833",
+    "latitude": 31.415982,
+    "longitude": 73.0774045,
+    "opening_hours": {
+      "Friday": "Closed",
+      "Monday": "11 AM–2 PM, 5:30–9 PM",
+      "Saturday": "11 AM–2 PM, 5:30–9 PM",
+      "Sunday": "11 AM–2 PM, 5:30–9 PM",
+      "Thursday": "11 AM–2 PM, 5:30–9 PM",
+      "Tuesday": "11 AM–2 PM, 5:30–9 PM",
+      "Wednesday": "11 AM–2 PM, 5:30–9 PM"
+    },
+    "phone_number": "+92 320 2634833",
+    "place_id": "ChIJMR2TQaNCIjkRAbawCTM1Ymk",
+    "position": 3,
+    "rating": 4.9,
+    "rating_count": 96,
+    "timezone": "Asia/Karachi",
+    "title": "Fatima Dental Surgery and Implant Center Faisalabad",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Hospital"
+    ],
+    "weekly_hours": {
+      "friday": [],
+      "monday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "21:00",
+          "open": "17:30"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "21:00",
+          "open": "17:30"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "21:00",
+          "open": "17:30"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "21:00",
+          "open": "17:30"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "21:00",
+          "open": "17:30"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "21:00",
+          "open": "17:30"
+        }
+      ]
+    },
+    "review_score_50": 20,
+    "rating_score_40": 40
+  },
+  {
+    "address": "no.2, Peoples colony, near Babar Chowk Main Rd, Block A Peoples Colony 2, Faisalabad, 38090, Pakistan",
+    "cid": "10787633615809865416",
+    "country": "PK",
+    "fid": "0x3922670500ed92a1:0x95b55f9e4568e6c8",
+    "google_maps_url": "https://maps.google.com/?cid=10787633615809865416",
+    "international_phone_number": "+92 312 1756752",
+    "latitude": 31.398758599999997,
+    "longitude": 73.09881469999999,
+    "opening_hours": {
+      "Friday": "Closed",
+      "Monday": "4–9:30 PM",
+      "Saturday": "4–9:30 PM",
+      "Sunday": "4–9:30 PM",
+      "Thursday": "4–9:30 PM",
+      "Tuesday": "4–9:30 PM",
+      "Wednesday": "4–9:30 PM"
+    },
+    "phone_number": "+92 312 1756752",
+    "place_id": "ChIJoZLtAAVnIjkRyOZoRZ5ftZU",
+    "position": 4,
+    "rating": 4.8,
+    "rating_count": 248,
+    "timezone": "Asia/Karachi",
+    "title": "Lone's Dental Clinic",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic"
+    ],
+    "weekly_hours": {
+      "friday": [],
+      "monday": [
+        {
+          "close": "21:30",
+          "open": "16:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "21:30",
+          "open": "16:00"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "21:30",
+          "open": "16:00"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "21:30",
+          "open": "16:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "21:30",
+          "open": "16:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "21:30",
+          "open": "16:00"
+        }
+      ]
+    },
+    "review_score_50": 40,
+    "rating_score_40": 40
+  },
+  {
+    "address": "Alpha Dental, 36-B Harianwala chowk, D Ground Block B People's Colony No 1, Faisalabad, 36000, Pakistan",
+    "cid": "17469215351337741480",
+    "country": "PK",
+    "fid": "0x392269c14f2a5035:0xf26f1ece61496ca8",
+    "google_maps_url": "https://maps.google.com/?cid=17469215351337741480",
+    "international_phone_number": "+92 332 9454799",
+    "latitude": 31.4056309,
+    "longitude": 73.1069928,
+    "opening_hours": {
+      "Friday": "4–8 PM",
+      "Monday": "4–8 PM",
+      "Saturday": "4–8 PM",
+      "Sunday": "Closed",
+      "Thursday": "4–8 PM",
+      "Tuesday": "4–8 PM",
+      "Wednesday": "4–8 PM"
+    },
+    "phone_number": "+92 332 9454799",
+    "place_id": "ChIJNVAqT8FpIjkRqGxJYc4eb_I",
+    "position": 5,
+    "rating": 4.9,
+    "rating_count": 116,
+    "timezone": "Asia/Karachi",
+    "title": "ALPHA DENTAL | Dr. Muhammad Usama Malik | Oral & Maxillofacial Surgeon | Cosmetic Dentist | Implantologist",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dentist",
+      "Dental hygienist",
+      "Dental implants periodontist",
+      "Endodontist",
+      "Teeth whitening service"
+    ],
+    "website": "https://oladoc.com/pakistan/faisalabad/dr/dentist/muhammad-usama-malik/1170040",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:00",
+          "open": "16:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "16:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "16:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "16:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:00",
+          "open": "16:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:00",
+          "open": "16:00"
+        }
+      ]
+    },
+    "review_score_50": 30,
+    "rating_score_40": 40
+  },
+  {
+    "address": "Plot 466-D, near Imam Hussain Road, near Harrian wala Chowk, D Ground Block D People's Colony No 1, Faisalabad, Pakistan",
+    "cid": "12184276239004142689",
+    "country": "PK",
+    "fid": "0x3922690006d18e9d:0xa9173eaf2f130c61",
+    "google_maps_url": "https://maps.google.com/?cid=12184276239004142689",
+    "international_phone_number": "+92 336 7669965",
+    "latitude": 31.404344499999997,
+    "longitude": 73.1086771,
+    "opening_hours": {
+      "Friday": "5–10 PM",
+      "Monday": "5–10 PM",
+      "Saturday": "5–10 PM",
+      "Sunday": "5–10 PM",
+      "Thursday": "5–10 PM",
+      "Tuesday": "5–10 PM",
+      "Wednesday": "5–10 PM"
+    },
+    "phone_number": "+92 336 7669965",
+    "place_id": "ChIJnY7RBgBpIjkRYQwTL68-F6k",
+    "position": 6,
+    "rating": 5,
+    "rating_count": 126,
+    "timezone": "Asia/Karachi",
+    "title": "Advanced Dental Solutions - Dentist in Faisalabad",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dentist",
+      "Endodontist",
+      "Oral surgeon",
+      "Orthodontist"
+    ],
+    "website": "https://oladoc.com/pakistan/faisalabad/dr/dentist/haroon-iftikhar/38329",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "22:00",
+          "open": "17:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "22:00",
+          "open": "17:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "22:00",
+          "open": "17:00"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "22:00",
+          "open": "17:00"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "22:00",
+          "open": "17:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "22:00",
+          "open": "17:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "22:00",
+          "open": "17:00"
+        }
+      ]
+    },
+    "review_score_50": 30,
+    "rating_score_40": 40
+  },
+  {
+    "address": "Total Petrol Pump, Al-Haq Market, Main Samundri Rd, near Bijli Ghar, Abdullah City, Faisalabad, Pakistan",
+    "cid": "17279181528229540857",
+    "country": "PK",
+    "fid": "0x39225d0014752315:0xefcbfc0d079cf3f9",
+    "google_maps_url": "https://maps.google.com/?cid=17279181528229540857",
+    "international_phone_number": "+92 321 6670607",
+    "latitude": 31.3618238,
+    "longitude": 73.0680738,
+    "opening_hours": {
+      "Friday": "3:30–8:30 PM",
+      "Monday": "3:30–8:30 PM",
+      "Saturday": "3:30–8:30 PM",
+      "Sunday": "Closed",
+      "Thursday": "3:30–8:30 PM",
+      "Tuesday": "3:30–8:30 PM",
+      "Wednesday": "3:30–8:30 PM"
+    },
+    "phone_number": "+92 321 6670607",
+    "place_id": "ChIJFSN1FABdIjkR-fOcBw38y-8",
+    "position": 7,
+    "rating": 5,
+    "rating_count": 303,
+    "timezone": "Asia/Karachi",
+    "title": "The Dental Square",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Emergency dental service"
+    ],
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:30",
+          "open": "15:30"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:30",
+          "open": "15:30"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:30",
+          "open": "15:30"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "20:30",
+          "open": "15:30"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:30",
+          "open": "15:30"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:30",
+          "open": "15:30"
+        }
+      ]
+    },
+    "review_score_50": 35,
+    "rating_score_40": 40
+  },
+  {
+    "address": "Susan Road, opp. Social Security Hospital, Madina Town, Faisalabad, 38860, Pakistan",
+    "cid": "8595421848059578338",
+    "country": "PK",
+    "fid": "0x65b8fd03d1bea07:0x774912a15c3907e2",
+    "google_maps_url": "https://maps.google.com/?cid=8595421848059578338",
+    "international_phone_number": "+92 301 8222271",
+    "latitude": 31.419943099999998,
+    "longitude": 73.1153325,
+    "opening_hours": {
+      "Friday": "11 AM–11 PM",
+      "Monday": "11 AM–11 PM",
+      "Saturday": "11 AM–11 PM",
+      "Sunday": "11 AM–11 PM",
+      "Thursday": "11 AM–11 PM",
+      "Tuesday": "11 AM–11 PM",
+      "Wednesday": "11 AM–11 PM"
+    },
+    "phone_number": "+92 301 8222271",
+    "place_id": "ChIJB-obPdCPWwYR4gc5XKESSXc",
+    "position": 8,
+    "rating": 4.9,
+    "rating_count": 184,
+    "timezone": "Asia/Karachi",
+    "title": "CM Dental Surgery (Dr.Abdul Basit)",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic"
+    ],
+    "website": "https://cmdentalsurgery.netlify.app/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "23:00",
+          "open": "11:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "23:00",
+          "open": "11:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "23:00",
+          "open": "11:00"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "23:00",
+          "open": "11:00"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "23:00",
+          "open": "11:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "23:00",
+          "open": "11:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "23:00",
+          "open": "11:00"
+        }
+      ]
+    },
+    "review_score_50": 30,
+    "rating_score_40": 40
+  },
+  {
+    "address": "United Hospital, Chak 208 Rd, Zia Colony Nasar Ullah Khan Town, Faisalabad, 38000, Pakistan",
+    "cid": "11677877324516974528",
+    "country": "PK",
+    "fid": "0x3922693320f02407:0xa210278dfa6c5fc0",
+    "google_maps_url": "https://maps.google.com/?cid=11677877324516974528",
+    "international_phone_number": "+92 332 6688811",
+    "latitude": 31.438688199999998,
+    "longitude": 73.13776109999999,
+    "opening_hours": {
+      "Friday": "4–10 PM",
+      "Monday": "4–10 PM",
+      "Saturday": "4–10 PM",
+      "Sunday": "Closed",
+      "Thursday": "4–10 PM",
+      "Tuesday": "4–10 PM",
+      "Wednesday": "4–10 PM"
+    },
+    "phone_number": "+92 332 6688811",
+    "place_id": "ChIJByTwIDNpIjkRwF9s-o0nEKI",
+    "position": 9,
+    "rating": 4.6,
+    "rating_count": 187,
+    "timezone": "Asia/Karachi",
+    "title": "Dr Sahar Ashiq - Female Dentist",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Dental implants periodontist",
+      "Dental radiology",
+      "Dentist",
+      "Orthodontist",
+      "Pediatric dentist",
+      "Radiologist"
+    ],
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ]
+    },
+    "review_score_50": 30,
+    "rating_score_40": 35
+  },
+  {
+    "address": "Prime Care Hospital, Susan Road, Madina Town, Faisalabad, Pakistan",
+    "cid": "15646141181907155322",
+    "country": "PK",
+    "fid": "0x392269a68ce4d0e3:0xd9224282152fb97a",
+    "google_maps_url": "https://maps.google.com/?cid=15646141181907155322",
+    "international_phone_number": "+92 324 7629039",
+    "latitude": 31.4270493,
+    "longitude": 73.1273609,
+    "opening_hours": {
+      "Friday": "10 AM–10 PM",
+      "Monday": "10 AM–10 PM",
+      "Saturday": "10 AM–10 PM",
+      "Sunday": "Closed",
+      "Thursday": "10 AM–10 PM",
+      "Tuesday": "10 AM–10 PM",
+      "Wednesday": "10 AM–10 PM"
+    },
+    "phone_number": "+92 324 7629039",
+    "place_id": "ChIJ49DkjKZpIjkRerkvFYJCItk",
+    "position": 10,
+    "rating": 5,
+    "rating_count": 63,
+    "timezone": "Asia/Karachi",
+    "title": "Best Dentist Faisalabad Dr Fabiha Farooq",
+    "type": "Dentist",
+    "types": [
+      "Dentist"
+    ],
+    "website": "https://www.instagram.com/dr.fabiha.farooq",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "22:00",
+          "open": "10:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "22:00",
+          "open": "10:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "22:00",
+          "open": "10:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "22:00",
+          "open": "10:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "22:00",
+          "open": "10:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "22:00",
+          "open": "10:00"
+        }
+      ]
+    },
+    "review_score_50": 20,
+    "rating_score_40": 40
+  }
+]
