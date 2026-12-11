@@ -13,7 +13,7 @@ SUPABASE_URL = (os.getenv("SUPABASE_URL") or "").rstrip("/")
 SUPABASE_KEY = os.getenv("SUPABASE_KEY") or ""
 TABLE_NAME = "Autonomous-client-hunter"
 
-INPUT_FILE = BASE_DIR / "Data-store" / "total_scored_leads.json"
+INPUT_FILE = BASE_DIR / "Data-store" / "qualified_leads.json"
 
 
 def extract_relevant_fields(lead: dict) -> dict:
