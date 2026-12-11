@@ -74,6 +74,7 @@
     },
     "review_score_50": 30,
     "rating_score_40": 40,
+    "website": null,
     "profile_score_10": 5
   },
   {
@@ -256,6 +257,7 @@
     },
     "review_score_50": 20,
     "rating_score_40": 40,
+    "website": null,
     "profile_score_10": 5
   },
   {
@@ -328,6 +330,7 @@
     },
     "review_score_50": 40,
     "rating_score_40": 40,
+    "website": null,
     "profile_score_10": 5
   },
   {
@@ -563,6 +566,7 @@
     },
     "review_score_50": 35,
     "rating_score_40": 40,
+    "website": null,
     "profile_score_10": 5
   },
   {
@@ -719,6 +723,7 @@
     },
     "review_score_50": 30,
     "rating_score_40": 35,
+    "website": null,
     "profile_score_10": 5
   },
   {
@@ -750,7 +755,7 @@
     "types": [
       "Dentist"
     ],
-    "website": "https://www.instagram.com/dr.fabiha.farooq",
+    "website": null,
     "weekly_hours": {
       "friday": [
         {
@@ -792,6 +797,6 @@
     },
     "review_score_50": 20,
     "rating_score_40": 40,
-    "profile_score_10": 10
+    "profile_score_10": 5
   }
 ]
