@@ -74,6 +74,7 @@
     },
     "review_score_50": 30,
     "rating_score_40": 40,
+    "website": null,
     "profile_score_10": 5,
     "total_score_100": 75
   },
@@ -233,6 +234,7 @@
     },
     "review_score_50": 40,
     "rating_score_40": 40,
+    "website": null,
     "profile_score_10": 5,
     "total_score_100": 85
   },
@@ -471,6 +473,7 @@
     },
     "review_score_50": 35,
     "rating_score_40": 40,
+    "website": null,
     "profile_score_10": 5,
     "total_score_100": 80
   },
@@ -629,81 +632,8 @@
     },
     "review_score_50": 30,
     "rating_score_40": 35,
+    "website": null,
     "profile_score_10": 5,
-    "total_score_100": 70
-  },
-  {
-    "address": "Prime Care Hospital, Susan Road, Madina Town, Faisalabad, Pakistan",
-    "cid": "15646141181907155322",
-    "country": "PK",
-    "fid": "0x392269a68ce4d0e3:0xd9224282152fb97a",
-    "google_maps_url": "https://maps.google.com/?cid=15646141181907155322",
-    "international_phone_number": "+92 324 7629039",
-    "latitude": 31.4270493,
-    "longitude": 73.1273609,
-    "opening_hours": {
-      "Friday": "10 AM–10 PM",
-      "Monday": "10 AM–10 PM",
-      "Saturday": "10 AM–10 PM",
-      "Sunday": "Closed",
-      "Thursday": "10 AM–10 PM",
-      "Tuesday": "10 AM–10 PM",
-      "Wednesday": "10 AM–10 PM"
-    },
-    "phone_number": "+92 324 7629039",
-    "place_id": "ChIJ49DkjKZpIjkRerkvFYJCItk",
-    "position": 10,
-    "rating": 5,
-    "rating_count": 63,
-    "timezone": "Asia/Karachi",
-    "title": "Best Dentist Faisalabad Dr Fabiha Farooq",
-    "type": "Dentist",
-    "types": [
-      "Dentist"
-    ],
-    "website": "https://www.instagram.com/dr.fabiha.farooq",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "22:00",
-          "open": "10:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "22:00",
-          "open": "10:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "22:00",
-          "open": "10:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "22:00",
-          "open": "10:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "22:00",
-          "open": "10:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "22:00",
-          "open": "10:00"
-        }
-      ]
-    },
-    "review_score_50": 20,
-    "rating_score_40": 40,
-    "profile_score_10": 10,
     "total_score_100": 70
   }
 ]
