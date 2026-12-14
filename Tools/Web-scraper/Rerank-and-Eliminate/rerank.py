@@ -6,7 +6,7 @@ from typing import Any
 WEB_SCRAPER_DIR = Path(__file__).resolve().parents[1]
 DATA_STORE_DIR = WEB_SCRAPER_DIR / "Data-store"
 
-INPUT_JSON_PATH = DATA_STORE_DIR / "combine -date.json"
+INPUT_JSON_PATH = DATA_STORE_DIR / "combine-date.json"
 OUTPUT_JSON_PATH = DATA_STORE_DIR / "rerank.json"
 
 MISSING_OR_INVALID_EMAIL_PENALTY = 5

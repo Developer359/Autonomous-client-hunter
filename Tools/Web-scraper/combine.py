@@ -8,7 +8,7 @@ DATA_STORE_DIR = WEB_SCRAPER_DIR / "Data-store"
 
 EMAIL_JSON_PATH = DATA_STORE_DIR / "email-validation-check.json"
 PROBLEM_JSON_PATH = DATA_STORE_DIR / "problem-finder-data.json"
-OUTPUT_JSON_PATH = DATA_STORE_DIR / "combine -date.json"
+OUTPUT_JSON_PATH = DATA_STORE_DIR / "combine-date.json"
 
 
 def get_lead_key(lead: dict[str, Any]) -> str | None:
