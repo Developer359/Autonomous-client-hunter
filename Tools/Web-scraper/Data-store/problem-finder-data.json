@@ -11,7 +11,9 @@
     "total_score": 100,
     "live & error": "not live | timeout",
     "speed test": null,
-    "outdated check": null
+    "outdated check": null,
+    "website Health": "not live | timeout | speed: skipped | outdated: skipped",
+    "Summary": "not live (timeout)"
   },
   {
     "id": 24,
@@ -25,7 +27,9 @@
     "total_score": 80,
     "live & error": "live | no error",
     "speed test": "moderate (1.04s)",
-    "outdated check": "up-to-date | no major outdated signals"
+    "outdated check": "up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: moderate (1.04s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "no issues"
   },
   {
     "id": 25,
@@ -39,7 +43,9 @@
     "total_score": 80,
     "live & error": "live | no error",
     "speed test": "moderate (1.64s)",
-    "outdated check": "up-to-date | no major outdated signals"
+    "outdated check": "up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: moderate (1.64s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "no issues"
   },
   {
     "id": 27,
@@ -53,6 +59,8 @@
     "total_score": 80,
     "live & error": "live | no error",
     "speed test": "slow (6.09s)",
-    "outdated check": "up-to-date | no major outdated signals"
+    "outdated check": "up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: slow (6.09s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "slow website (6.09s)"
   }
 ]
