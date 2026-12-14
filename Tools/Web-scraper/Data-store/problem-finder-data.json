@@ -10,7 +10,8 @@
     "phone_number": "+92 323 6098989",
     "total_score": 100,
     "live & error": "not live | timeout",
-    "speed test": null
+    "speed test": null,
+    "outdated check": null
   },
   {
     "id": 24,
@@ -23,7 +24,8 @@
     "phone_number": "+92 332 9454799",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "moderate (1.04s)"
+    "speed test": "moderate (1.04s)",
+    "outdated check": "up-to-date | no major outdated signals"
   },
   {
     "id": 25,
@@ -36,7 +38,8 @@
     "phone_number": "+92 336 7669965",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "moderate (1.64s)"
+    "speed test": "moderate (1.64s)",
+    "outdated check": "up-to-date | no major outdated signals"
   },
   {
     "id": 27,
@@ -49,6 +52,7 @@
     "phone_number": "+92 301 8222271",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "slow (6.09s)"
+    "speed test": "slow (6.09s)",
+    "outdated check": "up-to-date | no major outdated signals"
   }
 ]
