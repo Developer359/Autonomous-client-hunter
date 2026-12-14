@@ -9,11 +9,11 @@
     "website": "http://www.dentalavenuefsd.com/",
     "phone_number": "+92 323 6098989",
     "total_score": 100,
-    "live & error": "not live | timeout",
-    "speed test": null,
-    "outdated check": null,
-    "website Health": "not live | timeout | speed: skipped | outdated: skipped",
-    "Summary": "not live (timeout)"
+    "live & error": "live (redirected) | no error",
+    "speed test": "slow (7.04s)",
+    "outdated check": "up-to-date | no major outdated signals",
+    "website Health": "live (redirected) | no error | speed: slow (7.04s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "slow website (7.04s)"
   },
   {
     "id": 24,
@@ -26,9 +26,9 @@
     "phone_number": "+92 332 9454799",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "moderate (1.04s)",
+    "speed test": "moderate (1.16s)",
     "outdated check": "up-to-date | no major outdated signals",
-    "website Health": "live | no error | speed: moderate (1.04s) | outdated: up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: moderate (1.16s) | outdated: up-to-date | no major outdated signals",
     "Summary": "no issues"
   },
   {
@@ -42,9 +42,9 @@
     "phone_number": "+92 336 7669965",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "moderate (1.64s)",
+    "speed test": "moderate (1.38s)",
     "outdated check": "up-to-date | no major outdated signals",
-    "website Health": "live | no error | speed: moderate (1.64s) | outdated: up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: moderate (1.38s) | outdated: up-to-date | no major outdated signals",
     "Summary": "no issues"
   },
   {
@@ -58,9 +58,9 @@
     "phone_number": "+92 301 8222271",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "slow (6.09s)",
+    "speed test": "moderate (1.78s)",
     "outdated check": "up-to-date | no major outdated signals",
-    "website Health": "live | no error | speed: slow (6.09s) | outdated: up-to-date | no major outdated signals",
-    "Summary": "slow website (6.09s)"
+    "website Health": "live | no error | speed: moderate (1.78s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "no issues"
   }
 ]
