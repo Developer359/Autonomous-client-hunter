@@ -10,7 +10,6 @@ from bs4 import BeautifulSoup
 BASE_DIR = Path(__file__).resolve().parent
 DATA_STORE_DIR = BASE_DIR / "Data-store"
 INPUT_JSON_PATH = DATA_STORE_DIR / "lead-extract.json"
-# Note: Your Data-store tab showed 'scrape-email-data.py'; writing proper JSON to 'scrape-email-data.json'
 OUTPUT_JSON_PATH = DATA_STORE_DIR / "scrape-email-data.json"
 
 REQUEST_TIMEOUT = 10
