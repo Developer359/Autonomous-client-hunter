@@ -1,0 +1,50 @@
+[
+  {
+    "id": 22,
+    "title": "Dental Avenue Fsd",
+    "address": "350-B Iqra Rd, D Ground Block B People's Colony No 1, Faisalabad, 38000, Pakistan",
+    "google_maps_url": "https://maps.google.com/?cid=9522827165380568720",
+    "cid": "9522827165380568720",
+    "country": "PK",
+    "website": "http://www.dentalavenuefsd.com/",
+    "phone_number": "+92 323 6098989",
+    "total_score": 100,
+    "live & error": "not live | timeout"
+  },
+  {
+    "id": 24,
+    "title": "ALPHA DENTAL | Dr. Muhammad Usama Malik | Oral & Maxillofacial Surgeon | Cosmetic Dentist | Implantologist",
+    "address": "Alpha Dental, 36-B Harianwala chowk, D Ground Block B People's Colony No 1, Faisalabad, 36000, Pakistan",
+    "google_maps_url": "https://maps.google.com/?cid=17469215351337741480",
+    "cid": "17469215351337741480",
+    "country": "PK",
+    "website": "https://oladoc.com/pakistan/faisalabad/dr/dentist/muhammad-usama-malik/1170040",
+    "phone_number": "+92 332 9454799",
+    "total_score": 80,
+    "live & error": "live | no error"
+  },
+  {
+    "id": 25,
+    "title": "Advanced Dental Solutions - Dentist in Faisalabad",
+    "address": "Plot 466-D, near Imam Hussain Road, near Harrian wala Chowk, D Ground Block D People's Colony No 1, Faisalabad, Pakistan",
+    "google_maps_url": "https://maps.google.com/?cid=12184276239004142689",
+    "cid": "12184276239004142689",
+    "country": "PK",
+    "website": "https://oladoc.com/pakistan/faisalabad/dr/dentist/haroon-iftikhar/38329",
+    "phone_number": "+92 336 7669965",
+    "total_score": 80,
+    "live & error": "live | no error"
+  },
+  {
+    "id": 27,
+    "title": "CM Dental Surgery (Dr.Abdul Basit)",
+    "address": "Susan Road, opp. Social Security Hospital, Madina Town, Faisalabad, 38860, Pakistan",
+    "google_maps_url": "https://maps.google.com/?cid=8595421848059578338",
+    "cid": "8595421848059578338",
+    "country": "PK",
+    "website": "https://cmdentalsurgery.netlify.app/",
+    "phone_number": "+92 301 8222271",
+    "total_score": 80,
+    "live & error": "live | no error"
+  }
+]
