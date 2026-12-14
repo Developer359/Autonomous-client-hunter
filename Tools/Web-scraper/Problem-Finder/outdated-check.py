@@ -1,5 +1,7 @@
 import json
 import re
+import time
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse, urlunparse
@@ -12,20 +14,42 @@ WEB_SCRAPER_DIR = Path(__file__).resolve().parents[1]
 DATA_STORE_DIR = WEB_SCRAPER_DIR / "Data-store"
 TARGET_JSON_PATH = DATA_STORE_DIR / "problem-finder-data.json"
 
-REQUEST_TIMEOUT = 12
-CURRENT_YEAR = 2026
-OLD_COPYRIGHT_CUTOFF = 2021
+CONNECT_TIMEOUT = 5
+READ_TIMEOUT = 15
+REQUEST_TIMEOUT = (CONNECT_TIMEOUT, READ_TIMEOUT)
+MAX_RETRIES = 1
+RETRY_BACKOFF_SECONDS = 1.5
+
+CURRENT_YEAR = datetime.now().year
+OLD_COPYRIGHT_CUTOFF = CURRENT_YEAR - 3
 
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/124.0.0.0 Safari/537.36"
-    )
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
 }
 
 COPYRIGHT_REGEX = re.compile(
-    r"(?:©|&copy;|copyright)\s*(?:\d{4}\s*[-–—]\s*)?(20\d{2}|19\d{2})",
+    r"(?:©|&copy;|copyright)\s*(?:all\s+rights\s+reserved\s*)?(?:\d{4}\s*[-–—/]\s*)?(20\d{2}|19\d{2})",
+    re.IGNORECASE,
+)
+
+MODERN_ASSET_REGEX = re.compile(
+    r"(?:/_next/|/__nuxt|@vite|tailwindcss|bootstrap@5|bootstrap\.bundle\.min\.js|react-dom|vue\.global|svelte)",
+    re.IGNORECASE,
+)
+
+LEGACY_JQUERY_SRC_REGEX = re.compile(
+    r"jquery(?:[-.]min)?[-.]?([12])\.\d+(?:\.\d+)?(?:\.min)?\.js",
+    re.IGNORECASE,
+)
+
+LEGACY_BOOTSTRAP_REGEX = re.compile(
+    r"bootstrap(?:[-.]min)?[-.]([23])\.\d+(?:\.\d+)?(?:\.min)?\.(?:css|js)",
     re.IGNORECASE,
 )
 
@@ -61,57 +85,127 @@ def is_lead_live(lead: dict[str, Any]) -> bool:
     return status.startswith("live")
 
 
-def detect_outdated_signals(soup: BeautifulSoup, final_url: str, raw_html: str) -> list[str]:
-    """Inspect HTML structure and metadata with BeautifulSoup for signs of an outdated site."""
+def _extract_latest_copyright_year(soup: BeautifulSoup) -> int | None:
+    """Find the most recent valid copyright year from footer or page text."""
+    footer = soup.find("footer")
+    candidates: list[str] = []
+    if footer:
+        candidates.append(footer.get_text(" ", strip=True))
+    candidates.append(soup.get_text(" ", strip=True))
+
+    years: list[int] = []
+    for text in candidates:
+        for match in COPYRIGHT_REGEX.findall(text):
+            try:
+                year = int(match)
+                if 1995 <= year <= CURRENT_YEAR:
+                    years.append(year)
+            except ValueError:
+                continue
+        if years:
+            return max(years)
+
+    return None
+
+
+def _has_modern_stack_markers(soup: BeautifulSoup) -> bool:
+    """Check script/link/meta tags accurately for modern frontend frameworks or responsive grids."""
+    for tag in soup.find_all(["script", "link"]):
+        asset_url = str(tag.get("src") or tag.get("href") or "")
+        if asset_url and MODERN_ASSET_REGEX.search(asset_url):
+            return True
+
+    generator = soup.find("meta", attrs={"name": re.compile(r"^generator$", re.IGNORECASE)})
+    if generator and generator.get("content"):
+        gen_val = str(generator["content"]).lower()
+        if any(tool in gen_val for tool in ("next.js", "nuxt", "astro", "framer", "webflow", "wix")):
+            return True
+
+    responsive_el = soup.find(
+        attrs={"class": re.compile(r"\b(?:flex|grid|container|container-fluid|row)\b", re.IGNORECASE)}
+    )
+    return responsive_el is not None
+
+
+def detect_outdated_signals(soup: BeautifulSoup, final_url: str) -> list[str]:
+    """Inspect parsed HTML structure and asset references for reliable outdated signals."""
     signals: list[str] = []
 
-    # 1. Not using HTTPS on final resolved URL
+    # 1. Plain HTTP instead of HTTPS on final resolved URL
     parsed_final = urlparse(final_url)
     if parsed_final.scheme == "http":
         signals.append("no https")
 
     # 2. Missing mobile viewport meta tag
     viewport_tag = soup.find("meta", attrs={"name": re.compile(r"^viewport$", re.IGNORECASE)})
-    if not viewport_tag or not viewport_tag.get("content"):
+    if not viewport_tag or not str(viewport_tag.get("content") or "").strip():
         signals.append("missing viewport")
 
-    # 3. Old copyright year in footer/text
-    footer = soup.find("footer")
-    search_text = footer.get_text(" ", strip=True) if footer else soup.get_text(" ", strip=True)
-    years_found: list[int] = []
-    for match in COPYRIGHT_REGEX.findall(search_text):
-        try:
-            year = int(match)
-            if 1990 <= year <= CURRENT_YEAR:
-                years_found.append(year)
-        except ValueError:
-            continue
+    # 3. Stale copyright year
+    latest_year = _extract_latest_copyright_year(soup)
+    if latest_year is not None and latest_year <= OLD_COPYRIGHT_CUTOFF:
+        signals.append(f"old copyright ({latest_year})")
 
-    if years_found:
-        latest_year = max(years_found)
-        if latest_year <= OLD_COPYRIGHT_CUTOFF:
-            signals.append(f"old copyright ({latest_year})")
-
-    # 4. Obsolete HTML tags (<font>, <marquee>, <frameset>, <center>)
+    # 4. Obsolete HTML tags
     obsolete_tags = soup.find_all(["font", "marquee", "frameset", "frame", "center"])
-    if len(obsolete_tags) > 0:
+    if obsolete_tags:
         signals.append("obsolete html tags")
 
-    # 5. Legacy table layout without modern responsive layout markers
+    # 5. Legacy multi-table layout without modern responsive markers
     tables = soup.find_all("table")
-    has_modern_ui = bool(
-        soup.find(attrs={"class": re.compile(r"(flex|grid|container|row|col-)", re.IGNORECASE)})
-        or re.search(r"(next|react|tailwind|vite|astro)", raw_html, re.IGNORECASE)
-    )
-    if len(tables) >= 3 and not has_modern_ui:
+    has_modern_stack = _has_modern_stack_markers(soup)
+    if len(tables) >= 3 and not has_modern_stack:
         signals.append("table-based layout")
 
-    # 6. Very old jQuery (1.x or 2.x) when detected in script srcs
-    jquery_match = re.search(r"jquery[.-]([12])\.\d+(?:\.\d+)?(?:\.min)?\.js", raw_html, re.IGNORECASE)
-    if jquery_match:
-        signals.append(f"legacy jquery {jquery_match.group(1)}.x")
+    # 6. Outdated jQuery (1.x / 2.x) or Bootstrap (2.x / 3.x) in asset URLs
+    for tag in soup.find_all(["script", "link"]):
+        asset_url = str(tag.get("src") or tag.get("href") or "")
+        if not asset_url:
+            continue
+
+        jq_match = LEGACY_JQUERY_SRC_REGEX.search(asset_url)
+        if jq_match:
+            signal = f"legacy jquery {jq_match.group(1)}.x"
+            if signal not in signals:
+                signals.append(signal)
+
+        bs_match = LEGACY_BOOTSTRAP_REGEX.search(asset_url)
+        if bs_match:
+            signal = f"legacy bootstrap {bs_match.group(1)}.x"
+            if signal not in signals:
+                signals.append(signal)
 
     return signals
+
+
+def _fetch_html_with_retry(url: str) -> tuple[str, str]:
+    """Fetch HTML with retry on transient network/5xx errors and return (html, final_url)."""
+    last_exc: requests.RequestException | None = None
+
+    with requests.Session() as session:
+        for attempt in range(MAX_RETRIES + 1):
+            try:
+                response = session.get(
+                    url,
+                    headers=HEADERS,
+                    timeout=REQUEST_TIMEOUT,
+                    allow_redirects=True,
+                )
+                if response.status_code >= 500 and attempt < MAX_RETRIES:
+                    time.sleep(RETRY_BACKOFF_SECONDS * (attempt + 1))
+                    continue
+                response.raise_for_status()
+                return response.text, response.url
+            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+                last_exc = exc
+                if attempt < MAX_RETRIES:
+                    time.sleep(RETRY_BACKOFF_SECONDS * (attempt + 1))
+                    continue
+                raise
+
+    if last_exc:
+        raise last_exc
+    raise requests.exceptions.RequestException("Unknown request error")
 
 
 def check_website_outdated(raw_url: Any) -> str:
@@ -121,19 +215,9 @@ def check_website_outdated(raw_url: Any) -> str:
         return "not checked | invalid url"
 
     try:
-        with requests.Session() as session:
-            response = session.get(
-                url,
-                headers=HEADERS,
-                timeout=REQUEST_TIMEOUT,
-                allow_redirects=True,
-            )
-            response.raise_for_status()
-            raw_html = response.text
-            final_url = response.url
-
+        raw_html, final_url = _fetch_html_with_retry(url)
         soup = BeautifulSoup(raw_html, "html.parser")
-        signals = detect_outdated_signals(soup, final_url, raw_html)
+        signals = detect_outdated_signals(soup, final_url)
 
         if signals:
             return f"outdated | {', '.join(signals[:3])}"

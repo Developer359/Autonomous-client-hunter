@@ -9,11 +9,8 @@
     "website": "http://www.dentalavenuefsd.com/",
     "phone_number": "+92 323 6098989",
     "total_score": 100,
-    "live & error": "live (redirected) | no error",
-    "speed test": "moderate (1.06s)",
-    "outdated check": "up-to-date | no major outdated signals",
-    "website Health": "live (redirected) | no error | speed: moderate (1.06s) | outdated: up-to-date | no major outdated signals",
-    "Summary": "no issues"
+    "live & error": "not live | coming soon / placeholder",
+    "outdated check": null
   },
   {
     "id": 24,
@@ -26,10 +23,7 @@
     "phone_number": "+92 332 9454799",
     "total_score": 80,
     "live & error": "not live | timeout",
-    "speed test": null,
-    "outdated check": null,
-    "website Health": "not live | timeout | speed: skipped | outdated: skipped",
-    "Summary": "not live (timeout)"
+    "outdated check": null
   },
   {
     "id": 25,
@@ -42,10 +36,7 @@
     "phone_number": "+92 336 7669965",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "fast (0.86s)",
-    "outdated check": "up-to-date | no major outdated signals",
-    "website Health": "live | no error | speed: fast (0.86s) | outdated: up-to-date | no major outdated signals",
-    "Summary": "no issues"
+    "outdated check": "up-to-date | no major outdated signals"
   },
   {
     "id": 27,
@@ -58,9 +49,6 @@
     "phone_number": "+92 301 8222271",
     "total_score": 80,
     "live & error": "live | no error",
-    "speed test": "slow (5.02s)",
-    "outdated check": "up-to-date | no major outdated signals",
-    "website Health": "live | no error | speed: slow (5.02s) | outdated: up-to-date | no major outdated signals",
-    "Summary": "slow website (5.02s)"
+    "outdated check": "up-to-date | no major outdated signals"
   }
 ]

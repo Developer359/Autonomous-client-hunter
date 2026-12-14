@@ -11,13 +11,19 @@ WEB_SCRAPER_DIR = Path(__file__).resolve().parents[1]
 DATA_STORE_DIR = WEB_SCRAPER_DIR / "Data-store"
 TARGET_JSON_PATH = DATA_STORE_DIR / "problem-finder-data.json"
 
-REQUEST_TIMEOUT = 15
+CONNECT_TIMEOUT = 5
+READ_TIMEOUT = 15
+REQUEST_TIMEOUT = (CONNECT_TIMEOUT, READ_TIMEOUT)
+MEASURED_SAMPLES = 2
+RETRY_PAUSE_SECONDS = 0.75
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/124.0.0.0 Safari/537.36"
-    )
+    ),
+    "Cache-Control": "no-cache",
 }
 
 
@@ -62,28 +68,61 @@ def classify_speed(elapsed_seconds: float) -> str:
     return f"slow ({rounded:.2f}s)"
 
 
+def _single_request_time(session: requests.Session, url: str) -> float:
+    """Execute one GET request and return total elapsed seconds including body download."""
+    start = time.perf_counter()
+    response = session.get(
+        url,
+        headers=HEADERS,
+        timeout=REQUEST_TIMEOUT,
+        allow_redirects=True,
+    )
+    _ = response.content
+    return time.perf_counter() - start
+
+
 def measure_website_speed(raw_url: Any) -> str:
-    """Measure full HTTP request/response time for a live URL and return speed rating."""
+    """
+    Warm up connection/host, take multiple timed samples, and return the most
+    consistent speed classification.
+    """
     url = normalize_url(raw_url)
     if not url:
         return "error (invalid url)"
 
+    timings: list[float] = []
+    last_error: str | None = None
+
     try:
-        start = time.perf_counter()
         with requests.Session() as session:
-            response = session.get(
-                url,
-                headers=HEADERS,
-                timeout=REQUEST_TIMEOUT,
-                allow_redirects=True,
-            )
-            # Consume body so download timing is included in elapsed measurement
-            _ = response.content
-        elapsed = time.perf_counter() - start
-        return classify_speed(elapsed)
-    except requests.exceptions.Timeout:
-        return f"slow (timeout > {REQUEST_TIMEOUT}s)"
-    except requests.exceptions.RequestException as exc:
+            # Warm-up hit helps wake sleeping/cold-start hosts before timing
+            try:
+                _ = _single_request_time(session, url)
+                time.sleep(RETRY_PAUSE_SECONDS)
+            except requests.exceptions.Timeout:
+                last_error = f"slow (timeout > {READ_TIMEOUT}s)"
+            except requests.RequestException as exc:
+                last_error = f"error ({exc.__class__.__name__})"
+
+            for attempt in range(MEASURED_SAMPLES):
+                try:
+                    elapsed = _single_request_time(session, url)
+                    timings.append(elapsed)
+                    if attempt < MEASURED_SAMPLES - 1:
+                        time.sleep(RETRY_PAUSE_SECONDS)
+                except requests.exceptions.Timeout:
+                    last_error = f"slow (timeout > {READ_TIMEOUT}s)"
+                except requests.RequestException as exc:
+                    last_error = f"error ({exc.__class__.__name__})"
+
+        if timings:
+            # Use fastest measured sample to filter out single-request network spikes
+            best_timing = min(timings)
+            return classify_speed(best_timing)
+
+        return last_error or "error (unknown)"
+
+    except requests.RequestException as exc:
         return f"error ({exc.__class__.__name__})"
 
 
@@ -117,7 +156,6 @@ def run_speed_check(json_path: Path = TARGET_JSON_PATH) -> list[dict[str, Any]]:
             status_msg = f"speed test -> {speed_result}"
 
         updated_leads.append(current_lead)
-        # Write progressively so non-live and tested leads are saved in order
         save_json(updated_leads + leads[index:], json_path)
 
         print(f"[{index}/{total}] {current_lead.get('title', 'Unknown')} -> {status_msg}")
