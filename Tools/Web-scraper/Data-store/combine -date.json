@@ -10,8 +10,8 @@
     "phone_number": "+92 323 6098989",
     "total_score": 100,
     "email": "invalid email",
-    "website health": "live (redirected) | no error | speed: slow (7.04s) | outdated: up-to-date | no major outdated signals",
-    "problem summary": "slow website (7.04s)"
+    "website health": "not live | coming soon / placeholder | speed: skipped | outdated: skipped",
+    "problem summary": "not live (coming soon / placeholder)"
   },
   {
     "id": 24,
@@ -24,7 +24,7 @@
     "phone_number": "+92 332 9454799",
     "total_score": 80,
     "email": "care@oladoc.com",
-    "website health": "live | no error | speed: moderate (1.16s) | outdated: up-to-date | no major outdated signals",
+    "website health": "live | no error | speed: fast (0.12s) | outdated: up-to-date | no major outdated signals",
     "problem summary": "no issues"
   },
   {
@@ -38,7 +38,7 @@
     "phone_number": "+92 336 7669965",
     "total_score": 80,
     "email": "care@oladoc.com",
-    "website health": "live | no error | speed: moderate (1.38s) | outdated: up-to-date | no major outdated signals",
+    "website health": "live | no error | speed: fast (0.08s) | outdated: up-to-date | no major outdated signals",
     "problem summary": "no issues"
   },
   {
@@ -52,7 +52,7 @@
     "phone_number": "+92 301 8222271",
     "total_score": 80,
     "email": "invalid email",
-    "website health": "live | no error | speed: moderate (1.78s) | outdated: up-to-date | no major outdated signals",
+    "website health": "live | no error | speed: moderate (1.33s) | outdated: up-to-date | no major outdated signals",
     "problem summary": "no issues"
   }
 ]

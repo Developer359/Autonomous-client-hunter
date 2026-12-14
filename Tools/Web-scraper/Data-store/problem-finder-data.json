@@ -10,7 +10,10 @@
     "phone_number": "+92 323 6098989",
     "total_score": 100,
     "live & error": "not live | coming soon / placeholder",
-    "outdated check": null
+    "speed test": null,
+    "outdated check": null,
+    "website Health": "not live | coming soon / placeholder | speed: skipped | outdated: skipped",
+    "Summary": "not live (coming soon / placeholder)"
   },
   {
     "id": 24,
@@ -22,8 +25,11 @@
     "website": "https://oladoc.com/pakistan/faisalabad/dr/dentist/muhammad-usama-malik/1170040",
     "phone_number": "+92 332 9454799",
     "total_score": 80,
-    "live & error": "not live | timeout",
-    "outdated check": null
+    "live & error": "live | no error",
+    "speed test": "fast (0.12s)",
+    "outdated check": "up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: fast (0.12s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "no issues"
   },
   {
     "id": 25,
@@ -36,7 +42,10 @@
     "phone_number": "+92 336 7669965",
     "total_score": 80,
     "live & error": "live | no error",
-    "outdated check": "up-to-date | no major outdated signals"
+    "speed test": "fast (0.08s)",
+    "outdated check": "up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: fast (0.08s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "no issues"
   },
   {
     "id": 27,
@@ -49,6 +58,9 @@
     "phone_number": "+92 301 8222271",
     "total_score": 80,
     "live & error": "live | no error",
-    "outdated check": "up-to-date | no major outdated signals"
+    "speed test": "moderate (1.33s)",
+    "outdated check": "up-to-date | no major outdated signals",
+    "website Health": "live | no error | speed: moderate (1.33s) | outdated: up-to-date | no major outdated signals",
+    "Summary": "no issues"
   }
 ]
