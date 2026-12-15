@@ -6,7 +6,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 SCRIPTS = [
-    BASE_DIR / "google-map.py",
+    BASE_DIR / "googlemap.py",
     BASE_DIR / "Filter" / "filter-main.py",
 ]
 
