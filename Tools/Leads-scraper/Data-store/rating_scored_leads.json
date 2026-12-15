@@ -1,74 +1,151 @@
 [
   {
-    "address": "13-K, Moaiz Center, Bhittai Rd, F-7 Markaz F 7 Markaz F-7, Islamabad, 44210, Pakistan",
-    "cid": "9183837378335681585",
+    "address": "Block, KDA Market, 3 Fatima St, Block 3 Gulshan-e-Iqbal, Karachi, 75300, Pakistan",
+    "cid": "2352596056484477340",
     "country": "PK",
-    "fid": "0x38dfbf3e510a6eef:0x7f738b7002a72c31",
-    "google_maps_url": "https://maps.google.com/?cid=9183837378335681585",
-    "international_phone_number": "+92 311 1117546",
-    "latitude": 33.7191706,
-    "longitude": 73.05489109999999,
+    "fid": "0x3eb33f0070e5bf59:0x20a619a616bdf99c",
+    "google_maps_url": "https://maps.google.com/?cid=2352596056484477340",
+    "international_phone_number": "+92 337 2427774",
+    "latitude": 24.929259,
+    "longitude": 67.0937313,
     "opening_hours": {
-      "Friday": "11 AM–9 PM",
-      "Monday": "11 AM–9 PM",
-      "Saturday": "11 AM–9 PM",
-      "Sunday": "Closed",
-      "Thursday": "11 AM–9 PM",
-      "Tuesday": "11 AM–9 PM",
-      "Wednesday": "11 AM–9 PM"
+      "Friday": "11:30 AM–7:30 PM",
+      "Monday": "12–7:30 AM",
+      "Saturday": "11:30 AM–7:30 PM",
+      "Sunday": "11:30 AM–12 AM",
+      "Thursday": "12–7:30 AM, 11:30 AM–7:30 PM",
+      "Tuesday": "11:30 AM–12 AM",
+      "Wednesday": "12–7:30 AM, 11:30 AM–12 AM"
     },
-    "phone_number": "+92 311 1117546",
-    "place_id": "ChIJ724KUT6_3zgRMSynAnCLc38",
+    "phone_number": "+92 337 2427774",
+    "place_id": "ChIJWb_lcAA_sz4RnPm9FqYZpiA",
     "position": 1,
-    "rating": 4.9,
-    "rating_count": 1304,
+    "rating": 4.7,
+    "rating_count": 55,
     "timezone": "Asia/Karachi",
-    "title": "Venus Aesthetics | F-7 Markaz | Islamabad",
+    "title": "Aesthetic Concept Clinic",
     "type": "Skin care clinic",
     "types": [
       "Skin care clinic",
+      "Medical clinic"
+    ],
+    "website": "https://aestheticconceptclinic.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "19:30",
+          "open": "11:30"
+        }
+      ],
+      "monday": [],
+      "saturday": [
+        {
+          "close": "19:30",
+          "open": "11:30"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "07:30",
+          "next_day": true,
+          "open": "11:30"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "19:30",
+          "open": "11:30"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "07:30",
+          "next_day": true,
+          "open": "11:30"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "07:30",
+          "next_day": true,
+          "open": "11:30"
+        }
+      ]
+    },
+    "review_score_50": 20,
+    "rating_score_40": 40
+  },
+  {
+    "address": "39C, 10th Street, Khayaban-e-Mujahid, DHA Phase 5 Defence V Defence Housing Authority, Karachi, 75500, Pakistan",
+    "cid": "13491270723034440677",
+    "country": "PK",
+    "fid": "0x3eb33dda2086c215:0xbb3a9f3e271863e5",
+    "google_maps_url": "https://maps.google.com/?cid=13491270723034440677",
+    "international_phone_number": "+92 321 1225719",
+    "latitude": 24.8136554,
+    "longitude": 67.05187289999999,
+    "opening_hours": {
+      "Friday": "12–8 PM",
+      "Monday": "12–8 PM",
+      "Saturday": "12–8 PM",
+      "Sunday": "Closed",
+      "Thursday": "12–8 PM",
+      "Tuesday": "12–8 PM",
+      "Wednesday": "12–8 PM"
+    },
+    "phone_number": "+92 321 1225719",
+    "place_id": "ChIJFcKGINo9sz4R5WMYJz6fOrs",
+    "position": 2,
+    "rating": 4.8,
+    "rating_count": 418,
+    "timezone": "Asia/Karachi",
+    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – DHA Phase 5, Karachi",
+    "type": "Skin care clinic",
+    "types": [
+      "Skin care clinic",
+      "Dermatologist",
       "Facial spa",
       "Hair removal service",
       "Laser hair removal service",
       "Medical spa"
     ],
-    "website": "https://venusaesthetics.pk/locations/islamabad/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=f-7-markaz",
+    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-dha-phase-5-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-dha-phase-5",
     "weekly_hours": {
       "friday": [
         {
-          "close": "21:00",
-          "open": "11:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "monday": [
         {
-          "close": "21:00",
-          "open": "11:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "saturday": [
         {
-          "close": "21:00",
-          "open": "11:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "sunday": [],
       "thursday": [
         {
-          "close": "21:00",
-          "open": "11:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "tuesday": [
         {
-          "close": "21:00",
-          "open": "11:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "wednesday": [
         {
-          "close": "21:00",
-          "open": "11:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ]
     },
@@ -76,151 +153,153 @@
     "rating_score_40": 40
   },
   {
-    "address": "Plaza 4, Rana Market, F-7/2 F 7/2 F-7, Islamabad, 45000, Pakistan",
-    "cid": "5955449541998104354",
+    "address": "Plot 124 C Mezzanine Floor, Al Imran Centre, Main Tariq Rd, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
+    "cid": "12130866422217464889",
     "country": "PK",
-    "fid": "0x38dfbf7abc3c908b:0x52a601ce1c8f4f22",
-    "google_maps_url": "https://maps.google.com/?cid=5955449541998104354",
-    "international_phone_number": "+92 301 1111110",
-    "latitude": 33.721407299999996,
-    "longitude": 73.0511459,
+    "fid": "0x3eb33f3448dcdb7d:0xa8597ebd29fc5c39",
+    "google_maps_url": "https://maps.google.com/?cid=12130866422217464889",
+    "international_phone_number": "+92 304 1113666",
+    "latitude": 24.867260899999998,
+    "longitude": 67.0568746,
     "opening_hours": {
-      "Friday": "12–11 PM",
-      "Monday": "12–11 PM",
-      "Saturday": "12–11 PM",
+      "Friday": "12–8 PM",
+      "Monday": "12–8 PM",
+      "Saturday": "12–8 PM",
       "Sunday": "Closed",
-      "Thursday": "12–11 PM",
-      "Tuesday": "12–11 PM",
-      "Wednesday": "12–11 PM"
+      "Thursday": "12–8 PM",
+      "Tuesday": "12–8 PM",
+      "Wednesday": "12–8 PM"
     },
-    "phone_number": "+92 301 1111110",
-    "place_id": "ChIJi5A8vHq_3zgRIk-PHM4BplI",
-    "position": 2,
-    "rating": 4.9,
-    "rating_count": 1355,
+    "phone_number": "+92 304 1113666",
+    "place_id": "ChIJfdvcSDQ_sz4ROVz8Kb1-Wag",
+    "position": 3,
+    "rating": 4.5,
+    "rating_count": 378,
     "timezone": "Asia/Karachi",
-    "title": "Estheticare",
+    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – Tariq Road, Karachi",
     "type": "Skin care clinic",
     "types": [
       "Skin care clinic",
-      "Hair transplantation clinic",
-      "Laser hair removal service",
-      "Medical spa",
-      "Plastic surgeon",
-      "Plastic surgery clinic",
       "Dermatologist",
-      "Specialized clinic",
-      "Surgeon"
+      "Facial spa",
+      "Hair removal service",
+      "Laser hair removal service",
+      "Medical spa"
     ],
-    "website": "https://estheticareclinic.com/",
+    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-tariq-road-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-tariq-road",
     "weekly_hours": {
       "friday": [
         {
-          "close": "23:00",
+          "close": "20:00",
           "open": "12:00"
         }
       ],
       "monday": [
         {
-          "close": "23:00",
+          "close": "20:00",
           "open": "12:00"
         }
       ],
       "saturday": [
         {
-          "close": "23:00",
+          "close": "20:00",
           "open": "12:00"
         }
       ],
       "sunday": [],
       "thursday": [
         {
-          "close": "23:00",
+          "close": "20:00",
           "open": "12:00"
         }
       ],
       "tuesday": [
         {
-          "close": "23:00",
+          "close": "20:00",
           "open": "12:00"
         }
       ],
       "wednesday": [
         {
-          "close": "23:00",
+          "close": "20:00",
           "open": "12:00"
         }
       ]
     },
-    "review_score_50": 50,
-    "rating_score_40": 40
+    "review_score_50": 35,
+    "rating_score_40": 35
   },
   {
-    "address": "First Floor, 13A, Khayal Plaza, Office # 101 Kohistan Rd, F-8 Markaz F 8 Markaz F-8, Islamabad, 44220, Pakistan",
-    "cid": "16563054076811300567",
+    "address": "D, 43 Alfalah Road, Block H North Nazimabad Town, Karachi, Pakistan",
+    "cid": "9809680205847438960",
     "country": "PK",
-    "fid": "0x38dfbf9b9fe0bd9d:0xe5dbc9ed93ec4ed7",
-    "google_maps_url": "https://maps.google.com/?cid=16563054076811300567",
-    "international_phone_number": "+92 343 0000422",
-    "latitude": 33.7112878,
-    "longitude": 73.0417863,
+    "fid": "0x3eb33fab9afd0b5d:0x8822fc2c5db7a670",
+    "google_maps_url": "https://maps.google.com/?cid=9809680205847438960",
+    "international_phone_number": "+92 300 1482200",
+    "latitude": 24.9397061,
+    "longitude": 67.0465293,
     "opening_hours": {
-      "Friday": "10 AM–7 PM",
-      "Monday": "10 AM–7 PM",
-      "Saturday": "10 AM–7 PM",
+      "Friday": "12–8 PM",
+      "Monday": "12–8 PM",
+      "Saturday": "12–8 PM",
       "Sunday": "Closed",
-      "Thursday": "10 AM–7 PM",
-      "Tuesday": "10 AM–7 PM",
-      "Wednesday": "10 AM–7 PM"
+      "Thursday": "12–8 PM",
+      "Tuesday": "12–8 PM",
+      "Wednesday": "12–8 PM"
     },
-    "phone_number": "+92 343 0000422",
-    "place_id": "ChIJnb3gn5u_3zgR107sk-3J2-U",
-    "position": 3,
-    "rating": 4.9,
-    "rating_count": 546,
+    "phone_number": "+92 300 1482200",
+    "place_id": "ChIJXQv9mqs_sz4RcKa3XSz8Iog",
+    "position": 4,
+    "rating": 4.7,
+    "rating_count": 554,
     "timezone": "Asia/Karachi",
-    "title": "Islamabad Aesthetic Center - IAC",
+    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – North Nazimabad, Karachi",
     "type": "Skin care clinic",
     "types": [
-      "Skin care clinic"
+      "Skin care clinic",
+      "Dermatologist",
+      "Facial spa",
+      "Hair removal service",
+      "Laser hair removal service",
+      "Medical spa"
     ],
-    "website": "https://islamabadaestheticcenter.com/",
+    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-north-nazimabad-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-north-nazimabad",
     "weekly_hours": {
       "friday": [
         {
-          "close": "19:00",
-          "open": "10:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "monday": [
         {
-          "close": "19:00",
-          "open": "10:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "saturday": [
         {
-          "close": "19:00",
-          "open": "10:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "sunday": [],
       "thursday": [
         {
-          "close": "19:00",
-          "open": "10:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "tuesday": [
         {
-          "close": "19:00",
-          "open": "10:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "wednesday": [
         {
-          "close": "19:00",
-          "open": "10:00"
+          "close": "20:00",
+          "open": "12:00"
         }
       ]
     },
@@ -228,371 +307,225 @@
     "rating_score_40": 40
   },
   {
-    "address": "Besides Studio M & Kitchen Cuisine Restaurant, Allah Wali Market, 1 Street 33, F-8/1 F 8/1 F-8, Islamabad, 44220, Pakistan",
-    "cid": "11831010206286950031",
+    "address": "Ground floor 123 A, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
+    "cid": "2680993670953604639",
     "country": "PK",
-    "fid": "0x38dfbf08effa8d9f:0xa430311967c12e8f",
-    "google_maps_url": "https://maps.google.com/?cid=11831010206286950031",
-    "international_phone_number": "+92 305 5181166",
-    "latitude": 33.7061886,
-    "longitude": 73.0377925,
+    "fid": "0x3eb33db1cccfa80d:0x2534cd8a0a42961f",
+    "google_maps_url": "https://maps.google.com/?cid=2680993670953604639",
+    "international_phone_number": "+92 325 2442555",
+    "latitude": 24.867084,
+    "longitude": 67.05641039999999,
     "opening_hours": {
-      "Friday": "10 AM–7 PM",
-      "Monday": "10 AM–7 PM",
-      "Saturday": "10 AM–7 PM",
-      "Sunday": "Closed",
-      "Thursday": "10 AM–7 PM",
-      "Tuesday": "10 AM–7 PM",
-      "Wednesday": "10 AM–7 PM"
+      "Friday": "12–9 PM",
+      "Monday": "12–9 PM",
+      "Saturday": "12–9 PM",
+      "Sunday": "12–9 PM",
+      "Thursday": "12–9 PM",
+      "Tuesday": "12–9 PM",
+      "Wednesday": "12–9 PM"
     },
-    "phone_number": "+92 305 5181166",
-    "place_id": "ChIJn4367wi_3zgRjy7BZxkxMKQ",
-    "position": 4,
-    "rating": 4.9,
-    "rating_count": 1197,
-    "timezone": "Asia/Karachi",
-    "title": "Le Lotus Clinique",
-    "type": "Dermatologist",
-    "types": [
-      "Dermatologist"
-    ],
-    "website": "http://www.lelotus.pk/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "19:00",
-          "open": "10:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "19:00",
-          "open": "10:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "19:00",
-          "open": "10:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "19:00",
-          "open": "10:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "19:00",
-          "open": "10:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "19:00",
-          "open": "10:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40
-  },
-  {
-    "address": "OFFICE NUMBER LG 20, 21 Interlace Rd, I-8 Markaz I 8 Markaz I-8, Islamabad, 44000, Pakistan",
-    "cid": "5065320546483978063",
-    "country": "PK",
-    "fid": "0x38df95007865c76f:0x464ba23326aa3f4f",
-    "google_maps_url": "https://maps.google.com/?cid=5065320546483978063",
-    "international_phone_number": "+92 333 0030084",
-    "latitude": 33.667026,
-    "longitude": 73.0766467,
-    "opening_hours": {
-      "Friday": "Open 24 hours",
-      "Monday": "Open 24 hours",
-      "Saturday": "Open 24 hours",
-      "Sunday": "Open 24 hours",
-      "Thursday": "Open 24 hours",
-      "Tuesday": "Open 24 hours",
-      "Wednesday": "Open 24 hours"
-    },
-    "phone_number": "+92 333 0030084",
-    "place_id": "ChIJb8dleACV3zgRTz-qJjOiS0Y",
+    "phone_number": "+92 325 2442555",
+    "place_id": "ChIJDajPzLE9sz4RH5ZCCorNNCU",
     "position": 5,
     "rating": 4.8,
-    "rating_count": 646,
+    "rating_count": 473,
     "timezone": "Asia/Karachi",
-    "title": "Glamorous Aesthetics Islamabad - Skin Specialists, Fractional Co2, Skincare, Fillers, Botox, Threads, Dermatologists",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic"
-    ],
-    "website": "https://www.glamaesthetics.com.pk/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "24:00",
-          "open": "00:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "24:00",
-          "open": "00:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "24:00",
-          "open": "00:00"
-        }
-      ],
-      "sunday": [
-        {
-          "close": "24:00",
-          "open": "00:00"
-        }
-      ],
-      "thursday": [
-        {
-          "close": "24:00",
-          "open": "00:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "24:00",
-          "open": "00:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "24:00",
-          "open": "00:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40
-  },
-  {
-    "address": "House#1-B Street No. 18, F-8/2 F 8/2 F-8, Islamabad, 44000, Pakistan",
-    "cid": "5148146187739000029",
-    "country": "PK",
-    "fid": "0x38dfeaaa3b06afd7:0x4771e3ae83f6ecdd",
-    "google_maps_url": "https://maps.google.com/?cid=5148146187739000029",
-    "international_phone_number": "+92 321 5084866",
-    "latitude": 33.7163069,
-    "longitude": 73.0376817,
-    "opening_hours": {
-      "Friday": "2:30–8 PM",
-      "Monday": "1–8 PM",
-      "Saturday": "1–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "1–8 PM",
-      "Tuesday": "1–8 PM",
-      "Wednesday": "1–8 PM"
-    },
-    "phone_number": "+92 321 5084866",
-    "place_id": "ChIJ168GO6rq3zgR3ez2g67jcUc",
-    "position": 6,
-    "rating": 4.8,
-    "rating_count": 430,
-    "timezone": "Asia/Karachi",
-    "title": "Dr Nadia’s Aesthetics",
+    "title": "Marbella Aesthetic Clinic",
     "type": "Skin care clinic",
     "types": [
       "Skin care clinic",
-      "Laser hair removal service",
-      "Dermatologist"
+      "Dermatologist",
+      "Facial spa",
+      "Hair removal service",
+      "Laser hair removal service"
     ],
-    "website": "https://drnadiasaesthetics.com/",
+    "website": "https://marbellaaesthetic.com/",
     "weekly_hours": {
       "friday": [
         {
-          "close": "20:00",
-          "open": "14:30"
+          "close": "21:00",
+          "open": "12:00"
         }
       ],
       "monday": [
         {
-          "close": "20:00",
-          "open": "13:00"
+          "close": "21:00",
+          "open": "12:00"
         }
       ],
       "saturday": [
         {
-          "close": "20:00",
-          "open": "13:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "13:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "13:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "13:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40
-  },
-  {
-    "address": "1 Street 62 Ismail Zabeeh, Road, F-8/4 F 8/4 F-8, Islamabad, 44000, Pakistan",
-    "cid": "2347608007030400490",
-    "country": "PK",
-    "fid": "0x38dfbfb01ec332c7:0x2094610b52e8e5ea",
-    "google_maps_url": "https://maps.google.com/?cid=2347608007030400490",
-    "international_phone_number": "+92 51 2280747",
-    "latitude": 33.7108826,
-    "longitude": 73.0509735,
-    "opening_hours": {
-      "Friday": "10 AM–8 PM",
-      "Monday": "10 AM–8 PM",
-      "Saturday": "10 AM–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "10 AM–8 PM",
-      "Tuesday": "10 AM–8 PM",
-      "Wednesday": "10 AM–8 PM"
-    },
-    "phone_number": "+92 51 2280747",
-    "place_id": "ChIJxzLDHrC_3zgR6uXoUgthlCA",
-    "position": 7,
-    "rating": 4.8,
-    "rating_count": 521,
-    "timezone": "Asia/Karachi",
-    "title": "Cosmetic Laser & Skin Clinic |Best Aesthetic Clinic in Islamabad|Best Laser Treatment |Best Dermatologist in Islamabad",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic"
-    ],
-    "website": "https://clscpk.com/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40
-  },
-  {
-    "address": "12-G, AIH BUILDING, markaz, G-8 Markaz G 8 Markaz G-8, Islamabad, 44080, Pakistan",
-    "cid": "5988428071650559726",
-    "country": "PK",
-    "fid": "0x38dfbf8a4cdd5f09:0x531b2b9a65b586ee",
-    "google_maps_url": "https://maps.google.com/?cid=5988428071650559726",
-    "international_phone_number": "+92 51 8435310",
-    "latitude": 33.69661,
-    "longitude": 73.0504759,
-    "opening_hours": {
-      "Friday": "10 AM–8 PM",
-      "Monday": "10 AM–8 PM",
-      "Saturday": "10 AM–8 PM",
-      "Sunday": "10 AM–3 PM",
-      "Thursday": "10 AM–8 PM",
-      "Tuesday": "10 AM–8 PM",
-      "Wednesday": "10 AM–8 PM"
-    },
-    "phone_number": "+92 51 8435310",
-    "place_id": "ChIJCV_dTIq_3zgR7oa1ZZorG1M",
-    "position": 8,
-    "rating": 5,
-    "rating_count": 309,
-    "timezone": "Asia/Karachi",
-    "title": "Skin Aesthetics & Laser clinic,📍 AIH, G-8 Markaz, Islamabad",
-    "type": "Dermatologist",
-    "types": [
-      "Dermatologist"
-    ],
-    "website": "https://aih.com.pk/departments/aesthetic-laser-clinic/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "12:00"
         }
       ],
       "sunday": [
         {
-          "close": "15:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "12:00"
         }
       ],
       "thursday": [
         {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40
+  },
+  {
+    "address": "235C Masjid-e-Tayyaba St, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
+    "cid": "12470586050312637110",
+    "country": "PK",
+    "fid": "0x3eb33faea3f5fb1d:0xad106bf0d5d38ab6",
+    "google_maps_url": "https://maps.google.com/?cid=12470586050312637110",
+    "international_phone_number": "+92 334 3922230",
+    "latitude": 24.8638338,
+    "longitude": 67.0562163,
+    "opening_hours": {
+      "Friday": "12–8 PM",
+      "Monday": "12–8 PM",
+      "Saturday": "12–8 PM",
+      "Sunday": "Closed",
+      "Thursday": "12–8 PM",
+      "Tuesday": "12–8 PM",
+      "Wednesday": "12–8 PM"
+    },
+    "phone_number": "+92 334 3922230",
+    "place_id": "ChIJHfv1o64_sz4RtorT1fBrEK0",
+    "position": 6,
+    "rating": 4.7,
+    "rating_count": 54,
+    "timezone": "Asia/Karachi",
+    "title": "SK Aesthetics Clinic by Dr. Sidra Kanwal P.E.C.H.S Block-2 Karachi",
+    "type": "Skin care clinic",
+    "types": [
+      "Skin care clinic"
+    ],
+    "weekly_hours": {
+      "friday": [
+        {
           "close": "20:00",
-          "open": "10:00"
+          "open": "12:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
         }
       ],
       "tuesday": [
         {
           "close": "20:00",
-          "open": "10:00"
+          "open": "12:00"
         }
       ],
       "wednesday": [
         {
           "close": "20:00",
-          "open": "10:00"
+          "open": "12:00"
+        }
+      ]
+    },
+    "review_score_50": 20,
+    "rating_score_40": 40
+  },
+  {
+    "address": "2nd Floor, 130-C Main Korangi Rd, near Masjid-e-Tooba, D.H.A. Phase 1 Karachi, 75500, Pakistan",
+    "cid": "17973430201623021832",
+    "country": "PK",
+    "fid": "0x3eb33d0f3f4f4f1f:0xf96e738a83048908",
+    "google_maps_url": "https://maps.google.com/?cid=17973430201623021832",
+    "international_phone_number": "+92 330 3412233",
+    "latitude": 24.8437394,
+    "longitude": 67.0552151,
+    "opening_hours": {
+      "Friday": "11 AM–8 PM",
+      "Monday": "11 AM–8 PM",
+      "Saturday": "11 AM–8 PM",
+      "Sunday": "Closed",
+      "Thursday": "11 AM–8 PM",
+      "Tuesday": "11 AM–8 PM",
+      "Wednesday": "11 AM–8 PM"
+    },
+    "phone_number": "+92 330 3412233",
+    "place_id": "ChIJH09PPw89sz4RCIkEg4pzbvk",
+    "position": 7,
+    "rating": 4.8,
+    "rating_count": 372,
+    "timezone": "Asia/Karachi",
+    "title": "# Hash Clinics - Skin Specialist & Aesthetics",
+    "type": "Skin care clinic",
+    "types": [
+      "Skin care clinic",
+      "Dermatologist",
+      "Laser hair removal service"
+    ],
+    "website": "https://www.hashclinics.pk/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
         }
       ]
     },
@@ -600,90 +533,14 @@
     "rating_score_40": 40
   },
   {
-    "address": "Sarran Plaza, sagheer market, Street 40, F-10/4 F 10/4 F-10, Islamabad, 04412, Pakistan",
-    "cid": "17069518616051713055",
+    "address": "127 2nd floor Street 16, DHA phase 7/2, Phase 2 Commercial Area Defence Housing Authority, Karachi, 75500, Pakistan",
+    "cid": "15382796094209398436",
     "country": "PK",
-    "fid": "0x38dfbf61f1b23a35:0xece31cbe3cae041f",
-    "google_maps_url": "https://maps.google.com/?cid=17069518616051713055",
-    "international_phone_number": "+92 333 0300223",
-    "latitude": 33.6909208,
-    "longitude": 73.0118447,
-    "opening_hours": {
-      "Friday": "11 AM–7 PM",
-      "Monday": "11 AM–7 PM",
-      "Saturday": "11 AM–7 PM",
-      "Sunday": "Closed",
-      "Thursday": "11 AM–7 PM",
-      "Tuesday": "11 AM–7 PM",
-      "Wednesday": "11 AM–7 PM"
-    },
-    "phone_number": "+92 333 0300223",
-    "place_id": "ChIJNTqy8WG_3zgRHwSuPL4c4-w",
-    "position": 9,
-    "rating": 4.9,
-    "rating_count": 165,
-    "timezone": "Asia/Karachi",
-    "title": "Skin & Aesthetic Clinic By Dr. Lubna Zahir",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic",
-      "Hair removal service",
-      "Laser hair removal service",
-      "Medical spa",
-      "Dermatologist"
-    ],
-    "website": "https://drlubnazahir.com.pk/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "19:00",
-          "open": "11:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "19:00",
-          "open": "11:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "19:00",
-          "open": "11:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "19:00",
-          "open": "11:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "19:00",
-          "open": "11:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "19:00",
-          "open": "11:00"
-        }
-      ]
-    },
-    "review_score_50": 30,
-    "rating_score_40": 40
-  },
-  {
-    "address": "3rd floor Royli Saloon, Behind Behbood F-6, Super, F 6 Markaz Market, Islamabad, 44220, Pakistan",
-    "cid": "5259185480980436600",
-    "country": "PK",
-    "fid": "0x38dfbf3b33a6bc0f:0x48fc6154a1bb1678",
-    "google_maps_url": "https://maps.google.com/?cid=5259185480980436600",
-    "international_phone_number": "+92 311 1184224",
-    "latitude": 33.7299408,
-    "longitude": 73.07630259999999,
+    "fid": "0x3eb33d004c1e7789:0xd57aab8bcf9e16a4",
+    "google_maps_url": "https://maps.google.com/?cid=15382796094209398436",
+    "international_phone_number": "+92 311 1100494",
+    "latitude": 24.8289089,
+    "longitude": 67.07378659999999,
     "opening_hours": {
       "Friday": "11 AM–9 PM",
       "Monday": "11 AM–9 PM",
@@ -693,22 +550,17 @@
       "Tuesday": "11 AM–9 PM",
       "Wednesday": "11 AM–9 PM"
     },
-    "phone_number": "+92 311 1184224",
-    "place_id": "ChIJD7ymMzu_3zgReBa7oVRh_Eg",
-    "position": 10,
-    "rating": 4.7,
-    "rating_count": 1108,
+    "phone_number": "+92 311 1100494",
+    "place_id": "ChIJiXceTAA9sz4RpBaez4uretU",
+    "position": 8,
+    "rating": 4.8,
+    "rating_count": 2628,
     "timezone": "Asia/Karachi",
-    "title": "Aesthetics Lab",
+    "title": "Estetica Skin & Laser Karachi Pakistan",
     "type": "Skin care clinic",
     "types": [
-      "Skin care clinic",
-      "Dermatologist",
-      "Facial spa",
-      "Laser hair removal service",
-      "Tattoo removal service"
+      "Skin care clinic"
     ],
-    "website": "https://aestheticslab.pk/",
     "weekly_hours": {
       "friday": [
         {
@@ -754,6 +606,161 @@
       ]
     },
     "review_score_50": 50,
+    "rating_score_40": 40
+  },
+  {
+    "address": "FL-3/9-Block-4, Allama Shabbir Ahmed Usmani Road, e Iqbal, Block 4 Gulshan, Karachi, 75300, Pakistan",
+    "cid": "14353061214502708672",
+    "country": "PK",
+    "fid": "0x3eb339003dd71f2b:0xc7305120f9dee5c0",
+    "google_maps_url": "https://maps.google.com/?cid=14353061214502708672",
+    "international_phone_number": "+92 302 5817168",
+    "latitude": 24.9309656,
+    "longitude": 67.09958809999999,
+    "opening_hours": {
+      "Friday": "12–8 PM",
+      "Monday": "12–8 PM",
+      "Saturday": "12–8 PM",
+      "Sunday": "Closed",
+      "Thursday": "12–8 PM",
+      "Tuesday": "12–8 PM",
+      "Wednesday": "12–8 PM"
+    },
+    "phone_number": "+92 302 5817168",
+    "place_id": "ChIJKx_XPQA5sz4RwOXe-SBRMMc",
+    "position": 9,
+    "rating": 4.8,
+    "rating_count": 212,
+    "timezone": "Asia/Karachi",
+    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – Gulshan-e-Iqbal, Karachi",
+    "type": "Skin care clinic",
+    "types": [
+      "Skin care clinic",
+      "Dermatologist",
+      "Facial spa",
+      "Hair removal service",
+      "Laser hair removal service",
+      "Medical spa"
+    ],
+    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-gulshan-e-iqbal-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-gulshan-e-iqbal",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:00",
+          "open": "12:00"
+        }
+      ]
+    },
+    "review_score_50": 40,
+    "rating_score_40": 40
+  },
+  {
+    "address": "2nd Floor, 6-C, Main Khayaban-e-Bukhari, D.H.A Phase 6 Bukhari Commercial Area Phase 6 Defence Housing Authority, Karachi, 75500, Pakistan",
+    "cid": "16026166574915295346",
+    "country": "PK",
+    "fid": "0x3eb33d443328d91f:0xde686196f1109872",
+    "google_maps_url": "https://maps.google.com/?cid=16026166574915295346",
+    "international_phone_number": "+92 334 8881228",
+    "latitude": 24.7949533,
+    "longitude": 67.0652142,
+    "opening_hours": {
+      "Friday": "12–9 PM",
+      "Monday": "12–9 PM",
+      "Saturday": "12–9 PM",
+      "Sunday": "12–9 PM",
+      "Thursday": "12–9 PM",
+      "Tuesday": "12–9 PM",
+      "Wednesday": "12–9 PM"
+    },
+    "phone_number": "+92 334 8881228",
+    "place_id": "ChIJH9koM0Q9sz4RcpgQ8ZZhaN4",
+    "position": 10,
+    "rating": 4.8,
+    "rating_count": 94,
+    "timezone": "Asia/Karachi",
+    "title": "Estera Aesthetics - Skin, Hair and Laser Clinic in Karachi",
+    "type": "Skin care clinic",
+    "types": [
+      "Skin care clinic",
+      "Laser hair removal service"
+    ],
+    "website": "https://esteraaesthetics.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "21:00",
+          "open": "12:00"
+        }
+      ]
+    },
+    "review_score_50": 20,
     "rating_score_40": 40
   }
 ]
