@@ -42,5 +42,5 @@ def fetch_and_save_leads(query: str, location: str) -> None:
 if __name__ == "__main__":
     fetch_and_save_leads(
         query="top aesthetic clinic",
-        location="Faisalabad, Pakistan",
+        location="Islamabad, Pakistan",
     )

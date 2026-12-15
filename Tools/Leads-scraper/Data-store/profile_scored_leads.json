@@ -1,159 +1,73 @@
 [
   {
-    "address": "Behind Amtex Waterfall Abdullahpur, near Doctors Specialist Centre, Railway Colony, Faisalabad, 38000, Pakistan",
-    "cid": "2238979437468855053",
+    "address": "13-K, Moaiz Center, Bhittai Rd, F-7 Markaz F 7 Markaz F-7, Islamabad, 44210, Pakistan",
+    "cid": "9183837378335681585",
     "country": "PK",
-    "fid": "0x39226816bf157989:0x1f1273ef8dbc2b0d",
-    "google_maps_url": "https://maps.google.com/?cid=2238979437468855053",
-    "international_phone_number": "+92 300 1265009",
-    "latitude": 31.4195003,
-    "longitude": 73.1045554,
+    "fid": "0x38dfbf3e510a6eef:0x7f738b7002a72c31",
+    "google_maps_url": "https://maps.google.com/?cid=9183837378335681585",
+    "international_phone_number": "+92 311 1117546",
+    "latitude": 33.7191706,
+    "longitude": 73.05489109999999,
     "opening_hours": {
-      "Friday": "11:30 AM–8 PM",
-      "Monday": "11 AM–8 PM",
-      "Saturday": "11:30 AM–8 PM",
-      "Sunday": "11:30 AM–8 PM",
-      "Thursday": "11 AM–8 PM",
-      "Tuesday": "11:30 AM–8 PM",
-      "Wednesday": "11:30 AM–8 PM"
+      "Friday": "11 AM–9 PM",
+      "Monday": "11 AM–9 PM",
+      "Saturday": "11 AM–9 PM",
+      "Sunday": "Closed",
+      "Thursday": "11 AM–9 PM",
+      "Tuesday": "11 AM–9 PM",
+      "Wednesday": "11 AM–9 PM"
     },
-    "phone_number": "+92 300 1265009",
-    "place_id": "ChIJiXkVvxZoIjkRDSu8je9zEh8",
+    "phone_number": "+92 311 1117546",
+    "place_id": "ChIJ724KUT6_3zgRMSynAnCLc38",
     "position": 1,
-    "rating": 5,
-    "rating_count": 160,
+    "rating": 4.9,
+    "rating_count": 1304,
     "timezone": "Asia/Karachi",
-    "title": "Dental Care Center",
-    "type": "Dentist",
+    "title": "Venus Aesthetics | F-7 Markaz | Islamabad",
+    "type": "Skin care clinic",
     "types": [
-      "Dentist"
+      "Skin care clinic",
+      "Facial spa",
+      "Hair removal service",
+      "Laser hair removal service",
+      "Medical spa"
     ],
+    "website": "https://venusaesthetics.pk/locations/islamabad/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=f-7-markaz",
     "weekly_hours": {
       "friday": [
         {
-          "close": "20:00",
-          "open": "11:30"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "11:30"
-        }
-      ],
-      "sunday": [
-        {
-          "close": "20:00",
-          "open": "11:30"
-        }
-      ],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "11:30"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "11:30"
-        }
-      ]
-    },
-    "review_score_50": 30,
-    "rating_score_40": 40,
-    "website": null,
-    "profile_score_10": 5
-  },
-  {
-    "address": "350-B Iqra Rd, D Ground Block B People's Colony No 1, Faisalabad, 38000, Pakistan",
-    "cid": "9522827165380568720",
-    "country": "PK",
-    "fid": "0x392269f8bfdcff17:0x8427e0da51f2e690",
-    "google_maps_url": "https://maps.google.com/?cid=9522827165380568720",
-    "international_phone_number": "+92 323 6098989",
-    "latitude": 31.4050615,
-    "longitude": 73.1038782,
-    "opening_hours": {
-      "Friday": "11 AM–9:30 PM",
-      "Monday": "11 AM–9:30 PM",
-      "Saturday": "11 AM–9:30 PM",
-      "Sunday": "11 AM–9:30 PM",
-      "Thursday": "11 AM–9:30 PM",
-      "Tuesday": "11 AM–9:30 PM",
-      "Wednesday": "11 AM–9:30 PM"
-    },
-    "phone_number": "+92 323 6098989",
-    "place_id": "ChIJF__cv_hpIjkRkObyUdrgJ4Q",
-    "position": 2,
-    "rating": 5,
-    "rating_count": 420,
-    "timezone": "Asia/Karachi",
-    "title": "Dental Avenue Fsd",
-    "type": "Dental clinic",
-    "types": [
-      "Dental clinic",
-      "Cosmetic dentist",
-      "Dental implants periodontist",
-      "Dental radiology",
-      "Endodontist",
-      "Orthodontist",
-      "Pediatric dentist",
-      "Periodontist"
-    ],
-    "website": "http://www.dentalavenuefsd.com/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "21:30",
+          "close": "21:00",
           "open": "11:00"
         }
       ],
       "monday": [
         {
-          "close": "21:30",
+          "close": "21:00",
           "open": "11:00"
         }
       ],
       "saturday": [
         {
-          "close": "21:30",
+          "close": "21:00",
           "open": "11:00"
         }
       ],
-      "sunday": [
-        {
-          "close": "21:30",
-          "open": "11:00"
-        }
-      ],
+      "sunday": [],
       "thursday": [
         {
-          "close": "21:30",
+          "close": "21:00",
           "open": "11:00"
         }
       ],
       "tuesday": [
         {
-          "close": "21:30",
+          "close": "21:00",
           "open": "11:00"
         }
       ],
       "wednesday": [
         {
-          "close": "21:30",
+          "close": "21:00",
           "open": "11:00"
         }
       ]
@@ -163,482 +77,605 @@
     "profile_score_10": 10
   },
   {
-    "address": "P.20 st no 7 regal road, Jhang Bazar, Clock Tower, Faisalabad, 38000, Pakistan",
-    "cid": "7593690415022257665",
+    "address": "Plaza 4, Rana Market, F-7/2 F 7/2 F-7, Islamabad, 45000, Pakistan",
+    "cid": "5955449541998104354",
     "country": "PK",
-    "fid": "0x392242a341931d31:0x6962353309b0b601",
-    "google_maps_url": "https://maps.google.com/?cid=7593690415022257665",
-    "international_phone_number": "+92 320 2634833",
-    "latitude": 31.415982,
-    "longitude": 73.0774045,
+    "fid": "0x38dfbf7abc3c908b:0x52a601ce1c8f4f22",
+    "google_maps_url": "https://maps.google.com/?cid=5955449541998104354",
+    "international_phone_number": "+92 301 1111110",
+    "latitude": 33.721407299999996,
+    "longitude": 73.0511459,
     "opening_hours": {
-      "Friday": "Closed",
-      "Monday": "11 AM–2 PM, 5:30–9 PM",
-      "Saturday": "11 AM–2 PM, 5:30–9 PM",
-      "Sunday": "11 AM–2 PM, 5:30–9 PM",
-      "Thursday": "11 AM–2 PM, 5:30–9 PM",
-      "Tuesday": "11 AM–2 PM, 5:30–9 PM",
-      "Wednesday": "11 AM–2 PM, 5:30–9 PM"
+      "Friday": "12–11 PM",
+      "Monday": "12–11 PM",
+      "Saturday": "12–11 PM",
+      "Sunday": "Closed",
+      "Thursday": "12–11 PM",
+      "Tuesday": "12–11 PM",
+      "Wednesday": "12–11 PM"
     },
-    "phone_number": "+92 320 2634833",
-    "place_id": "ChIJMR2TQaNCIjkRAbawCTM1Ymk",
+    "phone_number": "+92 301 1111110",
+    "place_id": "ChIJi5A8vHq_3zgRIk-PHM4BplI",
+    "position": 2,
+    "rating": 4.9,
+    "rating_count": 1355,
+    "timezone": "Asia/Karachi",
+    "title": "Estheticare",
+    "type": "Skin care clinic",
+    "types": [
+      "Skin care clinic",
+      "Hair transplantation clinic",
+      "Laser hair removal service",
+      "Medical spa",
+      "Plastic surgeon",
+      "Plastic surgery clinic",
+      "Dermatologist",
+      "Specialized clinic",
+      "Surgeon"
+    ],
+    "website": "https://estheticareclinic.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "23:00",
+          "open": "12:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "23:00",
+          "open": "12:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "23:00",
+          "open": "12:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "23:00",
+          "open": "12:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "23:00",
+          "open": "12:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "23:00",
+          "open": "12:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "First Floor, 13A, Khayal Plaza, Office # 101 Kohistan Rd, F-8 Markaz F 8 Markaz F-8, Islamabad, 44220, Pakistan",
+    "cid": "16563054076811300567",
+    "country": "PK",
+    "fid": "0x38dfbf9b9fe0bd9d:0xe5dbc9ed93ec4ed7",
+    "google_maps_url": "https://maps.google.com/?cid=16563054076811300567",
+    "international_phone_number": "+92 343 0000422",
+    "latitude": 33.7112878,
+    "longitude": 73.0417863,
+    "opening_hours": {
+      "Friday": "10 AM–7 PM",
+      "Monday": "10 AM–7 PM",
+      "Saturday": "10 AM–7 PM",
+      "Sunday": "Closed",
+      "Thursday": "10 AM–7 PM",
+      "Tuesday": "10 AM–7 PM",
+      "Wednesday": "10 AM–7 PM"
+    },
+    "phone_number": "+92 343 0000422",
+    "place_id": "ChIJnb3gn5u_3zgR107sk-3J2-U",
     "position": 3,
     "rating": 4.9,
-    "rating_count": 96,
+    "rating_count": 546,
     "timezone": "Asia/Karachi",
-    "title": "Fatima Dental Surgery and Implant Center Faisalabad",
-    "type": "Dental clinic",
+    "title": "Islamabad Aesthetic Center - IAC",
+    "type": "Skin care clinic",
     "types": [
-      "Dental clinic",
-      "Hospital"
+      "Skin care clinic"
     ],
+    "website": "https://islamabadaestheticcenter.com/",
     "weekly_hours": {
-      "friday": [],
+      "friday": [
+        {
+          "close": "19:00",
+          "open": "10:00"
+        }
+      ],
       "monday": [
         {
-          "close": "14:00",
-          "open": "11:00"
-        },
-        {
-          "close": "21:00",
-          "open": "17:30"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "saturday": [
         {
-          "close": "14:00",
-          "open": "11:00"
-        },
-        {
-          "close": "21:00",
-          "open": "17:30"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
-      "sunday": [
-        {
-          "close": "14:00",
-          "open": "11:00"
-        },
-        {
-          "close": "21:00",
-          "open": "17:30"
-        }
-      ],
+      "sunday": [],
       "thursday": [
         {
-          "close": "14:00",
-          "open": "11:00"
-        },
-        {
-          "close": "21:00",
-          "open": "17:30"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "tuesday": [
         {
-          "close": "14:00",
-          "open": "11:00"
-        },
-        {
-          "close": "21:00",
-          "open": "17:30"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "wednesday": [
         {
-          "close": "14:00",
-          "open": "11:00"
-        },
-        {
-          "close": "21:00",
-          "open": "17:30"
+          "close": "19:00",
+          "open": "10:00"
         }
       ]
     },
-    "review_score_50": 20,
+    "review_score_50": 50,
     "rating_score_40": 40,
-    "website": null,
-    "profile_score_10": 5
+    "profile_score_10": 10
   },
   {
-    "address": "no.2, Peoples colony, near Babar Chowk Main Rd, Block A Peoples Colony 2, Faisalabad, 38090, Pakistan",
-    "cid": "10787633615809865416",
+    "address": "Besides Studio M & Kitchen Cuisine Restaurant, Allah Wali Market, 1 Street 33, F-8/1 F 8/1 F-8, Islamabad, 44220, Pakistan",
+    "cid": "11831010206286950031",
     "country": "PK",
-    "fid": "0x3922670500ed92a1:0x95b55f9e4568e6c8",
-    "google_maps_url": "https://maps.google.com/?cid=10787633615809865416",
-    "international_phone_number": "+92 312 1756752",
-    "latitude": 31.398758599999997,
-    "longitude": 73.09881469999999,
+    "fid": "0x38dfbf08effa8d9f:0xa430311967c12e8f",
+    "google_maps_url": "https://maps.google.com/?cid=11831010206286950031",
+    "international_phone_number": "+92 305 5181166",
+    "latitude": 33.7061886,
+    "longitude": 73.0377925,
     "opening_hours": {
-      "Friday": "Closed",
-      "Monday": "4–9:30 PM",
-      "Saturday": "4–9:30 PM",
-      "Sunday": "4–9:30 PM",
-      "Thursday": "4–9:30 PM",
-      "Tuesday": "4–9:30 PM",
-      "Wednesday": "4–9:30 PM"
+      "Friday": "10 AM–7 PM",
+      "Monday": "10 AM–7 PM",
+      "Saturday": "10 AM–7 PM",
+      "Sunday": "Closed",
+      "Thursday": "10 AM–7 PM",
+      "Tuesday": "10 AM–7 PM",
+      "Wednesday": "10 AM–7 PM"
     },
-    "phone_number": "+92 312 1756752",
-    "place_id": "ChIJoZLtAAVnIjkRyOZoRZ5ftZU",
+    "phone_number": "+92 305 5181166",
+    "place_id": "ChIJn4367wi_3zgRjy7BZxkxMKQ",
     "position": 4,
-    "rating": 4.8,
-    "rating_count": 248,
-    "timezone": "Asia/Karachi",
-    "title": "Lone's Dental Clinic",
-    "type": "Dental clinic",
-    "types": [
-      "Dental clinic"
-    ],
-    "weekly_hours": {
-      "friday": [],
-      "monday": [
-        {
-          "close": "21:30",
-          "open": "16:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "21:30",
-          "open": "16:00"
-        }
-      ],
-      "sunday": [
-        {
-          "close": "21:30",
-          "open": "16:00"
-        }
-      ],
-      "thursday": [
-        {
-          "close": "21:30",
-          "open": "16:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "21:30",
-          "open": "16:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "21:30",
-          "open": "16:00"
-        }
-      ]
-    },
-    "review_score_50": 40,
-    "rating_score_40": 40,
-    "website": null,
-    "profile_score_10": 5
-  },
-  {
-    "address": "Alpha Dental, 36-B Harianwala chowk, D Ground Block B People's Colony No 1, Faisalabad, 36000, Pakistan",
-    "cid": "17469215351337741480",
-    "country": "PK",
-    "fid": "0x392269c14f2a5035:0xf26f1ece61496ca8",
-    "google_maps_url": "https://maps.google.com/?cid=17469215351337741480",
-    "international_phone_number": "+92 332 9454799",
-    "latitude": 31.4056309,
-    "longitude": 73.1069928,
-    "opening_hours": {
-      "Friday": "4–8 PM",
-      "Monday": "4–8 PM",
-      "Saturday": "4–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "4–8 PM",
-      "Tuesday": "4–8 PM",
-      "Wednesday": "4–8 PM"
-    },
-    "phone_number": "+92 332 9454799",
-    "place_id": "ChIJNVAqT8FpIjkRqGxJYc4eb_I",
-    "position": 5,
     "rating": 4.9,
-    "rating_count": 116,
+    "rating_count": 1197,
     "timezone": "Asia/Karachi",
-    "title": "ALPHA DENTAL | Dr. Muhammad Usama Malik | Oral & Maxillofacial Surgeon | Cosmetic Dentist | Implantologist",
-    "type": "Dental clinic",
+    "title": "Le Lotus Clinique",
+    "type": "Dermatologist",
     "types": [
-      "Dental clinic",
-      "Cosmetic dentist",
-      "Dentist",
-      "Dental hygienist",
-      "Dental implants periodontist",
-      "Endodontist",
-      "Teeth whitening service"
+      "Dermatologist"
     ],
-    "website": "https://oladoc.com/pakistan/faisalabad/dr/dentist/muhammad-usama-malik/1170040",
+    "website": "http://www.lelotus.pk/",
     "weekly_hours": {
       "friday": [
         {
-          "close": "20:00",
-          "open": "16:00"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "monday": [
         {
-          "close": "20:00",
-          "open": "16:00"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "saturday": [
         {
-          "close": "20:00",
-          "open": "16:00"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "sunday": [],
       "thursday": [
         {
-          "close": "20:00",
-          "open": "16:00"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "tuesday": [
         {
-          "close": "20:00",
-          "open": "16:00"
+          "close": "19:00",
+          "open": "10:00"
         }
       ],
       "wednesday": [
         {
-          "close": "20:00",
-          "open": "16:00"
+          "close": "19:00",
+          "open": "10:00"
         }
       ]
     },
-    "review_score_50": 30,
+    "review_score_50": 50,
     "rating_score_40": 40,
     "profile_score_10": 10
   },
   {
-    "address": "Plot 466-D, near Imam Hussain Road, near Harrian wala Chowk, D Ground Block D People's Colony No 1, Faisalabad, Pakistan",
-    "cid": "12184276239004142689",
+    "address": "OFFICE NUMBER LG 20, 21 Interlace Rd, I-8 Markaz I 8 Markaz I-8, Islamabad, 44000, Pakistan",
+    "cid": "5065320546483978063",
     "country": "PK",
-    "fid": "0x3922690006d18e9d:0xa9173eaf2f130c61",
-    "google_maps_url": "https://maps.google.com/?cid=12184276239004142689",
-    "international_phone_number": "+92 336 7669965",
-    "latitude": 31.404344499999997,
-    "longitude": 73.1086771,
+    "fid": "0x38df95007865c76f:0x464ba23326aa3f4f",
+    "google_maps_url": "https://maps.google.com/?cid=5065320546483978063",
+    "international_phone_number": "+92 333 0030084",
+    "latitude": 33.667026,
+    "longitude": 73.0766467,
     "opening_hours": {
-      "Friday": "5–10 PM",
-      "Monday": "5–10 PM",
-      "Saturday": "5–10 PM",
-      "Sunday": "5–10 PM",
-      "Thursday": "5–10 PM",
-      "Tuesday": "5–10 PM",
-      "Wednesday": "5–10 PM"
+      "Friday": "Open 24 hours",
+      "Monday": "Open 24 hours",
+      "Saturday": "Open 24 hours",
+      "Sunday": "Open 24 hours",
+      "Thursday": "Open 24 hours",
+      "Tuesday": "Open 24 hours",
+      "Wednesday": "Open 24 hours"
     },
-    "phone_number": "+92 336 7669965",
-    "place_id": "ChIJnY7RBgBpIjkRYQwTL68-F6k",
-    "position": 6,
-    "rating": 5,
-    "rating_count": 126,
+    "phone_number": "+92 333 0030084",
+    "place_id": "ChIJb8dleACV3zgRTz-qJjOiS0Y",
+    "position": 5,
+    "rating": 4.8,
+    "rating_count": 646,
     "timezone": "Asia/Karachi",
-    "title": "Advanced Dental Solutions - Dentist in Faisalabad",
-    "type": "Dental clinic",
+    "title": "Glamorous Aesthetics Islamabad - Skin Specialists, Fractional Co2, Skincare, Fillers, Botox, Threads, Dermatologists",
+    "type": "Skin care clinic",
     "types": [
-      "Dental clinic",
-      "Cosmetic dentist",
-      "Dentist",
-      "Endodontist",
-      "Oral surgeon",
-      "Orthodontist"
+      "Skin care clinic"
     ],
-    "website": "https://oladoc.com/pakistan/faisalabad/dr/dentist/haroon-iftikhar/38329",
+    "website": "https://www.glamaesthetics.com.pk/",
     "weekly_hours": {
       "friday": [
         {
-          "close": "22:00",
-          "open": "17:00"
+          "close": "24:00",
+          "open": "00:00"
         }
       ],
       "monday": [
         {
-          "close": "22:00",
-          "open": "17:00"
+          "close": "24:00",
+          "open": "00:00"
         }
       ],
       "saturday": [
         {
-          "close": "22:00",
-          "open": "17:00"
+          "close": "24:00",
+          "open": "00:00"
         }
       ],
       "sunday": [
         {
-          "close": "22:00",
-          "open": "17:00"
+          "close": "24:00",
+          "open": "00:00"
         }
       ],
       "thursday": [
         {
-          "close": "22:00",
-          "open": "17:00"
+          "close": "24:00",
+          "open": "00:00"
         }
       ],
       "tuesday": [
         {
-          "close": "22:00",
-          "open": "17:00"
+          "close": "24:00",
+          "open": "00:00"
         }
       ],
       "wednesday": [
         {
-          "close": "22:00",
-          "open": "17:00"
+          "close": "24:00",
+          "open": "00:00"
         }
       ]
     },
-    "review_score_50": 30,
+    "review_score_50": 50,
     "rating_score_40": 40,
     "profile_score_10": 10
   },
   {
-    "address": "Total Petrol Pump, Al-Haq Market, Main Samundri Rd, near Bijli Ghar, Abdullah City, Faisalabad, Pakistan",
-    "cid": "17279181528229540857",
+    "address": "House#1-B Street No. 18, F-8/2 F 8/2 F-8, Islamabad, 44000, Pakistan",
+    "cid": "5148146187739000029",
     "country": "PK",
-    "fid": "0x39225d0014752315:0xefcbfc0d079cf3f9",
-    "google_maps_url": "https://maps.google.com/?cid=17279181528229540857",
-    "international_phone_number": "+92 321 6670607",
-    "latitude": 31.3618238,
-    "longitude": 73.0680738,
+    "fid": "0x38dfeaaa3b06afd7:0x4771e3ae83f6ecdd",
+    "google_maps_url": "https://maps.google.com/?cid=5148146187739000029",
+    "international_phone_number": "+92 321 5084866",
+    "latitude": 33.7163069,
+    "longitude": 73.0376817,
     "opening_hours": {
-      "Friday": "3:30–8:30 PM",
-      "Monday": "3:30–8:30 PM",
-      "Saturday": "3:30–8:30 PM",
+      "Friday": "2:30–8 PM",
+      "Monday": "1–8 PM",
+      "Saturday": "1–8 PM",
       "Sunday": "Closed",
-      "Thursday": "3:30–8:30 PM",
-      "Tuesday": "3:30–8:30 PM",
-      "Wednesday": "3:30–8:30 PM"
+      "Thursday": "1–8 PM",
+      "Tuesday": "1–8 PM",
+      "Wednesday": "1–8 PM"
     },
-    "phone_number": "+92 321 6670607",
-    "place_id": "ChIJFSN1FABdIjkR-fOcBw38y-8",
-    "position": 7,
-    "rating": 5,
-    "rating_count": 303,
+    "phone_number": "+92 321 5084866",
+    "place_id": "ChIJ168GO6rq3zgR3ez2g67jcUc",
+    "position": 6,
+    "rating": 4.8,
+    "rating_count": 430,
     "timezone": "Asia/Karachi",
-    "title": "The Dental Square",
-    "type": "Dental clinic",
+    "title": "Dr Nadia’s Aesthetics",
+    "type": "Skin care clinic",
     "types": [
-      "Dental clinic",
-      "Emergency dental service"
+      "Skin care clinic",
+      "Laser hair removal service",
+      "Dermatologist"
     ],
+    "website": "https://drnadiasaesthetics.com/",
     "weekly_hours": {
       "friday": [
         {
-          "close": "20:30",
-          "open": "15:30"
+          "close": "20:00",
+          "open": "14:30"
         }
       ],
       "monday": [
         {
-          "close": "20:30",
-          "open": "15:30"
+          "close": "20:00",
+          "open": "13:00"
         }
       ],
       "saturday": [
         {
-          "close": "20:30",
-          "open": "15:30"
+          "close": "20:00",
+          "open": "13:00"
         }
       ],
       "sunday": [],
       "thursday": [
         {
-          "close": "20:30",
-          "open": "15:30"
+          "close": "20:00",
+          "open": "13:00"
         }
       ],
       "tuesday": [
         {
-          "close": "20:30",
-          "open": "15:30"
+          "close": "20:00",
+          "open": "13:00"
         }
       ],
       "wednesday": [
         {
-          "close": "20:30",
-          "open": "15:30"
+          "close": "20:00",
+          "open": "13:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "1 Street 62 Ismail Zabeeh, Road, F-8/4 F 8/4 F-8, Islamabad, 44000, Pakistan",
+    "cid": "2347608007030400490",
+    "country": "PK",
+    "fid": "0x38dfbfb01ec332c7:0x2094610b52e8e5ea",
+    "google_maps_url": "https://maps.google.com/?cid=2347608007030400490",
+    "international_phone_number": "+92 51 2280747",
+    "latitude": 33.7108826,
+    "longitude": 73.0509735,
+    "opening_hours": {
+      "Friday": "10 AM–8 PM",
+      "Monday": "10 AM–8 PM",
+      "Saturday": "10 AM–8 PM",
+      "Sunday": "Closed",
+      "Thursday": "10 AM–8 PM",
+      "Tuesday": "10 AM–8 PM",
+      "Wednesday": "10 AM–8 PM"
+    },
+    "phone_number": "+92 51 2280747",
+    "place_id": "ChIJxzLDHrC_3zgR6uXoUgthlCA",
+    "position": 7,
+    "rating": 4.8,
+    "rating_count": 521,
+    "timezone": "Asia/Karachi",
+    "title": "Cosmetic Laser & Skin Clinic |Best Aesthetic Clinic in Islamabad|Best Laser Treatment |Best Dermatologist in Islamabad",
+    "type": "Skin care clinic",
+    "types": [
+      "Skin care clinic"
+    ],
+    "website": "https://clscpk.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "12-G, AIH BUILDING, markaz, G-8 Markaz G 8 Markaz G-8, Islamabad, 44080, Pakistan",
+    "cid": "5988428071650559726",
+    "country": "PK",
+    "fid": "0x38dfbf8a4cdd5f09:0x531b2b9a65b586ee",
+    "google_maps_url": "https://maps.google.com/?cid=5988428071650559726",
+    "international_phone_number": "+92 51 8435310",
+    "latitude": 33.69661,
+    "longitude": 73.0504759,
+    "opening_hours": {
+      "Friday": "10 AM–8 PM",
+      "Monday": "10 AM–8 PM",
+      "Saturday": "10 AM–8 PM",
+      "Sunday": "10 AM–3 PM",
+      "Thursday": "10 AM–8 PM",
+      "Tuesday": "10 AM–8 PM",
+      "Wednesday": "10 AM–8 PM"
+    },
+    "phone_number": "+92 51 8435310",
+    "place_id": "ChIJCV_dTIq_3zgR7oa1ZZorG1M",
+    "position": 8,
+    "rating": 5,
+    "rating_count": 309,
+    "timezone": "Asia/Karachi",
+    "title": "Skin Aesthetics & Laser clinic,📍 AIH, G-8 Markaz, Islamabad",
+    "type": "Dermatologist",
+    "types": [
+      "Dermatologist"
+    ],
+    "website": "https://aih.com.pk/departments/aesthetic-laser-clinic/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "15:00",
+          "open": "10:00"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:00",
+          "open": "10:00"
         }
       ]
     },
     "review_score_50": 35,
     "rating_score_40": 40,
-    "website": null,
-    "profile_score_10": 5
+    "profile_score_10": 10
   },
   {
-    "address": "Susan Road, opp. Social Security Hospital, Madina Town, Faisalabad, 38860, Pakistan",
-    "cid": "8595421848059578338",
+    "address": "Sarran Plaza, sagheer market, Street 40, F-10/4 F 10/4 F-10, Islamabad, 04412, Pakistan",
+    "cid": "17069518616051713055",
     "country": "PK",
-    "fid": "0x65b8fd03d1bea07:0x774912a15c3907e2",
-    "google_maps_url": "https://maps.google.com/?cid=8595421848059578338",
-    "international_phone_number": "+92 301 8222271",
-    "latitude": 31.419943099999998,
-    "longitude": 73.1153325,
+    "fid": "0x38dfbf61f1b23a35:0xece31cbe3cae041f",
+    "google_maps_url": "https://maps.google.com/?cid=17069518616051713055",
+    "international_phone_number": "+92 333 0300223",
+    "latitude": 33.6909208,
+    "longitude": 73.0118447,
     "opening_hours": {
-      "Friday": "11 AM–11 PM",
-      "Monday": "11 AM–11 PM",
-      "Saturday": "11 AM–11 PM",
-      "Sunday": "11 AM–11 PM",
-      "Thursday": "11 AM–11 PM",
-      "Tuesday": "11 AM–11 PM",
-      "Wednesday": "11 AM–11 PM"
+      "Friday": "11 AM–7 PM",
+      "Monday": "11 AM–7 PM",
+      "Saturday": "11 AM–7 PM",
+      "Sunday": "Closed",
+      "Thursday": "11 AM–7 PM",
+      "Tuesday": "11 AM–7 PM",
+      "Wednesday": "11 AM–7 PM"
     },
-    "phone_number": "+92 301 8222271",
-    "place_id": "ChIJB-obPdCPWwYR4gc5XKESSXc",
-    "position": 8,
+    "phone_number": "+92 333 0300223",
+    "place_id": "ChIJNTqy8WG_3zgRHwSuPL4c4-w",
+    "position": 9,
     "rating": 4.9,
-    "rating_count": 184,
+    "rating_count": 165,
     "timezone": "Asia/Karachi",
-    "title": "CM Dental Surgery (Dr.Abdul Basit)",
-    "type": "Dental clinic",
+    "title": "Skin & Aesthetic Clinic By Dr. Lubna Zahir",
+    "type": "Skin care clinic",
     "types": [
-      "Dental clinic"
+      "Skin care clinic",
+      "Hair removal service",
+      "Laser hair removal service",
+      "Medical spa",
+      "Dermatologist"
     ],
-    "website": "https://cmdentalsurgery.netlify.app/",
+    "website": "https://drlubnazahir.com.pk/",
     "weekly_hours": {
       "friday": [
         {
-          "close": "23:00",
+          "close": "19:00",
           "open": "11:00"
         }
       ],
       "monday": [
         {
-          "close": "23:00",
+          "close": "19:00",
           "open": "11:00"
         }
       ],
       "saturday": [
         {
-          "close": "23:00",
+          "close": "19:00",
           "open": "11:00"
         }
       ],
-      "sunday": [
-        {
-          "close": "23:00",
-          "open": "11:00"
-        }
-      ],
+      "sunday": [],
       "thursday": [
         {
-          "close": "23:00",
+          "close": "19:00",
           "open": "11:00"
         }
       ],
       "tuesday": [
         {
-          "close": "23:00",
+          "close": "19:00",
           "open": "11:00"
         }
       ],
       "wednesday": [
         {
-          "close": "23:00",
+          "close": "19:00",
           "open": "11:00"
         }
       ]
@@ -648,155 +685,85 @@
     "profile_score_10": 10
   },
   {
-    "address": "United Hospital, Chak 208 Rd, Zia Colony Nasar Ullah Khan Town, Faisalabad, 38000, Pakistan",
-    "cid": "11677877324516974528",
+    "address": "3rd floor Royli Saloon, Behind Behbood F-6, Super, F 6 Markaz Market, Islamabad, 44220, Pakistan",
+    "cid": "5259185480980436600",
     "country": "PK",
-    "fid": "0x3922693320f02407:0xa210278dfa6c5fc0",
-    "google_maps_url": "https://maps.google.com/?cid=11677877324516974528",
-    "international_phone_number": "+92 332 6688811",
-    "latitude": 31.438688199999998,
-    "longitude": 73.13776109999999,
+    "fid": "0x38dfbf3b33a6bc0f:0x48fc6154a1bb1678",
+    "google_maps_url": "https://maps.google.com/?cid=5259185480980436600",
+    "international_phone_number": "+92 311 1184224",
+    "latitude": 33.7299408,
+    "longitude": 73.07630259999999,
     "opening_hours": {
-      "Friday": "4–10 PM",
-      "Monday": "4–10 PM",
-      "Saturday": "4–10 PM",
-      "Sunday": "Closed",
-      "Thursday": "4–10 PM",
-      "Tuesday": "4–10 PM",
-      "Wednesday": "4–10 PM"
+      "Friday": "11 AM–9 PM",
+      "Monday": "11 AM–9 PM",
+      "Saturday": "11 AM–9 PM",
+      "Sunday": "11 AM–9 PM",
+      "Thursday": "11 AM–9 PM",
+      "Tuesday": "11 AM–9 PM",
+      "Wednesday": "11 AM–9 PM"
     },
-    "phone_number": "+92 332 6688811",
-    "place_id": "ChIJByTwIDNpIjkRwF9s-o0nEKI",
-    "position": 9,
-    "rating": 4.6,
-    "rating_count": 187,
-    "timezone": "Asia/Karachi",
-    "title": "Dr Sahar Ashiq - Female Dentist",
-    "type": "Dental clinic",
-    "types": [
-      "Dental clinic",
-      "Dental implants periodontist",
-      "Dental radiology",
-      "Dentist",
-      "Orthodontist",
-      "Pediatric dentist",
-      "Radiologist"
-    ],
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "22:00",
-          "open": "16:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "22:00",
-          "open": "16:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "22:00",
-          "open": "16:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "22:00",
-          "open": "16:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "22:00",
-          "open": "16:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "22:00",
-          "open": "16:00"
-        }
-      ]
-    },
-    "review_score_50": 30,
-    "rating_score_40": 35,
-    "website": null,
-    "profile_score_10": 5
-  },
-  {
-    "address": "Prime Care Hospital, Susan Road, Madina Town, Faisalabad, Pakistan",
-    "cid": "15646141181907155322",
-    "country": "PK",
-    "fid": "0x392269a68ce4d0e3:0xd9224282152fb97a",
-    "google_maps_url": "https://maps.google.com/?cid=15646141181907155322",
-    "international_phone_number": "+92 324 7629039",
-    "latitude": 31.4270493,
-    "longitude": 73.1273609,
-    "opening_hours": {
-      "Friday": "10 AM–10 PM",
-      "Monday": "10 AM–10 PM",
-      "Saturday": "10 AM–10 PM",
-      "Sunday": "Closed",
-      "Thursday": "10 AM–10 PM",
-      "Tuesday": "10 AM–10 PM",
-      "Wednesday": "10 AM–10 PM"
-    },
-    "phone_number": "+92 324 7629039",
-    "place_id": "ChIJ49DkjKZpIjkRerkvFYJCItk",
+    "phone_number": "+92 311 1184224",
+    "place_id": "ChIJD7ymMzu_3zgReBa7oVRh_Eg",
     "position": 10,
-    "rating": 5,
-    "rating_count": 63,
+    "rating": 4.7,
+    "rating_count": 1108,
     "timezone": "Asia/Karachi",
-    "title": "Best Dentist Faisalabad Dr Fabiha Farooq",
-    "type": "Dentist",
+    "title": "Aesthetics Lab",
+    "type": "Skin care clinic",
     "types": [
-      "Dentist"
+      "Skin care clinic",
+      "Dermatologist",
+      "Facial spa",
+      "Laser hair removal service",
+      "Tattoo removal service"
     ],
-    "website": null,
+    "website": "https://aestheticslab.pk/",
     "weekly_hours": {
       "friday": [
         {
-          "close": "22:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "11:00"
         }
       ],
       "monday": [
         {
-          "close": "22:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "11:00"
         }
       ],
       "saturday": [
         {
-          "close": "22:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "11:00"
         }
       ],
-      "sunday": [],
+      "sunday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
       "thursday": [
         {
-          "close": "22:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "11:00"
         }
       ],
       "tuesday": [
         {
-          "close": "22:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "11:00"
         }
       ],
       "wednesday": [
         {
-          "close": "22:00",
-          "open": "10:00"
+          "close": "21:00",
+          "open": "11:00"
         }
       ]
     },
-    "review_score_50": 20,
+    "review_score_50": 50,
     "rating_score_40": 40,
-    "profile_score_10": 5
+    "profile_score_10": 10
   }
 ]
