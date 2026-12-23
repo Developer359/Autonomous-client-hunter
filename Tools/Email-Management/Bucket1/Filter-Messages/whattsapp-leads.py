@@ -5,7 +5,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "Data-store"
 
 INPUT_FILE = DATA_DIR / "bucket1-lead.json"
-OUTPUT_FILE = DATA_DIR / "whatsapp-leads.json"
+OUTPUT_FILE = DATA_DIR / "whattsapp-leads.json"
 
 EMAIL_KEYS = ("email", "emails", "mail", "email_address")
 PHONE_KEYS = ("whatsapp", "phone", "phone_number", "mobile", "contact", "number")
