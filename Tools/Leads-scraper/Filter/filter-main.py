@@ -11,6 +11,7 @@ PIPELINE_SCRIPTS = [
     "profilecheck.py",
     "combinescore.py",
     "eliminate-lead.py",
+    "Filter-leads.py",
     "supabase-store.py",
 ]
 
