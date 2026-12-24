@@ -80,8 +80,8 @@
     "website_health": "not live | connection error | speed: skipped | outdated: skipped",
     "summery": "slow website",
     "total_score": 95,
-    "Email-Message": null,
-    "Followup-Message": null,
+    "Email-Message": "No Email",
+    "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-2"
   },
   {
@@ -97,8 +97,8 @@
     "website_health": null,
     "summery": "No website",
     "total_score": 95,
-    "Email-Message": null,
-    "Followup-Message": null,
+    "Email-Message": "No Email",
+    "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-1"
   },
   {
@@ -114,8 +114,8 @@
     "website_health": null,
     "summery": "No website",
     "total_score": 95,
-    "Email-Message": null,
-    "Followup-Message": null,
+    "Email-Message": "No Email",
+    "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-1"
   },
   {
@@ -131,8 +131,8 @@
     "website_health": "not live | timeout | speed: skipped | outdated: skipped",
     "summery": "sLow website",
     "total_score": 90,
-    "Email-Message": null,
-    "Followup-Message": null,
+    "Email-Message": "No Email",
+    "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-2"
   },
   {
@@ -148,8 +148,8 @@
     "website_health": "not live | http 404 | speed: skipped | outdated: skipped",
     "summery": "not live (http 404)",
     "total_score": 80,
-    "Email-Message": null,
-    "Followup-Message": null,
+    "Email-Message": "No Email",
+    "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-3"
   }
 ]

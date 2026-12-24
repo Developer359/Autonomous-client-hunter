@@ -56,8 +56,8 @@ def normalize_lead(lead: dict, source: str) -> dict:
     whatsapp_template = get_whatsapp_template(lead)
 
     if source == "whatsapp" and not has_email:
-        item["Email-Message"] = None
-        item["Followup-Message"] = None
+        item["Email-Message"] = "No Email"
+        item["Followup-Message"] = "No Email"
         item["Whatsapp-Message"] = whatsapp_template or "Whatsapp/Template-2"
     else:
         item["Email-Message"] = email_template or ("Email/Template-2" if has_email else None)
