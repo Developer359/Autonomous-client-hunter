@@ -3,15 +3,15 @@
     "cached": false,
     "credits_used": 1,
     "engine": "google",
-    "latency_ms": 778,
+    "latency_ms": 888,
     "parse_quality": "ok",
-    "request_id": "01a2a852-220c-76dc-be25-460c2ec1b258",
+    "request_id": "01a2a857-4fe3-744a-b0a9-78672268db4d",
     "resolved_urls": true,
     "route": [
       {
         "provider": "google",
         "outcome": "ok",
-        "ms": 740
+        "ms": 857
       }
     ]
   },
@@ -22,526 +22,424 @@
     "endpoint": "maps",
     "engine": "google",
     "language": "en",
-    "location": "Karachi, Pakistan",
+    "location": "Rawalpindi, Pakistan",
     "num": 10,
     "page": 1,
-    "q": "dental implant clinic"
+    "q": "top dental implant clinic"
   },
   "results": [
     {
-      "address": "Plot No.107-A, Mezzanine floor, Main Khalid Bin Walid Rd, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
-      "cid": "321498262973509971",
+      "address": "176, A-2 Sarwar Rd, Saddar, Rawalpindi, 46000, Pakistan",
+      "cid": "6766182978222857653",
       "country": "PK",
-      "fid": "0x3eb33f71b2a0276f:0x47630f78070f153",
-      "google_maps_url": "https://maps.google.com/?cid=321498262973509971",
-      "international_phone_number": "+92 314 2785054",
-      "latitude": 24.8684022,
-      "longitude": 67.05348649999999,
+      "fid": "0x38df9595193e872f:0x5de64f91e6449db5",
+      "google_maps_url": "https://maps.google.com/?cid=6766182978222857653",
+      "international_phone_number": "+92 324 5736224",
+      "latitude": 33.5923978,
+      "longitude": 73.0610214,
       "opening_hours": {
-        "Friday": "12–9 PM",
-        "Monday": "12–9 PM",
-        "Saturday": "12–9 PM",
-        "Sunday": "2–6 PM",
-        "Thursday": "12–9 PM",
-        "Tuesday": "12–9 PM",
-        "Wednesday": "12–9 PM"
+        "Friday": "2–8 PM",
+        "Monday": "2–8 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Thursday": "2–8 PM",
+        "Tuesday": "2–8 PM",
+        "Wednesday": "2–8 PM"
       },
-      "phone_number": "+92 314 2785054",
-      "place_id": "ChIJbyegsnE_sz4RU_FwgPcwdgQ",
+      "phone_number": "+92 324 5736224",
+      "place_id": "ChIJL4c-GZWV3zgRtZ1E5pFP5l0",
       "position": 1,
-      "rating": 5,
-      "rating_count": 216,
+      "rating": 4.7,
+      "rating_count": 27,
       "timezone": "Asia/Karachi",
-      "title": "THE DENTAL IMPLANT PRACTICE – Dentist in Karachi",
+      "title": "Amir Dental Surgery and Implant Centre",
       "type": "Dental clinic",
       "types": [
-        "Dental clinic",
-        "Cosmetic dentist",
-        "Dental implants provider",
-        "Dentist",
-        "Doctor",
-        "Emergency care service",
-        "Emergency dental service",
-        "Teeth whitening service"
+        "Dental clinic"
       ],
-      "website": "http://thedentalimplantpractice.com.pk/",
+      "website": "http://amirdentalsurgery.com/",
       "weekly_hours": {
         "friday": [
           {
-            "close": "21:00",
-            "open": "12:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "21:00",
-            "open": "12:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "21:00",
-            "open": "12:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "18:00",
+            "close": "20:00",
             "open": "14:00"
           }
         ],
-        "thursday": [
-          {
-            "close": "21:00",
-            "open": "12:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "21:00",
-            "open": "12:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "21:00",
-            "open": "12:00"
-          }
-        ]
-      }
-    },
-    {
-      "address": "ANKLESARIA HOSPITAL 1st Floor, Room No. 47 Makki Masjid Aga Khan III Road (Garden Road, Makki Masjid Rd, near Gul Plaza, Preedy Quarters, Karachi, Pakistan",
-      "cid": "11830174787608703509",
-      "country": "PK",
-      "fid": "0x3eb33f05e350e38d:0xa42d394a5632f215",
-      "google_maps_url": "https://maps.google.com/?cid=11830174787608703509",
-      "international_phone_number": "+92 333 1000618",
-      "latitude": 24.8668795,
-      "longitude": 67.02347139999999,
-      "opening_hours": {
-        "Friday": "11 AM–8 PM",
-        "Monday": "11 AM–8 PM",
-        "Saturday": "11 AM–8 PM",
-        "Sunday": "Closed",
-        "Thursday": "11 AM–8 PM",
-        "Tuesday": "11 AM–8 PM",
-        "Wednesday": "11 AM–8 PM"
-      },
-      "phone_number": "+92 333 1000618",
-      "place_id": "ChIJjeNQ4wU_sz4RFfIyVko5LaQ",
-      "position": 2,
-      "rating": 4.9,
-      "rating_count": 625,
-      "timezone": "Asia/Karachi",
-      "title": "Dr. Jamal's Dental Care - Anklesaria Hospital",
-      "type": "Dental clinic",
-      "types": [
-        "Dental clinic",
-        "Cosmetic dentist",
-        "Dental implants periodontist",
-        "Dental implants provider",
-        "Dentist",
-        "Endodontist",
-        "Oral and maxillofacial surgeon",
-        "Orthodontist",
-        "Teeth whitening service"
-      ],
-      "website": "https://drjamalsdentalcare.com/",
-      "weekly_hours": {
-        "friday": [
-          {
-            "close": "20:00",
-            "open": "11:00"
-          }
-        ],
         "monday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "14:00"
           }
         ],
-        "saturday": [
-          {
-            "close": "20:00",
-            "open": "11:00"
-          }
-        ],
+        "saturday": [],
         "sunday": [],
         "thursday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "14:00"
           }
         ],
         "tuesday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "14:00"
           }
         ],
         "wednesday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "14:00"
           }
         ]
       }
     },
     {
-      "address": "G-6, Mehran Excellency Apartment Service Road, Khayaban-e-Iqbal Bath Island, Clifton, Karachi, 75600, Pakistan",
-      "cid": "17983339907328577295",
+      "address": "H4F3+R63 shoukat plaza, car chowk, Bostan Khan Rd, near car chowk, Dhok Chaudhrian, Rawalpindi, Pakistan",
+      "cid": "14028781571723787461",
       "country": "PK",
-      "fid": "0x3eb33dd977094077:0xf991a85dab6d0f0f",
-      "google_maps_url": "https://maps.google.com/?cid=17983339907328577295",
-      "international_phone_number": "+92 300 2278864",
-      "latitude": 24.8392934,
-      "longitude": 67.03253839999999,
+      "fid": "0x38dfed00564c2637:0xc2b03e8306247cc5",
+      "google_maps_url": "https://maps.google.com/?cid=14028781571723787461",
+      "international_phone_number": "+92 311 5051330",
+      "latitude": 33.574525099999995,
+      "longitude": 73.1030555,
       "opening_hours": {
-        "Friday": "9:30 AM–9:30 PM",
-        "Monday": "9:30 AM–9:30 PM",
-        "Saturday": "9:30 AM–9:30 PM",
-        "Sunday": "11 AM–8 PM",
-        "Thursday": "9:30 AM–9:30 PM",
-        "Tuesday": "9:30 AM–9:30 PM",
-        "Wednesday": "9:30 AM–9:30 PM"
+        "Friday": "3–10 PM",
+        "Monday": "10 AM–10 PM",
+        "Saturday": "10 AM–10 PM",
+        "Sunday": "10 AM–10 PM",
+        "Thursday": "10 AM–10 PM",
+        "Tuesday": "10 AM–10 PM",
+        "Wednesday": "10 AM–10 PM"
       },
-      "phone_number": "+92 300 2278864",
-      "place_id": "ChIJd0AJd9k9sz4RDw9tq12okfk",
-      "position": 3,
-      "rating": 4.9,
-      "rating_count": 1379,
+      "phone_number": "+92 311 5051330",
+      "place_id": "ChIJNyZMVgDt3zgRxXwkBoM-sMI",
+      "position": 2,
+      "rating": 5,
+      "rating_count": 106,
       "timezone": "Asia/Karachi",
-      "title": "Zia Dental Care & Aesthetics",
+      "title": "Dental care and implant centre",
       "type": "Dental clinic",
       "types": [
-        "Dental clinic",
-        "Cosmetic dentist",
-        "Dental implants periodontist",
-        "Emergency dental service",
-        "Endodontist",
-        "Oral and maxillofacial surgeon",
-        "Orthodontist",
-        "Pediatric dentist",
-        "Teeth whitening service"
+        "Dental clinic"
       ],
-      "website": "https://ziadentalcare.pk/",
       "weekly_hours": {
         "friday": [
           {
-            "close": "21:30",
-            "open": "09:30"
+            "close": "22:00",
+            "open": "15:00"
           }
         ],
         "monday": [
           {
-            "close": "21:30",
-            "open": "09:30"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "saturday": [
           {
-            "close": "21:30",
-            "open": "09:30"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "sunday": [
           {
-            "close": "20:00",
-            "open": "11:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "thursday": [
           {
-            "close": "21:30",
-            "open": "09:30"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "21:30",
-            "open": "09:30"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "21:30",
-            "open": "09:30"
-          }
-        ]
-      }
-    },
-    {
-      "address": "Plot No. BC, Sana Arcade, Shop No. 4, 14, Block 5 Clifton, Karachi, 75600, Pakistan",
-      "cid": "1028585525362234253",
-      "country": "PK",
-      "fid": "0x3eb33dcfde644329:0xe464515ec53138d",
-      "google_maps_url": "https://maps.google.com/?cid=1028585525362234253",
-      "international_phone_number": "+92 315 4266999",
-      "latitude": 24.8223187,
-      "longitude": 67.0273304,
-      "opening_hours": {
-        "Friday": "4–10 PM",
-        "Monday": "3–10 PM",
-        "Saturday": "1–10 PM",
-        "Sunday": "Closed",
-        "Thursday": "3–10 PM",
-        "Tuesday": "3–10 PM",
-        "Wednesday": "3–10 PM"
-      },
-      "phone_number": "+92 315 4266999",
-      "place_id": "ChIJKUNk3s89sz4RjRNT7BVFRg4",
-      "position": 4,
-      "rating": 4.9,
-      "rating_count": 394,
-      "timezone": "Asia/Karachi",
-      "title": "Smile Pro Dental And Aesthetic Clinic",
-      "type": "Dental clinic",
-      "types": [
-        "Dental clinic",
-        "Cosmetic dentist",
-        "Dental implants provider",
-        "Endodontist",
-        "Oral and maxillofacial surgeon",
-        "Oral surgeon",
-        "Orthodontist",
-        "Pediatric dentist",
-        "Prosthodontist",
-        "Skin care clinic"
-      ],
-      "website": "https://smileproclinics.com/branch/clifton/",
-      "weekly_hours": {
-        "friday": [
-          {
             "close": "22:00",
-            "open": "16:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "22:00",
-            "open": "13:00"
-          }
-        ],
-        "sunday": [],
-        "thursday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
+            "open": "10:00"
           }
         ],
         "tuesday": [
           {
             "close": "22:00",
-            "open": "15:00"
+            "open": "10:00"
           }
         ],
         "wednesday": [
           {
             "close": "22:00",
-            "open": "15:00"
-          }
-        ]
-      }
-    },
-    {
-      "address": "First Floor, Al-Khaleej Tower, Shaheed-e-Millat Rd, near MediCare Hospital, Bahadurabad BMCHS Sharafabad, Karachi, 75400, Pakistan",
-      "cid": "11463363128064378305",
-      "country": "PK",
-      "fid": "0x3eb33f7d99aa7de3:0x9f160c078b9685c1",
-      "google_maps_url": "https://maps.google.com/?cid=11463363128064378305",
-      "international_phone_number": "+92 336 1176453",
-      "latitude": 24.880883599999997,
-      "longitude": 67.0638195,
-      "opening_hours": {
-        "Friday": "10 AM–9 PM",
-        "Monday": "10 AM–9 PM",
-        "Saturday": "10 AM–9 PM",
-        "Sunday": "Closed",
-        "Thursday": "10 AM–9 PM",
-        "Tuesday": "10 AM–9 PM",
-        "Wednesday": "10 AM–9 PM"
-      },
-      "phone_number": "+92 336 1176453",
-      "place_id": "ChIJ432qmX0_sz4RwYWWiwcMFp8",
-      "position": 5,
-      "rating": 4.8,
-      "rating_count": 722,
-      "timezone": "Asia/Karachi",
-      "title": "AlKhaleej Smile Dental Clinic",
-      "type": "Dental clinic",
-      "types": [
-        "Dental clinic",
-        "Dental implants periodontist",
-        "Dental implants provider",
-        "Dental radiology",
-        "Emergency dental service",
-        "Oral and maxillofacial surgeon",
-        "Orthodontist",
-        "Teeth whitening service"
-      ],
-      "website": "https://dental.alkhaleejclinics.com/",
-      "weekly_hours": {
-        "friday": [
-          {
-            "close": "21:00",
-            "open": "10:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "21:00",
-            "open": "10:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "21:00",
-            "open": "10:00"
-          }
-        ],
-        "sunday": [],
-        "thursday": [
-          {
-            "close": "21:00",
-            "open": "10:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "21:00",
-            "open": "10:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "21:00",
             "open": "10:00"
           }
         ]
       }
     },
     {
-      "address": "39/B, Block C, behind Pir Pagara House, off Karsaz Road, Adamjee Nagar Society Kathiawar CHS, Karachi, 74400, Pakistan",
-      "cid": "11370467933409576097",
+      "address": "Jinnah Memorial Hospital, 2 Rashid Minhas Rd, Saddar, Rawalpindi, 46000, Pakistan",
+      "cid": "14400556414047355397",
       "country": "PK",
-      "fid": "0x3eb33ec8bfbf7fab:0x9dcc045794d904a1",
-      "google_maps_url": "https://maps.google.com/?cid=11370467933409576097",
-      "international_phone_number": "+92 322 3368478",
-      "latitude": 24.885171099999997,
-      "longitude": 67.0831896,
+      "fid": "0x89d590a67cae2741:0xc7d90dc2db440205",
+      "google_maps_url": "https://maps.google.com/?cid=14400556414047355397",
+      "international_phone_number": "+92 334 8533306",
+      "latitude": 33.592597399999995,
+      "longitude": 73.0657068,
       "opening_hours": {
-        "Friday": "11 AM–9 PM",
-        "Monday": "11 AM–9 PM",
-        "Saturday": "11 AM–9 PM",
+        "Friday": "12–4 PM, 5–9 PM",
+        "Monday": "12–4 PM, 5–9 PM",
+        "Saturday": "12–4 PM, 5–9 PM",
         "Sunday": "Closed",
-        "Thursday": "11 AM–9 PM",
-        "Tuesday": "11 AM–9 PM",
-        "Wednesday": "11 AM–9 PM"
+        "Thursday": "12–4 PM, 5–9 PM",
+        "Tuesday": "12–4 PM, 5–9 PM",
+        "Wednesday": "12–4 PM, 5–9 PM"
       },
-      "phone_number": "+92 322 3368478",
-      "place_id": "ChIJq3-_v8g-sz4RoQTZlFcEzJ0",
-      "position": 6,
-      "rating": 4.8,
-      "rating_count": 132,
+      "phone_number": "+92 334 8533306",
+      "place_id": "ChIJQSeufKaQ1YkRBQJE28IN2cc",
+      "position": 3,
+      "rating": 5,
+      "rating_count": 24,
       "timezone": "Asia/Karachi",
-      "title": "Dr Ali Maniya Dentistry & Implant Centre",
+      "title": "Jinnah Dental Aesthetics",
       "type": "Dental clinic",
       "types": [
         "Dental clinic",
-        "Cosmetic dentist",
-        "Dental implants periodontist",
-        "Dental implants provider",
-        "Dentist",
-        "Pediatric dentist"
+        "Medical spa"
       ],
-      "website": "https://alimaniyadentistry.com/",
+      "website": "https://www.jinnahdentalaesthetics.com/",
       "weekly_hours": {
         "friday": [
           {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "sunday": [],
-        "thursday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ]
-      }
-    },
-    {
-      "address": "F31, Block 9 Clifton, Karachi, 75500, Pakistan",
-      "cid": "8559167096395211703",
-      "country": "PK",
-      "fid": "0x3eb33db69ecfb215:0x76c8452031d923b7",
-      "google_maps_url": "https://maps.google.com/?cid=8559167096395211703",
-      "international_phone_number": "+92 320 2021925",
-      "latitude": 24.8249911,
-      "longitude": 67.0401631,
-      "opening_hours": {
-        "Friday": "11 AM–12:30 PM, 3–9 PM",
-        "Monday": "Open 24 hours",
-        "Saturday": "11 AM–9 PM",
-        "Sunday": "Closed",
-        "Thursday": "11 AM–9 PM",
-        "Tuesday": "11 AM–9 PM",
-        "Wednesday": "11 AM–9 PM"
-      },
-      "phone_number": "+92 320 2021925",
-      "place_id": "ChIJFbLPnrY9sz4RtyPZMSBFyHY",
-      "position": 7,
-      "rating": 4.9,
-      "rating_count": 451,
-      "timezone": "Asia/Karachi",
-      "title": "Vanguard Dental",
-      "type": "Dental clinic",
-      "types": [
-        "Dental clinic",
-        "Dental implants periodontist"
-      ],
-      "website": "http://www.vanguarddentalclinic.com/",
-      "weekly_hours": {
-        "friday": [
-          {
-            "close": "12:30",
-            "open": "11:00"
+            "close": "16:00",
+            "open": "12:00"
           },
           {
             "close": "21:00",
-            "open": "15:00"
+            "open": "17:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "16:00",
+            "open": "12:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "16:00",
+            "open": "12:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [],
+        "thursday": [
+          {
+            "close": "16:00",
+            "open": "12:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "16:00",
+            "open": "12:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:00",
+            "open": "12:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ]
+      }
+    },
+    {
+      "address": "1st Floor, Avalon Plaza, near Cantonment Board Office, Saddar, Rawalpindi, 46000, Pakistan",
+      "cid": "18117903957392365477",
+      "country": "PK",
+      "fid": "0x38df950050596167:0xfb6fb9a80f0417a5",
+      "google_maps_url": "https://maps.google.com/?cid=18117903957392365477",
+      "international_phone_number": "+92 331 5454520",
+      "latitude": 33.5954668,
+      "longitude": 73.047348,
+      "opening_hours": {
+        "Friday": "3:30–8 PM",
+        "Monday": "3:30–8 PM",
+        "Saturday": "3:30–8 PM",
+        "Sunday": "Closed",
+        "Thursday": "3:30–8 PM",
+        "Tuesday": "3:30–8 PM",
+        "Wednesday": "3:30–8 PM"
+      },
+      "phone_number": "+92 331 5454520",
+      "place_id": "ChIJZ2FZUACV3zgRpRcED6i5b_s",
+      "position": 4,
+      "rating": 5,
+      "rating_count": 10,
+      "timezone": "Asia/Karachi",
+      "title": "Advance Maxillofacial Implant & Dental Clinic",
+      "type": "Dental clinic",
+      "types": [
+        "Dental clinic"
+      ],
+      "website": "https://www.dralidentalclinic.com/",
+      "weekly_hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "15:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "15:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "15:30"
+          }
+        ],
+        "sunday": [],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "15:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "15:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "15:30"
+          }
+        ]
+      }
+    },
+    {
+      "address": "Main Old Airport Rd, opposite askari 10, Jhanda Chichi, Rawalpindi, 46000, Pakistan",
+      "cid": "7624226675956568839",
+      "country": "PK",
+      "fid": "0x38df935fa7f39fb1:0x69ceb1c45372d307",
+      "google_maps_url": "https://maps.google.com/?cid=7624226675956568839",
+      "international_phone_number": "+92 331 9315969",
+      "latitude": 33.589771899999995,
+      "longitude": 73.0771117,
+      "opening_hours": {
+        "Friday": "2–9 PM",
+        "Monday": "2–9 PM",
+        "Saturday": "2–9 PM",
+        "Sunday": "Closed",
+        "Thursday": "2–9 PM",
+        "Tuesday": "2–9 PM",
+        "Wednesday": "2–9 PM"
+      },
+      "phone_number": "+92 331 9315969",
+      "place_id": "ChIJsZ_zp1-T3zgRB9NyU8Sxzmk",
+      "position": 5,
+      "rating": 4.9,
+      "rating_count": 247,
+      "timezone": "Asia/Karachi",
+      "title": "Rida Dental Clinic | Orthodontics | Dental Implants |",
+      "type": "Dental clinic",
+      "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Orthodontist",
+        "Surgeon"
+      ],
+      "weekly_hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "14:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "14:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "14:00"
+          }
+        ],
+        "sunday": [],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "14:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "14:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "14:00"
+          }
+        ]
+      }
+    },
+    {
+      "address": "Muslim Town, Band Khanna Rd, Khurram Colony Chungi # 8, Rawalpindi, 46330, Pakistan",
+      "cid": "16570851232993991345",
+      "country": "PK",
+      "fid": "0x38dfebcb35450f1f:0xe5f77d6678735ab1",
+      "google_maps_url": "https://maps.google.com/?cid=16570851232993991345",
+      "international_phone_number": "+92 337 5556661",
+      "latitude": 33.6266398,
+      "longitude": 73.0899019,
+      "opening_hours": {
+        "Friday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+      },
+      "phone_number": "+92 337 5556661",
+      "place_id": "ChIJHw9FNcvr3zgRsVpzeGZ99-U",
+      "position": 6,
+      "rating": 5,
+      "rating_count": 11,
+      "timezone": "Asia/Karachi",
+      "title": "Hussain Dental Implant Center",
+      "type": "Dental clinic",
+      "types": [
+        "Dental clinic"
+      ],
+      "weekly_hours": {
+        "friday": [
+          {
+            "close": "24:00",
+            "open": "00:00"
           }
         ],
         "monday": [
@@ -552,207 +450,59 @@
         ],
         "saturday": [
           {
-            "close": "21:00",
-            "open": "11:00"
+            "close": "24:00",
+            "open": "00:00"
           }
         ],
-        "sunday": [],
+        "sunday": [
+          {
+            "close": "24:00",
+            "open": "00:00"
+          }
+        ],
         "thursday": [
           {
-            "close": "21:00",
-            "open": "11:00"
+            "close": "24:00",
+            "open": "00:00"
           }
         ],
         "tuesday": [
           {
-            "close": "21:00",
-            "open": "11:00"
+            "close": "24:00",
+            "open": "00:00"
           }
         ],
         "wednesday": [
           {
-            "close": "21:00",
-            "open": "11:00"
+            "close": "24:00",
+            "open": "00:00"
           }
         ]
       }
     },
     {
-      "address": "Shop # 5, M.L Apartments, Fatima Jinnah Colony, 3 Jamshed Rd, Shikarpur Colony, Karachi, 74800, Pakistan",
-      "cid": "3386019383236345100",
+      "address": "Basement shop#1, Doha Plaza, Bostan Khan Rd, Chaklala Housing Scheme 3, Rawalpindi, 46000, Pakistan",
+      "cid": "17640097236419911603",
       "country": "PK",
-      "fid": "0x3eb33f7db1bcbe13:0x2efd8eb06c63bd0c",
-      "google_maps_url": "https://maps.google.com/?cid=3386019383236345100",
-      "international_phone_number": "+92 331 3312969",
-      "latitude": 24.8843291,
-      "longitude": 67.0524173,
+      "fid": "0x38dfedf885e4ff2f:0xf4ce36f9ac289fb3",
+      "google_maps_url": "https://maps.google.com/?cid=17640097236419911603",
+      "latitude": 33.574259399999995,
+      "longitude": 73.1041924,
       "opening_hours": {
-        "Friday": "4–11 PM",
-        "Monday": "4–10 PM",
-        "Saturday": "4–11 PM",
+        "Friday": "10 AM–8 PM",
+        "Monday": "10 AM–8 PM",
+        "Saturday": "10 AM–8 PM",
         "Sunday": "Closed",
-        "Thursday": "4–11 PM",
-        "Tuesday": "4–11 PM",
-        "Wednesday": "4–11 PM"
+        "Thursday": "10 AM–8 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM"
       },
-      "phone_number": "+92 331 3312969",
-      "place_id": "ChIJE768sX0_sz4RDL1jbLCO_S4",
-      "position": 8,
-      "rating": 4.9,
-      "rating_count": 74,
+      "place_id": "ChIJL__khfjt3zgRs58orPk2zvQ",
+      "position": 7,
+      "rating": 5,
+      "rating_count": 20,
       "timezone": "Asia/Karachi",
-      "title": "Dr Sadia Dental Surgery Aesthetic n Implant Center",
-      "type": "Dental clinic",
-      "types": [
-        "Dental clinic",
-        "Anesthesiologist",
-        "Dental hygienist",
-        "Dental implants periodontist",
-        "Dental implants provider",
-        "Dental radiology",
-        "Dentist",
-        "Doctor"
-      ],
-      "website": "https://drsadiamumtazhosseiyn.com/",
-      "weekly_hours": {
-        "friday": [
-          {
-            "close": "23:00",
-            "open": "16:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "22:00",
-            "open": "16:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "23:00",
-            "open": "16:00"
-          }
-        ],
-        "sunday": [],
-        "thursday": [
-          {
-            "close": "23:00",
-            "open": "16:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "23:00",
-            "open": "16:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "23:00",
-            "open": "16:00"
-          }
-        ]
-      }
-    },
-    {
-      "address": "3 B 2, 1A Nazimabad Rd Number 3, Nazimabad 3 Block 3 Nazimabad, Karachi, 74600, Pakistan",
-      "cid": "5661390153285043375",
-      "country": "PK",
-      "fid": "0x3eb33f8e25dc8fef:0x4e914c595d7304af",
-      "google_maps_url": "https://maps.google.com/?cid=5661390153285043375",
-      "international_phone_number": "+92 343 8234969",
-      "latitude": 24.914982199999997,
-      "longitude": 67.03056769999999,
-      "opening_hours": {
-        "Friday": "3–10 PM",
-        "Monday": "3–10 PM",
-        "Saturday": "3–10 PM",
-        "Sunday": "Closed",
-        "Thursday": "3–10 PM",
-        "Tuesday": "3–10 PM",
-        "Wednesday": "3–10 PM"
-      },
-      "phone_number": "+92 343 8234969",
-      "place_id": "ChIJ74_cJY4_sz4RrwRzXVlMkU4",
-      "position": 9,
-      "rating": 4.9,
-      "rating_count": 46,
-      "timezone": "Asia/Karachi",
-      "title": "Dr.Saeed Dental, Implant Aesthetic & Physiotherapy Clinic",
-      "type": "Dental clinic",
-      "types": [
-        "Dental clinic",
-        "Cosmetic surgeon",
-        "Dermatologist",
-        "Hair transplantation clinic",
-        "Physical therapist",
-        "Skin care clinic"
-      ],
-      "weekly_hours": {
-        "friday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
-          }
-        ],
-        "sunday": [],
-        "thursday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "22:00",
-            "open": "15:00"
-          }
-        ]
-      }
-    },
-    {
-      "address": "Shop no 4 ALI PRIDE SECTOR 16-A BUFFER ZONE KARACHI 16-A, Sector 16 A Buffer Zone, Karachi, Pakistan",
-      "cid": "3149010209058145109",
-      "country": "PK",
-      "fid": "0x3eb33fdd4a55ea39:0x2bb38819d8fd4355",
-      "google_maps_url": "https://maps.google.com/?cid=3149010209058145109",
-      "international_phone_number": "+92 345 2218393",
-      "latitude": 24.9527075,
-      "longitude": 67.0688692,
-      "opening_hours": {
-        "Friday": "5:30–10 PM",
-        "Monday": "11 AM–2 PM, 5:30–10 PM",
-        "Saturday": "11 AM–2 PM, 5:30–10 PM",
-        "Sunday": "Closed",
-        "Thursday": "11 AM–2 PM, 5:30–10 PM",
-        "Tuesday": "11 AM–2 PM, 5:30–10 PM",
-        "Wednesday": "11 AM–2 PM, 5:30–10 PM"
-      },
-      "phone_number": "+92 345 2218393",
-      "place_id": "ChIJOepVSt0_sz4RVUP92BmIsys",
-      "position": 10,
-      "rating": 4.9,
-      "rating_count": 214,
-      "timezone": "Asia/Karachi",
-      "title": "Dr Salman Dental Clinic and Implant Centre",
+      "title": "Rida implant & Dental Lounge",
       "type": "Dental clinic",
       "types": [
         "Dental clinic"
@@ -760,59 +510,291 @@
       "weekly_hours": {
         "friday": [
           {
-            "close": "22:00",
-            "open": "17:30"
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ]
+      }
+    },
+    {
+      "address": "near subway burger, Chaklala Scheme 3 Market, Rawalpindi, 46000, Pakistan",
+      "cid": "4238897975102615075",
+      "country": "PK",
+      "fid": "0x38dfecad5a00ecb3:0x3ad3973fed1d2e23",
+      "google_maps_url": "https://maps.google.com/?cid=4238897975102615075",
+      "international_phone_number": "+92 333 5493050",
+      "latitude": 33.5862707,
+      "longitude": 73.0885804,
+      "opening_hours": {
+        "Friday": "5–8 PM",
+        "Monday": "5–8 PM",
+        "Saturday": "5–8 PM",
+        "Sunday": "Closed",
+        "Thursday": "5–8 PM",
+        "Tuesday": "5–8 PM",
+        "Wednesday": "5–8 PM"
+      },
+      "phone_number": "+92 333 5493050",
+      "place_id": "ChIJs-wAWq3s3zgRIy4d7T-X0zo",
+      "position": 8,
+      "rating": 4.9,
+      "rating_count": 419,
+      "timezone": "Asia/Karachi",
+      "title": "Fahad Dental Square",
+      "type": "Dental clinic",
+      "types": [
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dentist",
+        "Teeth whitening service"
+      ],
+      "website": "https://fahadmustafa101.enic.pk/",
+      "weekly_hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ]
+      }
+    },
+    {
+      "address": "239/5 Aziz Bhatti Shaheed Road, opposite Convent School, Lalkurti, Rawalpindi, 46000, Pakistan",
+      "cid": "7492822241615814468",
+      "country": "PK",
+      "fid": "0x38df933db67d7423:0x67fbda214ca81f44",
+      "google_maps_url": "https://maps.google.com/?cid=7492822241615814468",
+      "international_phone_number": "+92 51 5562578",
+      "latitude": 33.5840634,
+      "longitude": 73.057597,
+      "opening_hours": {
+        "Friday": "9 AM–12:30 PM, 4–9 PM",
+        "Monday": "9 AM–2 PM, 4–9 PM",
+        "Saturday": "9 AM–2 PM, 4–9 PM",
+        "Sunday": "Closed",
+        "Thursday": "9 AM–2 PM, 4–9 PM",
+        "Tuesday": "9 AM–2 PM, 4–9 PM",
+        "Wednesday": "9 AM–2 PM, 4–9 PM"
+      },
+      "phone_number": "+92 51 5562578",
+      "place_id": "ChIJI3R9tj2T3zgRRB-oTCHa-2c",
+      "position": 9,
+      "rating": 4.8,
+      "rating_count": 90,
+      "timezone": "Asia/Karachi",
+      "title": "DENTAL INN Dental Clinic",
+      "type": "Dental clinic",
+      "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Dental school",
+        "Doctor"
+      ],
+      "weekly_hours": {
+        "friday": [
+          {
+            "close": "12:30",
+            "open": "09:00"
+          },
+          {
+            "close": "21:00",
+            "open": "16:00"
           }
         ],
         "monday": [
           {
             "close": "14:00",
-            "open": "11:00"
+            "open": "09:00"
           },
           {
-            "close": "22:00",
-            "open": "17:30"
+            "close": "21:00",
+            "open": "16:00"
           }
         ],
         "saturday": [
           {
             "close": "14:00",
-            "open": "11:00"
+            "open": "09:00"
           },
           {
-            "close": "22:00",
-            "open": "17:30"
+            "close": "21:00",
+            "open": "16:00"
           }
         ],
         "sunday": [],
         "thursday": [
           {
             "close": "14:00",
-            "open": "11:00"
+            "open": "09:00"
           },
           {
-            "close": "22:00",
-            "open": "17:30"
+            "close": "21:00",
+            "open": "16:00"
           }
         ],
         "tuesday": [
           {
             "close": "14:00",
-            "open": "11:00"
+            "open": "09:00"
           },
           {
-            "close": "22:00",
-            "open": "17:30"
+            "close": "21:00",
+            "open": "16:00"
           }
         ],
         "wednesday": [
           {
             "close": "14:00",
-            "open": "11:00"
+            "open": "09:00"
           },
           {
-            "close": "22:00",
-            "open": "17:30"
+            "close": "21:00",
+            "open": "16:00"
+          }
+        ]
+      }
+    },
+    {
+      "address": "House no, 9 Main harley street, Harley Street cantonment, Rawalpindi, 46000, Pakistan",
+      "cid": "16353512158919535818",
+      "country": "PK",
+      "fid": "0x38df951107073c89:0xe2f358a9f66e2cca",
+      "google_maps_url": "https://maps.google.com/?cid=16353512158919535818",
+      "international_phone_number": "+92 335 3500001",
+      "latitude": 33.576140699999996,
+      "longitude": 73.0457648,
+      "opening_hours": {
+        "Friday": "12–9 AM, 10 AM–12 AM",
+        "Monday": "10 AM–12 AM",
+        "Saturday": "12–9 AM, 10 AM–12 AM",
+        "Sunday": "12–9 AM, 11 AM–6 PM",
+        "Thursday": "12–9 AM, 10 AM–12 AM",
+        "Tuesday": "12–9 AM, 10 AM–12 AM",
+        "Wednesday": "12–2:30 AM, 10 AM–12 AM"
+      },
+      "phone_number": "+92 335 3500001",
+      "place_id": "ChIJiTwHBxGV3zgRyixu9qlY8-I",
+      "position": 10,
+      "rating": 4.9,
+      "rating_count": 375,
+      "timezone": "Asia/Karachi",
+      "title": "Family Dental Clinic",
+      "type": "Dental clinic",
+      "types": [
+        "Dental clinic"
+      ],
+      "website": "http://www.fdcclinics.com/",
+      "weekly_hours": {
+        "friday": [
+          {
+            "close": "09:00",
+            "next_day": true,
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "09:00",
+            "next_day": true,
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "09:00",
+            "next_day": true,
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "18:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "09:00",
+            "next_day": true,
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:30",
+            "next_day": true,
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "09:00",
+            "next_day": true,
+            "open": "10:00"
           }
         ]
       }
