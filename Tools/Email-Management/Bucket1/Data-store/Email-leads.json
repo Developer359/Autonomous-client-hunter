@@ -11,7 +11,8 @@
     "email": "support@venusaesthetics.pk",
     "website_health": "live | no error | speed: slow (4.73s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (4.73s)",
-    "total_score": 100
+    "total_score": 100,
+    "email_template": "Email/Template-2"
   },
   {
     "id": 2,
@@ -25,7 +26,8 @@
     "email": "cosmeticlaserskinclinic@gmail.com",
     "website_health": "live | no error | speed: slow (3.46s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (5.46s)",
-    "total_score": 100
+    "total_score": 100,
+    "email_template": "Email/Template-2"
   },
   {
     "id": 7,
@@ -39,7 +41,8 @@
     "email": "hashclinics@gmail.com",
     "website_health": "live (redirected) | no error | speed: slow (4.11s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (4.11s)",
-    "total_score": 85
+    "total_score": 85,
+    "email_template": "Email/Template-2"
   },
   {
     "id": 9,
@@ -53,6 +56,7 @@
     "email": "drlubnazahir@gmail.com",
     "website_health": "live (redirected) | no error | speed: slow (3.67s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (3.67s)",
-    "total_score": 80
+    "total_score": 80,
+    "email_template": "Email/Template-2"
   }
 ]
