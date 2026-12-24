@@ -1,5 +1,5 @@
-import os
 import json
+import os
 from pathlib import Path
 import requests
 from dotenv import load_dotenv
@@ -10,28 +10,63 @@ ROOT_DIR = BASE_DIR.parent.parent
 load_dotenv(ROOT_DIR / ".env")
 
 SUPABASE_URL = (os.getenv("SUPABASE_URL") or "").rstrip("/")
-SUPABASE_KEY = os.getenv("SUPABASE_KEY") or ""
+SUPABASE_KEY = (
+    os.getenv("SUPABASE_SERVICE_ROLE_KEY")
+    or os.getenv("SUPABASE_KEY")
+    or ""
+)
 TABLE_NAME = "Autonomous-client-hunter"
 
 INPUT_FILE = BASE_DIR / "Data-store" / "qualified_leads.json"
 
 
+def resolve_business_name(lead: dict) -> str | None:
+    for key in ("business_name", "Business Name", "title"):
+        val = lead.get(key)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    return None
+
+
+def resolve_location(lead: dict) -> str | None:
+    for key in ("location", "Location", "country"):
+        val = lead.get(key)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    return None
+
+
+def resolve_type(lead: dict) -> str | None:
+    for key in ("type", "category", "business_type"):
+        val = lead.get(key)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    return None
+
+
 def extract_relevant_fields(lead: dict) -> dict:
     phone = lead.get("phone_number") or lead.get("international_phone_number")
+    business_name = resolve_business_name(lead)
+    location = resolve_location(lead)
+    lead_type = resolve_type(lead)
+
     return {
-        "title": lead.get("title"),
+        "Business Name": business_name,
+        "Location": location,
+        "type": lead_type,
         "address": lead.get("address"),
         "google_maps_url": lead.get("google_maps_url"),
         "cid": str(lead.get("cid")) if lead.get("cid") is not None else None,
-        "country": lead.get("country"),
         "website": lead.get("website"),
         "phone_number": phone,
         "total_score": lead.get("total_score_100"),
     }
 
+
+
 def run_supabase_store() -> None:
     if not SUPABASE_URL or not SUPABASE_KEY:
-        raise ValueError("SUPABASE_URL or SUPABASE_KEY not found in .env")
+        raise ValueError("SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY/SUPABASE_KEY not found in .env")
 
     if not INPUT_FILE.exists():
         raise FileNotFoundError(f"Input file not found: {INPUT_FILE}")
@@ -61,7 +96,7 @@ def run_supabase_store() -> None:
     inserted = response.json()
     print(f"Uploaded {len(inserted)} leads (sorted top score first) to '{TABLE_NAME}'.")
     for row in payload:
-        print(f"- [{row['total_score']}] {row['title']} | {row['phone_number']}")
+        print(f"- [{row['total_score']}] {row['business_name']} | {row['location']} | {row['type']} | {row['phone_number']}")
 
 
 if __name__ == "__main__":
