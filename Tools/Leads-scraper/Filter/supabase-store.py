@@ -63,7 +63,6 @@ def extract_relevant_fields(lead: dict) -> dict:
     }
 
 
-
 def run_supabase_store() -> None:
     if not SUPABASE_URL or not SUPABASE_KEY:
         raise ValueError("SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY/SUPABASE_KEY not found in .env")
@@ -91,12 +90,19 @@ def run_supabase_store() -> None:
     }
 
     response = requests.post(endpoint, headers=headers, json=payload, timeout=30)
-    response.raise_for_status()
+    if not response.ok:
+        raise requests.HTTPError(f"{response.status_code} {response.reason}: {response.text}", response=response)
 
     inserted = response.json()
     print(f"Uploaded {len(inserted)} leads (sorted top score first) to '{TABLE_NAME}'.")
     for row in payload:
-        print(f"- [{row['total_score']}] {row['business_name']} | {row['location']} | {row['type']} | {row['phone_number']}")
+        print(
+            f"- [{row.get('total_score')}] "
+            f"{row.get('Business Name')} | "
+            f"{row.get('Location')} | "
+            f"{row.get('type')} | "
+            f"{row.get('phone_number')}"
+        )
 
 
 if __name__ == "__main__":

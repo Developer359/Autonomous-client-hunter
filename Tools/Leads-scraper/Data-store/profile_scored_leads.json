@@ -1,349 +1,41 @@
 [
   {
-    "address": "Block, KDA Market, 3 Fatima St, Block 3 Gulshan-e-Iqbal, Karachi, 75300, Pakistan",
-    "cid": "2352596056484477340",
+    "address": "Plot No.107-A, Mezzanine floor, Main Khalid Bin Walid Rd, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
+    "cid": "321498262973509971",
     "country": "PK",
-    "fid": "0x3eb33f0070e5bf59:0x20a619a616bdf99c",
-    "google_maps_url": "https://maps.google.com/?cid=2352596056484477340",
-    "international_phone_number": "+92 337 2427774",
-    "latitude": 24.929259,
-    "longitude": 67.0937313,
-    "opening_hours": {
-      "Friday": "11:30 AM–7:30 PM",
-      "Monday": "12–7:30 AM",
-      "Saturday": "11:30 AM–7:30 PM",
-      "Sunday": "11:30 AM–12 AM",
-      "Thursday": "12–7:30 AM, 11:30 AM–7:30 PM",
-      "Tuesday": "11:30 AM–12 AM",
-      "Wednesday": "12–7:30 AM, 11:30 AM–12 AM"
-    },
-    "phone_number": "+92 337 2427774",
-    "place_id": "ChIJWb_lcAA_sz4RnPm9FqYZpiA",
-    "position": 1,
-    "rating": 4.7,
-    "rating_count": 55,
-    "timezone": "Asia/Karachi",
-    "title": "Aesthetic Concept Clinic",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic",
-      "Medical clinic"
-    ],
-    "website": "https://aestheticconceptclinic.com/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "19:30",
-          "open": "11:30"
-        }
-      ],
-      "monday": [],
-      "saturday": [
-        {
-          "close": "19:30",
-          "open": "11:30"
-        }
-      ],
-      "sunday": [
-        {
-          "close": "07:30",
-          "next_day": true,
-          "open": "11:30"
-        }
-      ],
-      "thursday": [
-        {
-          "close": "19:30",
-          "open": "11:30"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "07:30",
-          "next_day": true,
-          "open": "11:30"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "07:30",
-          "next_day": true,
-          "open": "11:30"
-        }
-      ]
-    },
-    "review_score_50": 20,
-    "rating_score_40": 40,
-    "profile_score_10": 10
-  },
-  {
-    "address": "39C, 10th Street, Khayaban-e-Mujahid, DHA Phase 5 Defence V Defence Housing Authority, Karachi, 75500, Pakistan",
-    "cid": "13491270723034440677",
-    "country": "PK",
-    "fid": "0x3eb33dda2086c215:0xbb3a9f3e271863e5",
-    "google_maps_url": "https://maps.google.com/?cid=13491270723034440677",
-    "international_phone_number": "+92 321 1225719",
-    "latitude": 24.8136554,
-    "longitude": 67.05187289999999,
-    "opening_hours": {
-      "Friday": "12–8 PM",
-      "Monday": "12–8 PM",
-      "Saturday": "12–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "12–8 PM",
-      "Tuesday": "12–8 PM",
-      "Wednesday": "12–8 PM"
-    },
-    "phone_number": "+92 321 1225719",
-    "place_id": "ChIJFcKGINo9sz4R5WMYJz6fOrs",
-    "position": 2,
-    "rating": 4.8,
-    "rating_count": 418,
-    "timezone": "Asia/Karachi",
-    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – DHA Phase 5, Karachi",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic",
-      "Dermatologist",
-      "Facial spa",
-      "Hair removal service",
-      "Laser hair removal service",
-      "Medical spa"
-    ],
-    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-dha-phase-5-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-dha-phase-5",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40,
-    "profile_score_10": 10
-  },
-  {
-    "address": "Plot 124 C Mezzanine Floor, Al Imran Centre, Main Tariq Rd, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
-    "cid": "12130866422217464889",
-    "country": "PK",
-    "fid": "0x3eb33f3448dcdb7d:0xa8597ebd29fc5c39",
-    "google_maps_url": "https://maps.google.com/?cid=12130866422217464889",
-    "international_phone_number": "+92 304 1113666",
-    "latitude": 24.867260899999998,
-    "longitude": 67.0568746,
-    "opening_hours": {
-      "Friday": "12–8 PM",
-      "Monday": "12–8 PM",
-      "Saturday": "12–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "12–8 PM",
-      "Tuesday": "12–8 PM",
-      "Wednesday": "12–8 PM"
-    },
-    "phone_number": "+92 304 1113666",
-    "place_id": "ChIJfdvcSDQ_sz4ROVz8Kb1-Wag",
-    "position": 3,
-    "rating": 4.5,
-    "rating_count": 378,
-    "timezone": "Asia/Karachi",
-    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – Tariq Road, Karachi",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic",
-      "Dermatologist",
-      "Facial spa",
-      "Hair removal service",
-      "Laser hair removal service",
-      "Medical spa"
-    ],
-    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-tariq-road-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-tariq-road",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ]
-    },
-    "review_score_50": 35,
-    "rating_score_40": 35,
-    "profile_score_10": 10
-  },
-  {
-    "address": "D, 43 Alfalah Road, Block H North Nazimabad Town, Karachi, Pakistan",
-    "cid": "9809680205847438960",
-    "country": "PK",
-    "fid": "0x3eb33fab9afd0b5d:0x8822fc2c5db7a670",
-    "google_maps_url": "https://maps.google.com/?cid=9809680205847438960",
-    "international_phone_number": "+92 300 1482200",
-    "latitude": 24.9397061,
-    "longitude": 67.0465293,
-    "opening_hours": {
-      "Friday": "12–8 PM",
-      "Monday": "12–8 PM",
-      "Saturday": "12–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "12–8 PM",
-      "Tuesday": "12–8 PM",
-      "Wednesday": "12–8 PM"
-    },
-    "phone_number": "+92 300 1482200",
-    "place_id": "ChIJXQv9mqs_sz4RcKa3XSz8Iog",
-    "position": 4,
-    "rating": 4.7,
-    "rating_count": 554,
-    "timezone": "Asia/Karachi",
-    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – North Nazimabad, Karachi",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic",
-      "Dermatologist",
-      "Facial spa",
-      "Hair removal service",
-      "Laser hair removal service",
-      "Medical spa"
-    ],
-    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-north-nazimabad-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-north-nazimabad",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40,
-    "profile_score_10": 10
-  },
-  {
-    "address": "Ground floor 123 A, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
-    "cid": "2680993670953604639",
-    "country": "PK",
-    "fid": "0x3eb33db1cccfa80d:0x2534cd8a0a42961f",
-    "google_maps_url": "https://maps.google.com/?cid=2680993670953604639",
-    "international_phone_number": "+92 325 2442555",
-    "latitude": 24.867084,
-    "longitude": 67.05641039999999,
+    "fid": "0x3eb33f71b2a0276f:0x47630f78070f153",
+    "google_maps_url": "https://maps.google.com/?cid=321498262973509971",
+    "international_phone_number": "+92 314 2785054",
+    "latitude": 24.8684022,
+    "longitude": 67.05348649999999,
     "opening_hours": {
       "Friday": "12–9 PM",
       "Monday": "12–9 PM",
       "Saturday": "12–9 PM",
-      "Sunday": "12–9 PM",
+      "Sunday": "2–6 PM",
       "Thursday": "12–9 PM",
       "Tuesday": "12–9 PM",
       "Wednesday": "12–9 PM"
     },
-    "phone_number": "+92 325 2442555",
-    "place_id": "ChIJDajPzLE9sz4RH5ZCCorNNCU",
-    "position": 5,
-    "rating": 4.8,
-    "rating_count": 473,
+    "phone_number": "+92 314 2785054",
+    "place_id": "ChIJbyegsnE_sz4RU_FwgPcwdgQ",
+    "position": 1,
+    "rating": 5,
+    "rating_count": 216,
     "timezone": "Asia/Karachi",
-    "title": "Marbella Aesthetic Clinic",
-    "type": "Skin care clinic",
+    "title": "THE DENTAL IMPLANT PRACTICE – Dentist in Karachi",
+    "type": "Dental clinic",
     "types": [
-      "Skin care clinic",
-      "Dermatologist",
-      "Facial spa",
-      "Hair removal service",
-      "Laser hair removal service"
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dental implants provider",
+      "Dentist",
+      "Doctor",
+      "Emergency care service",
+      "Emergency dental service",
+      "Teeth whitening service"
     ],
-    "website": "https://marbellaaesthetic.com/",
+    "website": "http://thedentalimplantpractice.com.pk/",
     "weekly_hours": {
       "friday": [
         {
@@ -365,8 +57,8 @@
       ],
       "sunday": [
         {
-          "close": "21:00",
-          "open": "12:00"
+          "close": "18:00",
+          "open": "14:00"
         }
       ],
       "thursday": [
@@ -384,310 +76,6 @@
       "wednesday": [
         {
           "close": "21:00",
-          "open": "12:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40,
-    "profile_score_10": 10
-  },
-  {
-    "address": "235C Masjid-e-Tayyaba St, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
-    "cid": "12470586050312637110",
-    "country": "PK",
-    "fid": "0x3eb33faea3f5fb1d:0xad106bf0d5d38ab6",
-    "google_maps_url": "https://maps.google.com/?cid=12470586050312637110",
-    "international_phone_number": "+92 334 3922230",
-    "latitude": 24.8638338,
-    "longitude": 67.0562163,
-    "opening_hours": {
-      "Friday": "12–8 PM",
-      "Monday": "12–8 PM",
-      "Saturday": "12–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "12–8 PM",
-      "Tuesday": "12–8 PM",
-      "Wednesday": "12–8 PM"
-    },
-    "phone_number": "+92 334 3922230",
-    "place_id": "ChIJHfv1o64_sz4RtorT1fBrEK0",
-    "position": 6,
-    "rating": 4.7,
-    "rating_count": 54,
-    "timezone": "Asia/Karachi",
-    "title": "SK Aesthetics Clinic by Dr. Sidra Kanwal P.E.C.H.S Block-2 Karachi",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic"
-    ],
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ]
-    },
-    "review_score_50": 20,
-    "rating_score_40": 40,
-    "website": null,
-    "profile_score_10": 5
-  },
-  {
-    "address": "2nd Floor, 130-C Main Korangi Rd, near Masjid-e-Tooba, D.H.A. Phase 1 Karachi, 75500, Pakistan",
-    "cid": "17973430201623021832",
-    "country": "PK",
-    "fid": "0x3eb33d0f3f4f4f1f:0xf96e738a83048908",
-    "google_maps_url": "https://maps.google.com/?cid=17973430201623021832",
-    "international_phone_number": "+92 330 3412233",
-    "latitude": 24.8437394,
-    "longitude": 67.0552151,
-    "opening_hours": {
-      "Friday": "11 AM–8 PM",
-      "Monday": "11 AM–8 PM",
-      "Saturday": "11 AM–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "11 AM–8 PM",
-      "Tuesday": "11 AM–8 PM",
-      "Wednesday": "11 AM–8 PM"
-    },
-    "phone_number": "+92 330 3412233",
-    "place_id": "ChIJH09PPw89sz4RCIkEg4pzbvk",
-    "position": 7,
-    "rating": 4.8,
-    "rating_count": 372,
-    "timezone": "Asia/Karachi",
-    "title": "# Hash Clinics - Skin Specialist & Aesthetics",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic",
-      "Dermatologist",
-      "Laser hair removal service"
-    ],
-    "website": "https://www.hashclinics.pk/",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
-          "open": "11:00"
-        }
-      ]
-    },
-    "review_score_50": 35,
-    "rating_score_40": 40,
-    "profile_score_10": 10
-  },
-  {
-    "address": "127 2nd floor Street 16, DHA phase 7/2, Phase 2 Commercial Area Defence Housing Authority, Karachi, 75500, Pakistan",
-    "cid": "15382796094209398436",
-    "country": "PK",
-    "fid": "0x3eb33d004c1e7789:0xd57aab8bcf9e16a4",
-    "google_maps_url": "https://maps.google.com/?cid=15382796094209398436",
-    "international_phone_number": "+92 311 1100494",
-    "latitude": 24.8289089,
-    "longitude": 67.07378659999999,
-    "opening_hours": {
-      "Friday": "11 AM–9 PM",
-      "Monday": "11 AM–9 PM",
-      "Saturday": "11 AM–9 PM",
-      "Sunday": "11 AM–9 PM",
-      "Thursday": "11 AM–9 PM",
-      "Tuesday": "11 AM–9 PM",
-      "Wednesday": "11 AM–9 PM"
-    },
-    "phone_number": "+92 311 1100494",
-    "place_id": "ChIJiXceTAA9sz4RpBaez4uretU",
-    "position": 8,
-    "rating": 4.8,
-    "rating_count": 2628,
-    "timezone": "Asia/Karachi",
-    "title": "Estetica Skin & Laser Karachi Pakistan",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic"
-    ],
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "21:00",
-          "open": "11:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "21:00",
-          "open": "11:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "21:00",
-          "open": "11:00"
-        }
-      ],
-      "sunday": [
-        {
-          "close": "21:00",
-          "open": "11:00"
-        }
-      ],
-      "thursday": [
-        {
-          "close": "21:00",
-          "open": "11:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "21:00",
-          "open": "11:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "21:00",
-          "open": "11:00"
-        }
-      ]
-    },
-    "review_score_50": 50,
-    "rating_score_40": 40,
-    "website": null,
-    "profile_score_10": 5
-  },
-  {
-    "address": "FL-3/9-Block-4, Allama Shabbir Ahmed Usmani Road, e Iqbal, Block 4 Gulshan, Karachi, 75300, Pakistan",
-    "cid": "14353061214502708672",
-    "country": "PK",
-    "fid": "0x3eb339003dd71f2b:0xc7305120f9dee5c0",
-    "google_maps_url": "https://maps.google.com/?cid=14353061214502708672",
-    "international_phone_number": "+92 302 5817168",
-    "latitude": 24.9309656,
-    "longitude": 67.09958809999999,
-    "opening_hours": {
-      "Friday": "12–8 PM",
-      "Monday": "12–8 PM",
-      "Saturday": "12–8 PM",
-      "Sunday": "Closed",
-      "Thursday": "12–8 PM",
-      "Tuesday": "12–8 PM",
-      "Wednesday": "12–8 PM"
-    },
-    "phone_number": "+92 302 5817168",
-    "place_id": "ChIJKx_XPQA5sz4RwOXe-SBRMMc",
-    "position": 9,
-    "rating": 4.8,
-    "rating_count": 212,
-    "timezone": "Asia/Karachi",
-    "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – Gulshan-e-Iqbal, Karachi",
-    "type": "Skin care clinic",
-    "types": [
-      "Skin care clinic",
-      "Dermatologist",
-      "Facial spa",
-      "Hair removal service",
-      "Laser hair removal service",
-      "Medical spa"
-    ],
-    "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-gulshan-e-iqbal-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-gulshan-e-iqbal",
-    "weekly_hours": {
-      "friday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "monday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "saturday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "sunday": [],
-      "thursday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "tuesday": [
-        {
-          "close": "20:00",
-          "open": "12:00"
-        }
-      ],
-      "wednesday": [
-        {
-          "close": "20:00",
           "open": "12:00"
         }
       ]
@@ -697,82 +85,739 @@
     "profile_score_10": 10
   },
   {
-    "address": "2nd Floor, 6-C, Main Khayaban-e-Bukhari, D.H.A Phase 6 Bukhari Commercial Area Phase 6 Defence Housing Authority, Karachi, 75500, Pakistan",
-    "cid": "16026166574915295346",
+    "address": "ANKLESARIA HOSPITAL 1st Floor, Room No. 47 Makki Masjid Aga Khan III Road (Garden Road, Makki Masjid Rd, near Gul Plaza, Preedy Quarters, Karachi, Pakistan",
+    "cid": "11830174787608703509",
     "country": "PK",
-    "fid": "0x3eb33d443328d91f:0xde686196f1109872",
-    "google_maps_url": "https://maps.google.com/?cid=16026166574915295346",
-    "international_phone_number": "+92 334 8881228",
-    "latitude": 24.7949533,
-    "longitude": 67.0652142,
+    "fid": "0x3eb33f05e350e38d:0xa42d394a5632f215",
+    "google_maps_url": "https://maps.google.com/?cid=11830174787608703509",
+    "international_phone_number": "+92 333 1000618",
+    "latitude": 24.8668795,
+    "longitude": 67.02347139999999,
     "opening_hours": {
-      "Friday": "12–9 PM",
-      "Monday": "12–9 PM",
-      "Saturday": "12–9 PM",
-      "Sunday": "12–9 PM",
-      "Thursday": "12–9 PM",
-      "Tuesday": "12–9 PM",
-      "Wednesday": "12–9 PM"
+      "Friday": "11 AM–8 PM",
+      "Monday": "11 AM–8 PM",
+      "Saturday": "11 AM–8 PM",
+      "Sunday": "Closed",
+      "Thursday": "11 AM–8 PM",
+      "Tuesday": "11 AM–8 PM",
+      "Wednesday": "11 AM–8 PM"
     },
-    "phone_number": "+92 334 8881228",
-    "place_id": "ChIJH9koM0Q9sz4RcpgQ8ZZhaN4",
-    "position": 10,
-    "rating": 4.8,
-    "rating_count": 94,
+    "phone_number": "+92 333 1000618",
+    "place_id": "ChIJjeNQ4wU_sz4RFfIyVko5LaQ",
+    "position": 2,
+    "rating": 4.9,
+    "rating_count": 625,
     "timezone": "Asia/Karachi",
-    "title": "Estera Aesthetics - Skin, Hair and Laser Clinic in Karachi",
-    "type": "Skin care clinic",
+    "title": "Dr. Jamal's Dental Care - Anklesaria Hospital",
+    "type": "Dental clinic",
     "types": [
-      "Skin care clinic",
-      "Laser hair removal service"
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dental implants periodontist",
+      "Dental implants provider",
+      "Dentist",
+      "Endodontist",
+      "Oral and maxillofacial surgeon",
+      "Orthodontist",
+      "Teeth whitening service"
     ],
-    "website": "https://esteraaesthetics.com/",
+    "website": "https://drjamalsdentalcare.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "G-6, Mehran Excellency Apartment Service Road, Khayaban-e-Iqbal Bath Island, Clifton, Karachi, 75600, Pakistan",
+    "cid": "17983339907328577295",
+    "country": "PK",
+    "fid": "0x3eb33dd977094077:0xf991a85dab6d0f0f",
+    "google_maps_url": "https://maps.google.com/?cid=17983339907328577295",
+    "international_phone_number": "+92 300 2278864",
+    "latitude": 24.8392934,
+    "longitude": 67.03253839999999,
+    "opening_hours": {
+      "Friday": "9:30 AM–9:30 PM",
+      "Monday": "9:30 AM–9:30 PM",
+      "Saturday": "9:30 AM–9:30 PM",
+      "Sunday": "11 AM–8 PM",
+      "Thursday": "9:30 AM–9:30 PM",
+      "Tuesday": "9:30 AM–9:30 PM",
+      "Wednesday": "9:30 AM–9:30 PM"
+    },
+    "phone_number": "+92 300 2278864",
+    "place_id": "ChIJd0AJd9k9sz4RDw9tq12okfk",
+    "position": 3,
+    "rating": 4.9,
+    "rating_count": 1379,
+    "timezone": "Asia/Karachi",
+    "title": "Zia Dental Care & Aesthetics",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dental implants periodontist",
+      "Emergency dental service",
+      "Endodontist",
+      "Oral and maxillofacial surgeon",
+      "Orthodontist",
+      "Pediatric dentist",
+      "Teeth whitening service"
+    ],
+    "website": "https://ziadentalcare.pk/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "21:30",
+          "open": "09:30"
+        }
+      ],
+      "monday": [
+        {
+          "close": "21:30",
+          "open": "09:30"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "21:30",
+          "open": "09:30"
+        }
+      ],
+      "sunday": [
+        {
+          "close": "20:00",
+          "open": "11:00"
+        }
+      ],
+      "thursday": [
+        {
+          "close": "21:30",
+          "open": "09:30"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "21:30",
+          "open": "09:30"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "21:30",
+          "open": "09:30"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "Plot No. BC, Sana Arcade, Shop No. 4, 14, Block 5 Clifton, Karachi, 75600, Pakistan",
+    "cid": "1028585525362234253",
+    "country": "PK",
+    "fid": "0x3eb33dcfde644329:0xe464515ec53138d",
+    "google_maps_url": "https://maps.google.com/?cid=1028585525362234253",
+    "international_phone_number": "+92 315 4266999",
+    "latitude": 24.8223187,
+    "longitude": 67.0273304,
+    "opening_hours": {
+      "Friday": "4–10 PM",
+      "Monday": "3–10 PM",
+      "Saturday": "1–10 PM",
+      "Sunday": "Closed",
+      "Thursday": "3–10 PM",
+      "Tuesday": "3–10 PM",
+      "Wednesday": "3–10 PM"
+    },
+    "phone_number": "+92 315 4266999",
+    "place_id": "ChIJKUNk3s89sz4RjRNT7BVFRg4",
+    "position": 4,
+    "rating": 4.9,
+    "rating_count": 394,
+    "timezone": "Asia/Karachi",
+    "title": "Smile Pro Dental And Aesthetic Clinic",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dental implants provider",
+      "Endodontist",
+      "Oral and maxillofacial surgeon",
+      "Oral surgeon",
+      "Orthodontist",
+      "Pediatric dentist",
+      "Prosthodontist",
+      "Skin care clinic"
+    ],
+    "website": "https://smileproclinics.com/branch/clifton/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "22:00",
+          "open": "13:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ]
+    },
+    "review_score_50": 35,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "First Floor, Al-Khaleej Tower, Shaheed-e-Millat Rd, near MediCare Hospital, Bahadurabad BMCHS Sharafabad, Karachi, 75400, Pakistan",
+    "cid": "11463363128064378305",
+    "country": "PK",
+    "fid": "0x3eb33f7d99aa7de3:0x9f160c078b9685c1",
+    "google_maps_url": "https://maps.google.com/?cid=11463363128064378305",
+    "international_phone_number": "+92 336 1176453",
+    "latitude": 24.880883599999997,
+    "longitude": 67.0638195,
+    "opening_hours": {
+      "Friday": "10 AM–9 PM",
+      "Monday": "10 AM–9 PM",
+      "Saturday": "10 AM–9 PM",
+      "Sunday": "Closed",
+      "Thursday": "10 AM–9 PM",
+      "Tuesday": "10 AM–9 PM",
+      "Wednesday": "10 AM–9 PM"
+    },
+    "phone_number": "+92 336 1176453",
+    "place_id": "ChIJ432qmX0_sz4RwYWWiwcMFp8",
+    "position": 5,
+    "rating": 4.8,
+    "rating_count": 722,
+    "timezone": "Asia/Karachi",
+    "title": "AlKhaleej Smile Dental Clinic",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Dental implants periodontist",
+      "Dental implants provider",
+      "Dental radiology",
+      "Emergency dental service",
+      "Oral and maxillofacial surgeon",
+      "Orthodontist",
+      "Teeth whitening service"
+    ],
+    "website": "https://dental.alkhaleejclinics.com/",
     "weekly_hours": {
       "friday": [
         {
           "close": "21:00",
-          "open": "12:00"
+          "open": "10:00"
         }
       ],
       "monday": [
         {
           "close": "21:00",
-          "open": "12:00"
+          "open": "10:00"
         }
       ],
       "saturday": [
         {
           "close": "21:00",
-          "open": "12:00"
+          "open": "10:00"
         }
       ],
-      "sunday": [
-        {
-          "close": "21:00",
-          "open": "12:00"
-        }
-      ],
+      "sunday": [],
       "thursday": [
         {
           "close": "21:00",
-          "open": "12:00"
+          "open": "10:00"
         }
       ],
       "tuesday": [
         {
           "close": "21:00",
-          "open": "12:00"
+          "open": "10:00"
         }
       ],
       "wednesday": [
         {
           "close": "21:00",
-          "open": "12:00"
+          "open": "10:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "39/B, Block C, behind Pir Pagara House, off Karsaz Road, Adamjee Nagar Society Kathiawar CHS, Karachi, 74400, Pakistan",
+    "cid": "11370467933409576097",
+    "country": "PK",
+    "fid": "0x3eb33ec8bfbf7fab:0x9dcc045794d904a1",
+    "google_maps_url": "https://maps.google.com/?cid=11370467933409576097",
+    "international_phone_number": "+92 322 3368478",
+    "latitude": 24.885171099999997,
+    "longitude": 67.0831896,
+    "opening_hours": {
+      "Friday": "11 AM–9 PM",
+      "Monday": "11 AM–9 PM",
+      "Saturday": "11 AM–9 PM",
+      "Sunday": "Closed",
+      "Thursday": "11 AM–9 PM",
+      "Tuesday": "11 AM–9 PM",
+      "Wednesday": "11 AM–9 PM"
+    },
+    "phone_number": "+92 322 3368478",
+    "place_id": "ChIJq3-_v8g-sz4RoQTZlFcEzJ0",
+    "position": 6,
+    "rating": 4.8,
+    "rating_count": 132,
+    "timezone": "Asia/Karachi",
+    "title": "Dr Ali Maniya Dentistry & Implant Centre",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Cosmetic dentist",
+      "Dental implants periodontist",
+      "Dental implants provider",
+      "Dentist",
+      "Pediatric dentist"
+    ],
+    "website": "https://alimaniyadentistry.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ]
+    },
+    "review_score_50": 30,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "F31, Block 9 Clifton, Karachi, 75500, Pakistan",
+    "cid": "8559167096395211703",
+    "country": "PK",
+    "fid": "0x3eb33db69ecfb215:0x76c8452031d923b7",
+    "google_maps_url": "https://maps.google.com/?cid=8559167096395211703",
+    "international_phone_number": "+92 320 2021925",
+    "latitude": 24.8249911,
+    "longitude": 67.0401631,
+    "opening_hours": {
+      "Friday": "11 AM–12:30 PM, 3–9 PM",
+      "Monday": "Open 24 hours",
+      "Saturday": "11 AM–9 PM",
+      "Sunday": "Closed",
+      "Thursday": "11 AM–9 PM",
+      "Tuesday": "11 AM–9 PM",
+      "Wednesday": "11 AM–9 PM"
+    },
+    "phone_number": "+92 320 2021925",
+    "place_id": "ChIJFbLPnrY9sz4RtyPZMSBFyHY",
+    "position": 7,
+    "rating": 4.9,
+    "rating_count": 451,
+    "timezone": "Asia/Karachi",
+    "title": "Vanguard Dental",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Dental implants periodontist"
+    ],
+    "website": "http://www.vanguarddentalclinic.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "12:30",
+          "open": "11:00"
+        },
+        {
+          "close": "21:00",
+          "open": "15:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "24:00",
+          "open": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "21:00",
+          "open": "11:00"
+        }
+      ]
+    },
+    "review_score_50": 50,
+    "rating_score_40": 40,
+    "profile_score_10": 10
+  },
+  {
+    "address": "Shop # 5, M.L Apartments, Fatima Jinnah Colony, 3 Jamshed Rd, Shikarpur Colony, Karachi, 74800, Pakistan",
+    "cid": "3386019383236345100",
+    "country": "PK",
+    "fid": "0x3eb33f7db1bcbe13:0x2efd8eb06c63bd0c",
+    "google_maps_url": "https://maps.google.com/?cid=3386019383236345100",
+    "international_phone_number": "+92 331 3312969",
+    "latitude": 24.8843291,
+    "longitude": 67.0524173,
+    "opening_hours": {
+      "Friday": "4–11 PM",
+      "Monday": "4–10 PM",
+      "Saturday": "4–11 PM",
+      "Sunday": "Closed",
+      "Thursday": "4–11 PM",
+      "Tuesday": "4–11 PM",
+      "Wednesday": "4–11 PM"
+    },
+    "phone_number": "+92 331 3312969",
+    "place_id": "ChIJE768sX0_sz4RDL1jbLCO_S4",
+    "position": 8,
+    "rating": 4.9,
+    "rating_count": 74,
+    "timezone": "Asia/Karachi",
+    "title": "Dr Sadia Dental Surgery Aesthetic n Implant Center",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Anesthesiologist",
+      "Dental hygienist",
+      "Dental implants periodontist",
+      "Dental implants provider",
+      "Dental radiology",
+      "Dentist",
+      "Doctor"
+    ],
+    "website": "https://drsadiamumtazhosseiyn.com/",
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "23:00",
+          "open": "16:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "22:00",
+          "open": "16:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "23:00",
+          "open": "16:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "23:00",
+          "open": "16:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "23:00",
+          "open": "16:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "23:00",
+          "open": "16:00"
         }
       ]
     },
     "review_score_50": 20,
     "rating_score_40": 40,
     "profile_score_10": 10
+  },
+  {
+    "address": "3 B 2, 1A Nazimabad Rd Number 3, Nazimabad 3 Block 3 Nazimabad, Karachi, 74600, Pakistan",
+    "cid": "5661390153285043375",
+    "country": "PK",
+    "fid": "0x3eb33f8e25dc8fef:0x4e914c595d7304af",
+    "google_maps_url": "https://maps.google.com/?cid=5661390153285043375",
+    "international_phone_number": "+92 343 8234969",
+    "latitude": 24.914982199999997,
+    "longitude": 67.03056769999999,
+    "opening_hours": {
+      "Friday": "3–10 PM",
+      "Monday": "3–10 PM",
+      "Saturday": "3–10 PM",
+      "Sunday": "Closed",
+      "Thursday": "3–10 PM",
+      "Tuesday": "3–10 PM",
+      "Wednesday": "3–10 PM"
+    },
+    "phone_number": "+92 343 8234969",
+    "place_id": "ChIJ74_cJY4_sz4RrwRzXVlMkU4",
+    "position": 9,
+    "rating": 4.9,
+    "rating_count": 46,
+    "timezone": "Asia/Karachi",
+    "title": "Dr.Saeed Dental, Implant Aesthetic & Physiotherapy Clinic",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic",
+      "Cosmetic surgeon",
+      "Dermatologist",
+      "Hair transplantation clinic",
+      "Physical therapist",
+      "Skin care clinic"
+    ],
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "monday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "22:00",
+          "open": "15:00"
+        }
+      ]
+    },
+    "review_score_50": 0,
+    "rating_score_40": 40,
+    "website": null,
+    "profile_score_10": 5
+  },
+  {
+    "address": "Shop no 4 ALI PRIDE SECTOR 16-A BUFFER ZONE KARACHI 16-A, Sector 16 A Buffer Zone, Karachi, Pakistan",
+    "cid": "3149010209058145109",
+    "country": "PK",
+    "fid": "0x3eb33fdd4a55ea39:0x2bb38819d8fd4355",
+    "google_maps_url": "https://maps.google.com/?cid=3149010209058145109",
+    "international_phone_number": "+92 345 2218393",
+    "latitude": 24.9527075,
+    "longitude": 67.0688692,
+    "opening_hours": {
+      "Friday": "5:30–10 PM",
+      "Monday": "11 AM–2 PM, 5:30–10 PM",
+      "Saturday": "11 AM–2 PM, 5:30–10 PM",
+      "Sunday": "Closed",
+      "Thursday": "11 AM–2 PM, 5:30–10 PM",
+      "Tuesday": "11 AM–2 PM, 5:30–10 PM",
+      "Wednesday": "11 AM–2 PM, 5:30–10 PM"
+    },
+    "phone_number": "+92 345 2218393",
+    "place_id": "ChIJOepVSt0_sz4RVUP92BmIsys",
+    "position": 10,
+    "rating": 4.9,
+    "rating_count": 214,
+    "timezone": "Asia/Karachi",
+    "title": "Dr Salman Dental Clinic and Implant Centre",
+    "type": "Dental clinic",
+    "types": [
+      "Dental clinic"
+    ],
+    "weekly_hours": {
+      "friday": [
+        {
+          "close": "22:00",
+          "open": "17:30"
+        }
+      ],
+      "monday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "22:00",
+          "open": "17:30"
+        }
+      ],
+      "saturday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "22:00",
+          "open": "17:30"
+        }
+      ],
+      "sunday": [],
+      "thursday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "22:00",
+          "open": "17:30"
+        }
+      ],
+      "tuesday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "22:00",
+          "open": "17:30"
+        }
+      ],
+      "wednesday": [
+        {
+          "close": "14:00",
+          "open": "11:00"
+        },
+        {
+          "close": "22:00",
+          "open": "17:30"
+        }
+      ]
+    },
+    "review_score_50": 40,
+    "rating_score_40": 40,
+    "website": null,
+    "profile_score_10": 5
   }
 ]
