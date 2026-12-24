@@ -6,13 +6,6 @@ DATA_DIR = BASE_DIR / "Data-store"
 INPUT_FILE = DATA_DIR / "Combine-leads.json"
 OUTPUT_FILE = DATA_DIR / "Final-leads.json"
 
-ALLOWED_STATUSES = {
-    "pending",
-    "email-sent",
-    "followup-sent",
-    "whatsapp-sent",
-}
-
 
 def load_leads(path: Path) -> list[dict]:
     if not path.exists():
@@ -32,51 +25,25 @@ def has_email(lead: dict) -> bool:
     return isinstance(val, str) and val.strip() != ""
 
 
-def has_phone(lead: dict) -> bool:
-    val = lead.get("phone_number")
-    return isinstance(val, str) and val.strip() != ""
-
-
-def build_channels(lead: dict) -> list[str]:
-    if has_email(lead):
-        channels = ["Email", "Followup"]
-        if has_phone(lead):
-            channels.append("whatsapp")
-        return channels
-    return ["whatsapp_only"]
-
-
-def resolve_status(lead: dict) -> str:
-    existing = lead.get("status")
-    if isinstance(existing, str):
-        normalized = existing.strip().lower()
-        if normalized in ALLOWED_STATUSES:
-            return normalized
-    return "pending"
-
-
 def main() -> None:
     leads = load_leads(INPUT_FILE)
     final_leads = []
 
-    counts = {
-        "Email": 0,
-        "Followup": 0,
-        "whatsapp": 0,
-        "whatsapp_only": 0,
-    }
+    email_count = 0
+    whatsapp_only_count = 0
 
     for lead in leads:
         item = dict(lead)
         item.pop("id", None)
 
-        channels = build_channels(item)
-        item["channel"] = channels
-        item["status"] = resolve_status(item)
+        if has_email(item):
+            item["channel"] = "Email"
+            email_count += 1
+        else:
+            item["channel"] = "whatsapp_only"
+            whatsapp_only_count += 1
 
-        for ch in channels:
-            counts[ch] += 1
-
+        item["status"] = "pending"
         final_leads.append(item)
 
     OUTPUT_FILE.write_text(
@@ -86,8 +53,7 @@ def main() -> None:
 
     print(
         f"Saved {len(final_leads)} final leads -> "
-        f"Email: {counts['Email']}, Followup: {counts['Followup']}, "
-        f"whatsapp: {counts['whatsapp']}, whatsapp_only: {counts['whatsapp_only']}"
+        f"Email: {email_count}, whatsapp_only: {whatsapp_only_count}"
     )
 
 
