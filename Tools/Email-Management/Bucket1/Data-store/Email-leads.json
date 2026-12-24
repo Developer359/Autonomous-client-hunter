@@ -12,10 +12,11 @@
     "website_health": "live | no error | speed: slow (4.73s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (4.73s)",
     "total_score": 100,
-    "email_template": "Email/Template-2",
-    "email_followup_template": "Followup/Template-2",
+    "Email-Message": "Email/Template-2",
     "Followup-Message": "Followup/Template-2",
-    "Email-Message": "Email/Template-2"
+    "Whatsapp-Message": "Whatsapp/Template-2",
+    "channel": "Email",
+    "status": "pending"
   },
   {
     "id": 2,
@@ -30,10 +31,11 @@
     "website_health": "live | no error | speed: slow (3.46s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (5.46s)",
     "total_score": 100,
-    "email_template": "Email/Template-2",
-    "email_followup_template": "Followup/Template-2",
+    "Email-Message": "Email/Template-2",
     "Followup-Message": "Followup/Template-2",
-    "Email-Message": "Email/Template-2"
+    "Whatsapp-Message": "Whatsapp/Template-2",
+    "channel": "Email",
+    "status": "pending"
   },
   {
     "id": 7,
@@ -48,10 +50,11 @@
     "website_health": "live (redirected) | no error | speed: slow (4.11s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (4.11s)",
     "total_score": 85,
-    "email_template": "Email/Template-2",
-    "email_followup_template": "Followup/Template-2",
+    "Email-Message": "Email/Template-2",
     "Followup-Message": "Followup/Template-2",
-    "Email-Message": "Email/Template-2"
+    "Whatsapp-Message": "Whatsapp/Template-2",
+    "channel": "Email",
+    "status": "pending"
   },
   {
     "id": 9,
@@ -66,9 +69,10 @@
     "website_health": "live (redirected) | no error | speed: slow (3.67s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (3.67s)",
     "total_score": 80,
-    "email_template": "Email/Template-2",
-    "email_followup_template": "Followup/Template-2",
+    "Email-Message": "Email/Template-2",
     "Followup-Message": "Followup/Template-2",
-    "Email-Message": "Email/Template-2"
+    "Whatsapp-Message": "Whatsapp/Template-2",
+    "channel": "Email",
+    "status": "pending"
   }
 ]

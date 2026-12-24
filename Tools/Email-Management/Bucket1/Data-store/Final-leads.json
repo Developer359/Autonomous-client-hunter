@@ -11,11 +11,11 @@
     "website_health": "live | no error | speed: slow (4.73s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (4.73s)",
     "total_score": 100,
-    "Followup-Message": "Followup/Template-2",
     "Email-Message": "Email/Template-2",
+    "Followup-Message": "Followup/Template-2",
     "Whatsapp-Message": "Whatsapp/Template-2",
-    "channel": "Email",
-    "status": "pending"
+    "status": "pending",
+    "channel": "Email"
   },
   {
     "title": "Cosmetic Laser & Skin Clinic |Best Aesthetic Clinic in Islamabad|Best Laser Treatment |Best Dermatologist in Islamabad",
@@ -29,11 +29,11 @@
     "website_health": "live | no error | speed: slow (3.46s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (5.46s)",
     "total_score": 100,
-    "Followup-Message": "Followup/Template-2",
     "Email-Message": "Email/Template-2",
+    "Followup-Message": "Followup/Template-2",
     "Whatsapp-Message": "Whatsapp/Template-2",
-    "channel": "Email",
-    "status": "pending"
+    "status": "pending",
+    "channel": "Email"
   },
   {
     "title": "# Hash Clinics - Skin Specialist & Aesthetics",
@@ -47,11 +47,11 @@
     "website_health": "live (redirected) | no error | speed: slow (4.11s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (4.11s)",
     "total_score": 85,
-    "Followup-Message": "Followup/Template-2",
     "Email-Message": "Email/Template-2",
+    "Followup-Message": "Followup/Template-2",
     "Whatsapp-Message": "Whatsapp/Template-2",
-    "channel": "Email",
-    "status": "pending"
+    "status": "pending",
+    "channel": "Email"
   },
   {
     "title": "Skin & Aesthetic Clinic By Dr. Lubna Zahir",
@@ -65,11 +65,11 @@
     "website_health": "live (redirected) | no error | speed: slow (3.67s) | outdated: up-to-date | no major outdated signals",
     "summery": "slow website (3.67s)",
     "total_score": 80,
-    "Followup-Message": "Followup/Template-2",
     "Email-Message": "Email/Template-2",
+    "Followup-Message": "Followup/Template-2",
     "Whatsapp-Message": "Whatsapp/Template-2",
-    "channel": "Email",
-    "status": "pending"
+    "status": "pending",
+    "channel": "Email"
   },
   {
     "title": "Islamabad Aesthetic Center - IAC",
@@ -86,8 +86,8 @@
     "Email-Message": "No Email",
     "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-2",
-    "channel": "whatsapp_only",
-    "status": "pending"
+    "status": "pending",
+    "channel": "whatsapp_only"
   },
   {
     "title": "Estetica Skin & Laser | Faisalabad Branch",
@@ -104,8 +104,8 @@
     "Email-Message": "No Email",
     "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-1",
-    "channel": "whatsapp_only",
-    "status": "pending"
+    "status": "pending",
+    "channel": "whatsapp_only"
   },
   {
     "title": "Estetica Skin & Laser Karachi Pakistan",
@@ -122,8 +122,8 @@
     "Email-Message": "No Email",
     "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-1",
-    "channel": "whatsapp_only",
-    "status": "pending"
+    "status": "pending",
+    "channel": "whatsapp_only"
   },
   {
     "title": "𝟑𝐃 𝐋𝐢𝐟𝐞𝐬𝐭𝐲𝐥𝐞 𝐂𝐞𝐧𝐭𝐞𝐫 𝐨𝐟 𝐌𝐞𝐝𝐢𝐜𝐚𝐥 𝐀𝐞𝐬𝐭𝐡𝐞𝐭𝐢𝐜𝐬 | 𝐌𝐚𝐝𝐢𝐧𝐚 𝐓𝐨𝐰𝐧, 𝐅𝐚𝐢𝐬𝐥𝐚𝐛𝐚𝐝",
@@ -140,8 +140,8 @@
     "Email-Message": "No Email",
     "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-2",
-    "channel": "whatsapp_only",
-    "status": "pending"
+    "status": "pending",
+    "channel": "whatsapp_only"
   },
   {
     "title": "Skin Aesthetics & Laser clinic,📍 AIH, G-8 Markaz, Islamabad",
@@ -158,7 +158,7 @@
     "Email-Message": "No Email",
     "Followup-Message": "No Email",
     "Whatsapp-Message": "Whatsapp/Template-3",
-    "channel": "whatsapp_only",
-    "status": "pending"
+    "status": "pending",
+    "channel": "whatsapp_only"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "table": "Autonomous-client-hunter",
-  "extracted_at": "2026-12-23T16:37:27.825294+00:00",
+  "extracted_at": "2026-12-24T09:52:40.724647+00:00",
   "total_leads": 9,
   "leads_with_email": 4,
   "leads_without_email": 5,
@@ -18,6 +18,11 @@
       "website_health": "live | no error | speed: slow (4.73s) | outdated: up-to-date | no major outdated signals",
       "summery": "slow website (4.73s)",
       "total_score": 100,
+      "Email-Message": "Email/Template-2",
+      "Followup-Message": "Followup/Template-2",
+      "Whatsapp-Message": "Whatsapp/Template-2",
+      "channel": "Email",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-2"
     },
     {
@@ -33,6 +38,11 @@
       "website_health": "live | no error | speed: slow (3.46s) | outdated: up-to-date | no major outdated signals",
       "summery": "slow website (5.46s)",
       "total_score": 100,
+      "Email-Message": "Email/Template-2",
+      "Followup-Message": "Followup/Template-2",
+      "Whatsapp-Message": "Whatsapp/Template-2",
+      "channel": "Email",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-2"
     },
     {
@@ -48,6 +58,11 @@
       "website_health": "not live | connection error | speed: skipped | outdated: skipped",
       "summery": "slow website",
       "total_score": 95,
+      "Email-Message": "No Email",
+      "Followup-Message": "No Email",
+      "Whatsapp-Message": "Whatsapp/Template-2",
+      "channel": "whatsapp_only",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-2"
     },
     {
@@ -63,6 +78,11 @@
       "website_health": null,
       "summery": "No website",
       "total_score": 95,
+      "Email-Message": "No Email",
+      "Followup-Message": "No Email",
+      "Whatsapp-Message": "Whatsapp/Template-1",
+      "channel": "whatsapp_only",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-1"
     },
     {
@@ -78,6 +98,11 @@
       "website_health": null,
       "summery": "No website",
       "total_score": 95,
+      "Email-Message": "No Email",
+      "Followup-Message": "No Email",
+      "Whatsapp-Message": "Whatsapp/Template-1",
+      "channel": "whatsapp_only",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-1"
     },
     {
@@ -93,6 +118,11 @@
       "website_health": "not live | timeout | speed: skipped | outdated: skipped",
       "summery": "sLow website",
       "total_score": 90,
+      "Email-Message": "No Email",
+      "Followup-Message": "No Email",
+      "Whatsapp-Message": "Whatsapp/Template-2",
+      "channel": "whatsapp_only",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-2"
     },
     {
@@ -108,6 +138,11 @@
       "website_health": "live (redirected) | no error | speed: slow (4.11s) | outdated: up-to-date | no major outdated signals",
       "summery": "slow website (4.11s)",
       "total_score": 85,
+      "Email-Message": "Email/Template-2",
+      "Followup-Message": "Followup/Template-2",
+      "Whatsapp-Message": "Whatsapp/Template-2",
+      "channel": "Email",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-2"
     },
     {
@@ -123,6 +158,11 @@
       "website_health": "not live | http 404 | speed: skipped | outdated: skipped",
       "summery": "not live (http 404)",
       "total_score": 80,
+      "Email-Message": "No Email",
+      "Followup-Message": "No Email",
+      "Whatsapp-Message": "Whatsapp/Template-3",
+      "channel": "whatsapp_only",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-3"
     },
     {
@@ -138,6 +178,11 @@
       "website_health": "live (redirected) | no error | speed: slow (3.67s) | outdated: up-to-date | no major outdated signals",
       "summery": "slow website (3.67s)",
       "total_score": 80,
+      "Email-Message": "Email/Template-2",
+      "Followup-Message": "Followup/Template-2",
+      "Whatsapp-Message": "Whatsapp/Template-2",
+      "channel": "Email",
+      "status": "pending",
       "whatsapp_template": "Whatsapp/Template-2"
     }
   ]
