@@ -4,7 +4,9 @@ import unicodedata
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-DATA_FILE = BASE_DIR / "Data-store" / "qualified_leads.json"
+DATA_DIR = BASE_DIR / "Data-store"
+QUALIFIED_FILE = DATA_DIR / "qualified_leads.json"
+GOOGLEMAP_FILE = DATA_DIR / "googlemap.json"
 
 CITY_SUFFIXES = (
     "islamabad",
@@ -54,6 +56,23 @@ def save_leads(
     )
 
 
+def load_googlemap_location(path: Path) -> str | None:
+    if not path.exists():
+        return None
+
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(raw, dict):
+        request_obj = raw.get("request")
+        if isinstance(request_obj, dict):
+            loc = request_obj.get("location")
+            if isinstance(loc, str) and loc.strip():
+                return loc.strip()
+        loc = raw.get("location")
+        if isinstance(loc, str) and loc.strip():
+            return loc.strip()
+    return None
+
+
 def extract_business_name(title: str) -> str:
     if not title:
         return ""
@@ -72,17 +91,23 @@ def extract_business_name(title: str) -> str:
 
 
 def main() -> None:
-    leads, wrapper, wrapper_key = load_leads(DATA_FILE)
-    updated_leads = []
+    leads, wrapper, wrapper_key = load_leads(QUALIFIED_FILE)
+    map_location = load_googlemap_location(GOOGLEMAP_FILE)
 
+    updated_leads = []
     for lead in leads:
         item = dict(lead)
         title = item.get("title", "")
         item["business_name"] = extract_business_name(title if isinstance(title, str) else "")
+        if map_location is not None:
+            item["location"] = map_location
         updated_leads.append(item)
 
-    save_leads(DATA_FILE, updated_leads, wrapper, wrapper_key)
-    print(f"Updated {len(updated_leads)} leads with business_name -> {DATA_FILE}")
+    save_leads(QUALIFIED_FILE, updated_leads, wrapper, wrapper_key)
+    print(
+        f"Updated {len(updated_leads)} leads with business_name & location "
+        f"({map_location or 'no googlemap location'}) -> {QUALIFIED_FILE}"
+    )
 
 
 if __name__ == "__main__":
