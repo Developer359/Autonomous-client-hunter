@@ -44,7 +44,7 @@ def main() -> None:
         if not isinstance(lead, dict):
             continue
         template = pick_template(lead)
-        lead["email_template"] = template
+        lead["Email-Message"] = template
         counts[template] += 1
 
     output = raw if wrapper is None else {**raw, wrapper: leads}
