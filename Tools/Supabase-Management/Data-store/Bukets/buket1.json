@@ -1,8 +1,8 @@
 {
   "bucket": "bucket_1",
-  "description": "Missing/no website, not live, slow, or error in summery",
-  "filtered_at": "2026-12-27T12:40:44.041274+00:00",
-  "total_leads": 11,
+  "description": "Missing/no website, not live, slow, outdated, or error in summery",
+  "filtered_at": "2026-12-27T16:55:49.550769+00:00",
+  "total_leads": 14,
   "leads": [
     {
       "id": 55,
@@ -16,6 +16,26 @@
       "email": "talk@dentalaesthetics.pk",
       "website_health": "live (redirected) | no error | speed: fast (0.49s) | outdated: not checked | timeout",
       "summery": "not checked | timeout",
+      "total_score": 95,
+      "Email-Message": null,
+      "Followup-Message": null,
+      "Whatsapp-Message": null,
+      "channel": null,
+      "status": "pending",
+      "type": "Dental clinic"
+    },
+    {
+      "id": 62,
+      "Business Name": "LUMINO Dental & Aesthetics Clinic",
+      "address": "Shop #1, Lower Ground Floor, PMC Plaza, F-8 Markaz F 8 Markaz F-8, Islamabad, 44000, Pakistan",
+      "google_maps_url": "https://maps.google.com/?cid=17290196514843637875",
+      "cid": "17290196514843637875",
+      "Location": "Islamabad, Pakistan",
+      "phone_number": "+92 334 5218215",
+      "website": "https://luminoclinic.com/",
+      "email": null,
+      "website_health": "live | no error | speed: moderate (1.84s) | outdated: outdated | obsolete html tags",
+      "summery": "outdated (obsolete html tags)",
       "total_score": 95,
       "Email-Message": null,
       "Followup-Message": null,
@@ -145,6 +165,26 @@
       "type": "Dental clinic"
     },
     {
+      "id": 58,
+      "Business Name": "Aamir's Dental Surgery",
+      "address": "House No. 65-A, Shah Jamal Colony Shah Jamal Shadman, Lahore, 54000, Pakistan",
+      "google_maps_url": "https://maps.google.com/?cid=16566543486304705546",
+      "cid": "16566543486304705546",
+      "Location": "Lahore, Pakistan",
+      "phone_number": "+92 42 35403631",
+      "website": "http://www.aamirsdentalsurgery.com/",
+      "email": "info@aamirsdentalsurgery.com",
+      "website_health": "live (redirected) | no error | speed: moderate (1.77s) | outdated: outdated | old copyright (2023)",
+      "summery": "outdated (old copyright (2023))",
+      "total_score": 80,
+      "Email-Message": null,
+      "Followup-Message": null,
+      "Whatsapp-Message": null,
+      "channel": null,
+      "status": "pending",
+      "type": "Dental clinic"
+    },
+    {
       "id": 71,
       "Business Name": "ALPHA DENTAL",
       "address": "Alpha Dental, 36-B Harianwala chowk, D Ground Block B People's Colony No 1, Faisalabad, 36000, Pakistan",
@@ -177,6 +217,26 @@
       "website_health": "live | no error | speed: fast (0.20s) | outdated: not checked | timeout",
       "summery": "not checked | timeout",
       "total_score": 75,
+      "Email-Message": null,
+      "Followup-Message": null,
+      "Whatsapp-Message": null,
+      "channel": null,
+      "status": "pending",
+      "type": "Dental clinic"
+    },
+    {
+      "id": 59,
+      "Business Name": "Dental Surgeons",
+      "address": "10 Q, Dr Mateen Fatima Rd, Block H Gulberg 2, Lahore, 54000, Pakistan",
+      "google_maps_url": "https://maps.google.com/?cid=16144435823316194391",
+      "cid": "16144435823316194391",
+      "Location": "Lahore, Pakistan",
+      "phone_number": "+92 300 4147704",
+      "website": "https://dentalsurgeons.pk/",
+      "email": "dentalsurgeonspakistan@gmail.com",
+      "website_health": "live | no error | speed: fast (0.96s) | outdated: outdated | obsolete html tags",
+      "summery": "outdated (obsolete html tags)",
+      "total_score": 70,
       "Email-Message": null,
       "Followup-Message": null,
       "Whatsapp-Message": null,
@@ -225,5 +285,5 @@
       "type": "Dental clinic"
     }
   ],
-  "updated_at": "2026-12-27T12:40:44.178214+00:00"
+  "updated_at": "2026-12-27T16:55:49.898820+00:00"
 }

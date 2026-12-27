@@ -1,8 +1,8 @@
 {
   "bucket": "bucket_3",
   "description": "Top leads with total_score >= 90.0",
-  "filtered_at": "2026-12-27T12:40:44.041274+00:00",
-  "total_leads": 6,
+  "filtered_at": "2026-12-27T16:55:49.550769+00:00",
+  "total_leads": 5,
   "leads": [
     {
       "id": 47,
@@ -13,7 +13,7 @@
       "Location": "Karachi, Pakistan",
       "phone_number": "+92 300 2278864",
       "website": "https://ziadentalcare.pk/",
-      "email": "info@ziadentalcare.pk",
+      "email": "%20info@ziadentalcare.pk",
       "website_health": "live | no error | speed: fast (0.44s) | outdated: up-to-date | no major outdated signals",
       "summery": "no issues",
       "total_score": 100,
@@ -103,27 +103,7 @@
       "channel": null,
       "status": "pending",
       "type": "Dental clinic"
-    },
-    {
-      "id": 62,
-      "Business Name": "LUMINO Dental & Aesthetics Clinic",
-      "address": "Shop #1, Lower Ground Floor, PMC Plaza, F-8 Markaz F 8 Markaz F-8, Islamabad, 44000, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=17290196514843637875",
-      "cid": "17290196514843637875",
-      "Location": "Islamabad, Pakistan",
-      "phone_number": "+92 334 5218215",
-      "website": "https://luminoclinic.com/",
-      "email": null,
-      "website_health": "live | no error | speed: moderate (1.84s) | outdated: outdated | obsolete html tags",
-      "summery": "outdated (obsolete html tags)",
-      "total_score": 95,
-      "Email-Message": null,
-      "Followup-Message": null,
-      "Whatsapp-Message": null,
-      "channel": null,
-      "status": "pending",
-      "type": "Dental clinic"
     }
   ],
-  "updated_at": "2026-12-27T12:40:44.483339+00:00"
+  "updated_at": "2026-12-27T16:55:50.206354+00:00"
 }

@@ -1,8 +1,8 @@
 {
   "bucket": "bucket_2",
   "description": "No-issue / healthy website leads",
-  "filtered_at": "2026-12-27T12:40:44.041274+00:00",
-  "total_leads": 10,
+  "filtered_at": "2026-12-27T16:55:49.550769+00:00",
+  "total_leads": 8,
   "leads": [
     {
       "id": 50,
@@ -56,26 +56,6 @@
       "email": null,
       "website_health": "live | no error | speed: fast (0.16s) | outdated: up-to-date | no major outdated signals",
       "summery": "no issues",
-      "total_score": 80,
-      "Email-Message": null,
-      "Followup-Message": null,
-      "Whatsapp-Message": null,
-      "channel": null,
-      "status": "pending",
-      "type": "Dental clinic"
-    },
-    {
-      "id": 58,
-      "Business Name": "Aamir's Dental Surgery",
-      "address": "House No. 65-A, Shah Jamal Colony Shah Jamal Shadman, Lahore, 54000, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=16566543486304705546",
-      "cid": "16566543486304705546",
-      "Location": "Lahore, Pakistan",
-      "phone_number": "+92 42 35403631",
-      "website": "http://www.aamirsdentalsurgery.com/",
-      "email": "info@aamirsdentalsurgery.com",
-      "website_health": "live (redirected) | no error | speed: moderate (1.77s) | outdated: outdated | old copyright (2023)",
-      "summery": "outdated (old copyright (2023))",
       "total_score": 80,
       "Email-Message": null,
       "Followup-Message": null,
@@ -165,26 +145,6 @@
       "type": "Dental clinic"
     },
     {
-      "id": 59,
-      "Business Name": "Dental Surgeons",
-      "address": "10 Q, Dr Mateen Fatima Rd, Block H Gulberg 2, Lahore, 54000, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=16144435823316194391",
-      "cid": "16144435823316194391",
-      "Location": "Lahore, Pakistan",
-      "phone_number": "+92 300 4147704",
-      "website": "https://dentalsurgeons.pk/",
-      "email": "dentalsurgeonspakistan@gmail.com",
-      "website_health": "live | no error | speed: fast (0.96s) | outdated: outdated | obsolete html tags",
-      "summery": "outdated (obsolete html tags)",
-      "total_score": 70,
-      "Email-Message": null,
-      "Followup-Message": null,
-      "Whatsapp-Message": null,
-      "channel": null,
-      "status": "pending",
-      "type": "Dental clinic"
-    },
-    {
       "id": 74,
       "Business Name": "Braces & Faces Multi Speciality Dental Clinic",
       "address": "Main Susan Road, opposite Bukhari CNG, near Bismillah Foods, Block X Block W Madina Town, Faisalabad, Pakistan",
@@ -205,5 +165,5 @@
       "type": "Dental clinic"
     }
   ],
-  "updated_at": "2026-12-27T12:40:44.485338+00:00"
+  "updated_at": "2026-12-27T16:55:50.206354+00:00"
 }

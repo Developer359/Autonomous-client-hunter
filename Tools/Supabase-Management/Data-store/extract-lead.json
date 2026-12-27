@@ -1,6 +1,6 @@
 {
   "table": "Autonomous-client-hunter",
-  "extracted_at": "2026-12-27T12:40:43.652822+00:00",
+  "extracted_at": "2026-12-27T16:55:49.366229+00:00",
   "total_leads": 27,
   "leads": [
     {
@@ -32,7 +32,7 @@
       "Location": "Karachi, Pakistan",
       "phone_number": "+92 300 2278864",
       "website": "https://ziadentalcare.pk/",
-      "email": "info@ziadentalcare.pk",
+      "email": "%20info@ziadentalcare.pk",
       "website_health": "live | no error | speed: fast (0.44s) | outdated: up-to-date | no major outdated signals",
       "summery": "no issues",
       "total_score": 100,
