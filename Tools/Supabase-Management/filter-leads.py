@@ -15,6 +15,7 @@ ISSUE_KEYWORDS = (
     "none",
     "not live",
     "slow",
+    "outdated",
     "error",
     "err_",
     "failed",
@@ -74,7 +75,7 @@ def load_leads(input_path: Path) -> list[dict]:
 def classify_lead(lead: dict) -> tuple[str, str]:
     """
     Return ('bucket_1' | 'bucket_2', updated_summery).
-    Bucket 1: null/empty summery, no website, not live, slow website, or any error.
+    Bucket 1: null/empty summery, no website, not live, slow website, outdated, or any error.
     Bucket 2: healthy / no-issue website.
     """
     raw_summery = lead.get("summery")
@@ -145,7 +146,7 @@ def main() -> None:
             BUCKET_1_FILE,
             {
                 "bucket": "bucket_1",
-                "description": "Missing/no website, not live, slow, or error in summery",
+                "description": "Missing/no website, not live, slow, outdated, or error in summery",
                 "filtered_at": now_iso,
                 "total_leads": len(bucket_1_sorted),
                 "leads": bucket_1_sorted,
