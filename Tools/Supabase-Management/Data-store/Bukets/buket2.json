@@ -1,79 +1,8 @@
 {
   "bucket": "bucket_2",
   "description": "No-issue / healthy website leads",
-  "filtered_at": "2026-12-15T17:56:47.813022+00:00",
-  "total_leads": 5,
-  "leads": [
-    {
-      "id": 16,
-      "title": "Aesthetics Inn Hair & Skin Clinic",
-      "address": "P 340, Faisal Town, Main west, Canal Expy, Faisal Town Canal Road, Faisalabad, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=11183719979434008227",
-      "cid": "11183719979434008227",
-      "country": "PK",
-      "phone_number": "+92 300 1052020",
-      "website": "http://www.aestheticsinn.com/",
-      "email": "invalid email",
-      "website_health": "live (redirected) | no error | speed: fast (0.87s) | outdated: up-to-date | no major outdated signals",
-      "summery": "no issues",
-      "total_score": 85
-    },
-    {
-      "id": 23,
-      "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – Gulshan-e-Iqbal, Karachi",
-      "address": "FL-3/9-Block-4, Allama Shabbir Ahmed Usmani Road, e Iqbal, Block 4 Gulshan, Karachi, 75300, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=14353061214502708672",
-      "cid": "14353061214502708672",
-      "country": "PK",
-      "phone_number": "+92 302 5817168",
-      "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-gulshan-e-iqbal-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-gulshan-e-iqbal",
-      "email": null,
-      "website_health": "live | no error | speed: fast (0.30s) | outdated: up-to-date | no major outdated signals",
-      "summery": "no issues",
-      "total_score": 85
-    },
-    {
-      "id": 17,
-      "title": "Royal Aesthetica Clinic",
-      "address": "C464+8W4, Block B People's Colony No 1, Faisalabad, 38000, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=10100184828237489201",
-      "cid": "10100184828237489201",
-      "country": "PK",
-      "phone_number": "+92 303 7633000",
-      "website": "https://royalaestheticaclinic.com/",
-      "email": "support@domainname.com",
-      "website_health": "live | no error | speed: moderate (1.46s) | outdated: up-to-date | no major outdated signals",
-      "summery": "no issues",
-      "total_score": 80
-    },
-    {
-      "id": 18,
-      "title": "ASN Aesthetics | Skin Hair & Laser Clinic | D Ground",
-      "address": "476 -D Hakeem Sultan Ahmad Dawoodi Rd, near zia book sellers, D Ground Block D People's Colony No 1, Faisalabad, 38000, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=8757226643205945313",
-      "cid": "8757226643205945313",
-      "country": "PK",
-      "phone_number": "+92 307 0165342",
-      "website": "http://asnaesthetics.com/",
-      "email": "ahsanyasin625@gmail.com",
-      "website_health": "live (redirected) | no error | speed: fast (0.91s) | outdated: up-to-date | no major outdated signals",
-      "summery": "no issues",
-      "total_score": 80
-    },
-    {
-      "id": 25,
-      "title": "SL Aesthetics Clinic by Dr. Shaista Lodhi – Tariq Road, Karachi",
-      "address": "Plot 124 C Mezzanine Floor, Al Imran Centre, Main Tariq Rd, Block 2 P.E.C.H.S., Karachi, 75400, Pakistan",
-      "google_maps_url": "https://maps.google.com/?cid=12130866422217464889",
-      "cid": "12130866422217464889",
-      "country": "PK",
-      "phone_number": "+92 304 1113666",
-      "website": "https://slaestheticsclinic.com/pakistan/aesthetic-clinic-tariq-road-karachi/?utm_source=google&utm_medium=organic&utm_campaign=gbp-tariq-road",
-      "email": null,
-      "website_health": "live | no error | speed: fast (0.64s) | outdated: up-to-date | no major outdated signals",
-      "summery": "no issues",
-      "total_score": 75
-    }
-  ],
-  "updated_at": "2026-12-15T18:05:43.006166+00:00"
+  "filtered_at": "2026-12-27T12:25:36.422243+00:00",
+  "total_leads": 0,
+  "leads": [],
+  "updated_at": "2026-12-27T12:25:37.023404+00:00"
 }

@@ -12,7 +12,9 @@ BUCKETS_DIR = BASE_DIR / "Data-store" / "Bukets"
 
 ALLOWED_COLUMNS = {
     "id",
-    "title",
+    "Business Name",
+    "Location",
+    "type",
     "address",
     "google_maps_url",
     "cid",
@@ -88,6 +90,12 @@ def load_bucket_leads(json_path: Path) -> list[dict]:
     cleaned: list[dict] = []
     for index, row in enumerate(sorted_rows, start=1):
         item = {k: v for k, v in row.items() if k in ALLOWED_COLUMNS}
+        if not item.get("Business Name") and row.get("business_name"):
+            item["Business Name"] = row["business_name"]
+        if not item.get("Location") and (row.get("location") or row.get("country")):
+            item["Location"] = row.get("location") or row.get("country")
+        if not item.get("type") and row.get("category"):
+            item["type"] = row["category"]
         item["id"] = index
         cleaned.append(item)
 
